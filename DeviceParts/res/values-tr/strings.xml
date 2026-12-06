@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Müzik</string>
     <string name="dolby_mode_off">Kapalı</string>
+    <string name="dolby_volume_leveler_title">Ses seviyesi dengeleyici</string>
+    <string name="dolby_volume_leveler_summary">Hoparlördeki ses seviyesini dengeler. İçerik değiştikçe sesin yükselip alçalmasına neden olabilir.</string>
     <string name="category_dolby_music_title">Müzik modu</string>
     <string name="dolby_ieq_preset_title">Ses efekti</string>
     <string name="dolby_ieq_preset_none">Yok</string>

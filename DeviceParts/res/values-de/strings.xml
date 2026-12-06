@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Musik</string>
     <string name="dolby_mode_off">Aus</string>
+    <string name="dolby_volume_leveler_title">Lautstärkeregler</string>
+    <string name="dolby_volume_leveler_summary">Gleicht die Lautstärke am Lautsprecher aus. Kann dazu führen, dass die Lautstärke je nach Inhalt steigt und fällt.</string>
     <string name="category_dolby_music_title">Musikmodus</string>
     <string name="dolby_ieq_preset_title">Klangeffekt</string>
     <string name="dolby_ieq_preset_none">Keiner</string>

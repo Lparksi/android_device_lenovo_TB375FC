@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Filmas</string>
     <string name="dolby_profile_music">Muzika</string>
     <string name="dolby_mode_off">Išjungta</string>
+    <string name="dolby_volume_leveler_title">Garsumo išlyginimas</string>
+    <string name="dolby_volume_leveler_summary">Išlygina garsiakalbio garsumą. Garsumas gali didėti ir mažėti keičiantis turiniui.</string>
     <string name="category_dolby_music_title">Muzikos režimas</string>
     <string name="dolby_ieq_preset_title">Garso efektas</string>
     <string name="dolby_ieq_preset_none">Nėra</string>

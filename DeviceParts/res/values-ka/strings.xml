@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">ფილმი</string>
     <string name="dolby_profile_music">მუსიკა</string>
     <string name="dolby_mode_off">გამორთული</string>
+    <string name="dolby_volume_leveler_title">ხმის დონის გასწორება</string>
+    <string name="dolby_volume_leveler_summary">ასწორებს დინამიკის ხმის სიძლიერეს. შესაძლოა ხმის სიძლიერე მოიმატოს და დაიკლოს შინაარსის შეცვლისას.</string>
     <string name="category_dolby_music_title">მუსიკის რეჟიმი</string>
     <string name="dolby_ieq_preset_title">ხმოვანი ეფექტი</string>
     <string name="dolby_ieq_preset_none">არცერთი</string>

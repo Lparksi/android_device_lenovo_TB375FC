@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Фільм</string>
     <string name="dolby_profile_music">Музыка</string>
     <string name="dolby_mode_off">Выключана</string>
+    <string name="dolby_volume_leveler_title">Выраўніванне гучнасці</string>
+    <string name="dolby_volume_leveler_summary">Выраўноўвае гучнасць у дынаміку. Пры змене змесціву гучнасць можа павялічвацца і памяншацца.</string>
     <string name="category_dolby_music_title">Рэжым «Музыка»</string>
     <string name="dolby_ieq_preset_title">Гукавы эфект</string>
     <string name="dolby_ieq_preset_none">Няма</string>

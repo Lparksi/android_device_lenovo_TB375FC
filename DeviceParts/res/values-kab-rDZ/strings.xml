@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Asaru</string>
     <string name="dolby_profile_music">Aẓawan</string>
     <string name="dolby_mode_off">Sexsi</string>
+    <string name="dolby_volume_leveler_title">Awastej n tezmert n udsan</string>
+    <string name="dolby_volume_leveler_summary">Iawastej tezmert n udsan. Tezmert tuli d tteddu ticki udlis ibeddil.</string>
     <string name="category_dolby_music_title">Askar n uẓawan</string>
     <string name="dolby_ieq_preset_title">Asemres n imesli</string>
     <string name="dolby_ieq_preset_none">Ulac</string>

@@ -88,6 +88,8 @@
     <string name="dolby_profile_movie">電影</string>
     <string name="dolby_profile_music">音樂</string>
     <string name="dolby_mode_off">停用</string>
+    <string name="dolby_volume_leveler_title">音量平衡</string>
+    <string name="dolby_volume_leveler_summary">自動平衡揚聲器播放不同內容時的音量，內容切換時可能會令音量忽大忽小。</string>
     <string name="category_dolby_music_title">音樂模式</string>
     <string name="dolby_ieq_preset_title">音效</string>
     <string name="dolby_ieq_preset_none">無</string>

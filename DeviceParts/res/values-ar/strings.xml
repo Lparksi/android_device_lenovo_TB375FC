@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">أفلام</string>
     <string name="dolby_profile_music">موسيقى</string>
     <string name="dolby_mode_off">إيقاف</string>
+    <string name="dolby_volume_leveler_title">تنظيم مستوى الصوت</string>
+    <string name="dolby_volume_leveler_summary">يجعل قوة الصوت متساوية عبر السماعة. قد يجعل الصوت يرتفع وينخفض مع تغيّر المحتوى.</string>
     <string name="category_dolby_music_title">وضع الموسيقى</string>
     <string name="dolby_ieq_preset_title">المؤثر الصوتي</string>
     <string name="dolby_ieq_preset_none">بلا</string>

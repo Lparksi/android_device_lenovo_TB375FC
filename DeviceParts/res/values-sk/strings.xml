@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Hudba</string>
     <string name="dolby_mode_off">Vypnuté</string>
+    <string name="dolby_volume_leveler_title">Vyrovnanie hlasitosti</string>
+    <string name="dolby_volume_leveler_summary">Vyrovnáva hlasitosť reproduktora. Môže spôsobiť, že sa hlasitosť bude zvyšovať a znižovať podľa obsahu.</string>
     <string name="category_dolby_music_title">Režim hudby</string>
     <string name="dolby_ieq_preset_title">Zvukový efekt</string>
     <string name="dolby_ieq_preset_none">Žiadny</string>

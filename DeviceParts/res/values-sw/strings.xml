@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Filamu</string>
     <string name="dolby_profile_music">Muziki</string>
     <string name="dolby_mode_off">Zima</string>
+    <string name="dolby_volume_leveler_title">Kisawazishaji cha kiwango cha sauti</string>
+    <string name="dolby_volume_leveler_summary">Sawazisha kiwango cha sauti kwenye spika. Sauti inaweza kupanda na kushuka kinapobadilika maudhui.</string>
     <string name="category_dolby_music_title">Hali ya muziki</string>
     <string name="dolby_ieq_preset_title">Athari ya sauti</string>
     <string name="dolby_ieq_preset_none">Hakuna</string>

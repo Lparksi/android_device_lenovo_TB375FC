@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">मूवी</string>
     <string name="dolby_profile_music">म्यूज़िक</string>
     <string name="dolby_mode_off">बंद</string>
+    <string name="dolby_volume_leveler_title">वॉल्यूम लेवलर</string>
+    <string name="dolby_volume_leveler_summary">स्पीकर पर आवाज़ को बराबर रखता है। सामग्री बदलने पर आवाज़ ऊपर-नीचे हो सकती है।</string>
     <string name="category_dolby_music_title">म्यूज़िक मोड</string>
     <string name="dolby_ieq_preset_title">साउंड इफ़ेक्ट</string>
     <string name="dolby_ieq_preset_none">कोई नहीं</string>

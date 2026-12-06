@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Ֆիլմ</string>
     <string name="dolby_profile_music">Երաժշտություն</string>
     <string name="dolby_mode_off">Անջատված</string>
+    <string name="dolby_volume_leveler_title">Ձայնի ուժի հավասարեցում</string>
+    <string name="dolby_volume_leveler_summary">Հավասարեցնում է բարձրախոսի ձայնի ուժը։ Բովանդակության փոփոխման դեպքում ձայնը կարող է բարձրանալ և իջնել։</string>
     <string name="category_dolby_music_title">Երաժշտության ռեժիմ</string>
     <string name="dolby_ieq_preset_title">Ձայնային էֆեկտ</string>
     <string name="dolby_ieq_preset_none">Չկա</string>

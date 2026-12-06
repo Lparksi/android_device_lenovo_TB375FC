@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Musiche</string>
     <string name="dolby_mode_off">Disativât</string>
+    <string name="dolby_volume_leveler_title">Livelador di volum</string>
+    <string name="dolby_volume_leveler_summary">A liscje la force dal coltor vocâl. Al pô fâ casâ il volum a sù e a giû cuant che il contignût cambia.</string>
     <string name="category_dolby_music_title">Modalitât musiche</string>
     <string name="dolby_ieq_preset_title">Efeet sonore</string>
     <string name="dolby_ieq_preset_none">Nissun</string>

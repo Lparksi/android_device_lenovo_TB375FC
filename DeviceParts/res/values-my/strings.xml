@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">ရုပ်ရှင်</string>
     <string name="dolby_profile_music">တေးဂီတ</string>
     <string name="dolby_mode_off">ပိတ်</string>
+    <string name="dolby_volume_leveler_title">အသံအတိုးအကျ ညီမျှစေသူ</string>
+    <string name="dolby_volume_leveler_summary">စပီကာပေါ်ရှိ အသံအတိုးအကျကို ညီမျှစေသည်။ အကြောင်းအရာပြောင်းလာသောအခါ အသံအတိုးအကျ မြင့်တက်နိုင်သည်။</string>
     <string name="category_dolby_music_title">တေးဂီတမုဒ်</string>
     <string name="dolby_ieq_preset_title">အသံအကျိုးသက်ရောက်မှု</string>
     <string name="dolby_ieq_preset_none">မရှိ</string>

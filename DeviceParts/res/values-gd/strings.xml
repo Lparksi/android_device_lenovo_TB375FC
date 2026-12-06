@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Ceòl</string>
     <string name="dolby_mode_off">Dheth</string>
+    <string name="dolby_volume_leveler_title">Cothromachadh àirde an fhuaim</string>
+    <string name="dolby_volume_leveler_summary">Cothramaicheas àireamh an fhuaim air an spèicear. Faodaidh an àirde falbh suas agus a-steach fad ’s a tha am bathar ag atharrachadh.</string>
     <string name="category_dolby_music_title">Modh ciùil</string>
     <string name="dolby_ieq_preset_title">Buaidh fuaime</string>
     <string name="dolby_ieq_preset_none">Chan eil gin</string>

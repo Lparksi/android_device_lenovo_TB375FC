@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Filma</string>
     <string name="dolby_profile_music">Mūzika</string>
     <string name="dolby_mode_off">Izslēgts</string>
+    <string name="dolby_volume_leveler_title">Skaļuma izlīdzinātājs</string>
+    <string name="dolby_volume_leveler_summary">Izlīdzina skaļrunja skaļumu. Skaļums var palielināties un samazināties, mainoties saturam.</string>
     <string name="category_dolby_music_title">Mūzikas režīms</string>
     <string name="dolby_ieq_preset_title">Skaņas efekts</string>
     <string name="dolby_ieq_preset_none">Nav</string>

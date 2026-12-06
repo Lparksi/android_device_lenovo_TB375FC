@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Musik</string>
     <string name="dolby_mode_off">Fra</string>
+    <string name="dolby_volume_leveler_title">Jævning af lydstyrke</string>
+    <string name="dolby_volume_leveler_summary">Jævner lydstyrken på højttaleren. Kan få lydstyrken til at stige og falde, indholdet ændrer sig.</string>
     <string name="category_dolby_music_title">Musiktilstand</string>
     <string name="dolby_ieq_preset_title">Lydeffekt</string>
     <string name="dolby_ieq_preset_none">Ingen</string>

@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Pelikula</string>
     <string name="dolby_profile_music">Musika</string>
     <string name="dolby_mode_off">Naka-off</string>
+    <string name="dolby_volume_leveler_title">Tagapantay ng volume</string>
+    <string name="dolby_volume_leveler_summary">Pinapantay ang lakas ng tunog sa speaker. Maaaring tumaas at bumaba ang volume habang nagbabago ang nilalaman.</string>
     <string name="category_dolby_music_title">Music mode</string>
     <string name="dolby_ieq_preset_title">Sound effect</string>
     <string name="dolby_ieq_preset_none">Wala</string>

@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Ifilimu</string>
     <string name="dolby_profile_music">Umculo</string>
     <string name="dolby_mode_off">Valiwe</string>
+    <string name="dolby_volume_leveler_title">Ukulinganisa ivolumu</string>
+    <string name="dolby_volume_leveler_summary">Ilinganisa ubukhulu besipikha. Ingabenza ivolumu ikhuphukele yehle njengoba okuqukethwe kushintsha.</string>
     <string name="category_dolby_music_title">Imodi yomculo</string>
     <string name="dolby_ieq_preset_title">Umthelela womsindo</string>
     <string name="dolby_ieq_preset_none">Akukho</string>

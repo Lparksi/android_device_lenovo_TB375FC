@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">ਮੂਵੀ</string>
     <string name="dolby_profile_music">ਸੰਗੀਤ</string>
     <string name="dolby_mode_off">ਬੰਦ</string>
+    <string name="dolby_volume_leveler_title">ਵਾਲੀਅਮ ਲੈਵਲਰ</string>
+    <string name="dolby_volume_leveler_summary">ਸਪੀਕਰ ਉੱਤੇ ਆਵਾਜ਼ ਨੂੰ ਬਰਾਬਰ ਰੱਖਦਾ ਹੈ। ਸਮੱਗਰੀ ਬਦਲਣ ਨਾਲ ਆਵਾਜ਼ ਉੱਚ-ਨੀਵੀਂ ਹੋ ਸਕਦੀ ਹੈ।</string>
     <string name="category_dolby_music_title">ਸੰਗੀਤ ਮੋਡ</string>
     <string name="dolby_ieq_preset_title">ਸਾਊਂਡ ਇਫੈਕਟ</string>
     <string name="dolby_ieq_preset_none">ਕੋਈ ਨਹੀਂ</string>

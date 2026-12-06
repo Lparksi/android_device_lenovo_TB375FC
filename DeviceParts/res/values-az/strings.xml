@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Musiqi</string>
     <string name="dolby_mode_off">Söndürülüb</string>
+    <string name="dolby_volume_leveler_title">Səs səviyyəsi tarazlaşdırıcısı</string>
+    <string name="dolby_volume_leveler_summary">Dinləyicidə səs güclərini bərabərləşdirir. Məzmun dəyişdikcə səsin qalxıb-enməsinə səbəb ola bilər.</string>
     <string name="category_dolby_music_title">Musiqi rejimi</string>
     <string name="dolby_ieq_preset_title">Səs effekti</string>
     <string name="dolby_ieq_preset_none">Heç biri</string>

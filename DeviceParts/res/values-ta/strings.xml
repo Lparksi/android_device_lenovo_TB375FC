@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">திரைப்படம்</string>
     <string name="dolby_profile_music">இசை</string>
     <string name="dolby_mode_off">முடக்கு</string>
+    <string name="dolby_volume_leveler_title">வால்யூம் லெவலர்</string>
+    <string name="dolby_volume_leveler_summary">ஸ்பீக்கரில் ஒலியின் அளவை சீராக வைக்கிறது. உள்ளடக்கம் மாறும்போது ஒலி அதிகரித்தும் குறைந்தும் வரலாம்.</string>
     <string name="category_dolby_music_title">இசைப் பயன்முறை</string>
     <string name="dolby_ieq_preset_title">ஒலி விளைவு</string>
     <string name="dolby_ieq_preset_none">ஏதுமில்லை</string>

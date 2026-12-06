@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Филм</string>
     <string name="dolby_profile_music">Музика</string>
     <string name="dolby_mode_off">Изключено</string>
+    <string name="dolby_volume_leveler_title">Изравняване на силата на звука</string>
+    <string name="dolby_volume_leveler_summary">Изравнява силата на звука от говорителя. Силата може да се увеличава и намалява, докато съдържанието се сменя.</string>
     <string name="category_dolby_music_title">Режим „Музика“</string>
     <string name="dolby_ieq_preset_title">Звуков ефект</string>
     <string name="dolby_ieq_preset_none">Няма</string>

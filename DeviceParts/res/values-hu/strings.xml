@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Zene</string>
     <string name="dolby_mode_off">Ki</string>
+    <string name="dolby_volume_leveler_title">Hangerő-kiegyenlítő</string>
+    <string name="dolby_volume_leveler_summary">Kiegyenlíti a hangszóró hangerejét. Előfordulhat, hogy a hangerő a tartalom változásával emelkedik és csökken.</string>
     <string name="category_dolby_music_title">Zene mód</string>
     <string name="dolby_ieq_preset_title">Hangeffektus</string>
     <string name="dolby_ieq_preset_none">Nincs</string>

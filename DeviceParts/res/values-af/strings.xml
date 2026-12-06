@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Fliek</string>
     <string name="dolby_profile_music">Musiek</string>
     <string name="dolby_mode_off">Af</string>
+    <string name="dolby_volume_leveler_title">Gelykmaak van volume</string>
+    <string name="dolby_volume_leveler_summary">Maak die hardluidheid op die luidspreker gelyk. Kan veroorsaak dat die volume styg en daal namate die inhoud verander.</string>
     <string name="category_dolby_music_title">Musiekmodus</string>
     <string name="dolby_ieq_preset_title">Klankeffek</string>
     <string name="dolby_ieq_preset_none">Geen</string>

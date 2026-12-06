@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">كىنو</string>
     <string name="dolby_profile_music">مۇزىكا</string>
     <string name="dolby_mode_off">ئۆچۈرۈش</string>
+    <string name="dolby_volume_leveler_title">ئاۋاز سەۋىيە تەڭلىگۈچ</string>
+    <string name="dolby_volume_leveler_summary">سپېكېردىكى ئاۋاز كۈچىنى تەڭلەيدۇ. مەزمۇن ئۆزگەرگەندە ئاۋاز ئۆرلەپ-پەسىيىشى مۇمكىن.</string>
     <string name="category_dolby_music_title">مۇزىكا ھالىتى</string>
     <string name="dolby_ieq_preset_title">ئۈن ئۈنۈمى</string>
     <string name="dolby_ieq_preset_none">يوق</string>

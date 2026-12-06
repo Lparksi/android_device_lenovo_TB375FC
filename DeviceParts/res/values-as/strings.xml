@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">চিনেমা</string>
     <string name="dolby_profile_music">সংগীত</string>
     <string name="dolby_mode_off">অফ</string>
+    <string name="dolby_volume_leveler_title">ভলিউম লেভেলাৰ</string>
+    <string name="dolby_volume_leveler_summary">স্পিকাৰৰ শব্দৰ মাত্ৰা সমান কৰে। বিষয়বস্তু সলনি হোৱাৰ সৈতে শব্দৰ মাত্ৰা ওলোপালোপ হ\'ব পাৰে।</string>
     <string name="category_dolby_music_title">সংগীতৰ মোড</string>
     <string name="dolby_ieq_preset_title">ছাউণ্ড ইফেক্ট</string>
     <string name="dolby_ieq_preset_none">একো নাই</string>

@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">ภาพยนตร์</string>
     <string name="dolby_profile_music">เพลง</string>
     <string name="dolby_mode_off">ปิด</string>
+    <string name="dolby_volume_leveler_title">ปรับระดับเสียงให้สม่ำเสมอ</string>
+    <string name="dolby_volume_leveler_summary">ทำให้ระดับเสียงบนลำโพงสม่ำเสมอ เสียงอาจดังขึ้นและเบาลงเมื่อเนื้อหาเปลี่ยน</string>
     <string name="category_dolby_music_title">โหมดเพลง</string>
     <string name="dolby_ieq_preset_title">เอฟเฟกต์เสียง</string>
     <string name="dolby_ieq_preset_none">ไม่มี</string>

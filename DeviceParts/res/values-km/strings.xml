@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">ភាពយន្ត</string>
     <string name="dolby_profile_music">តន្ត្រី</string>
     <string name="dolby_mode_off">បិទ</string>
+    <string name="dolby_volume_leveler_title">កម្រិតសំឡេងស្មើគ្នា</string>
+    <string name="dolby_volume_leveler_summary">ធ្វើឱ្យសំឡេងនៅលើឧបករណ៍បញ្ចេញសំឡេងស្មើគ្នា។ អាចធ្វើឱ្យសំឡេងខ្ពស់ឡើង និងទាបចុះនៅពេលមាតិកាផ្លាស់ប្តូរ។</string>
     <string name="category_dolby_music_title">របៀបតន្ត្រី</string>
     <string name="dolby_ieq_preset_title">បែបផែនសំឡេង</string>
     <string name="dolby_ieq_preset_none">គ្មាន</string>

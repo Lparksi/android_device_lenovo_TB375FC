@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">영화</string>
     <string name="dolby_profile_music">음악</string>
     <string name="dolby_mode_off">사용 안 함</string>
+    <string name="dolby_volume_leveler_title">볼륨 레벨러</string>
+    <string name="dolby_volume_leveler_summary">스피커 음량을 고르게 맞춥니다. 콘텐츠가 바뀌면 음량이 커졌다 작아질 수 있습니다.</string>
     <string name="category_dolby_music_title">음악 모드</string>
     <string name="dolby_ieq_preset_title">음향 효과</string>
     <string name="dolby_ieq_preset_none">없음</string>

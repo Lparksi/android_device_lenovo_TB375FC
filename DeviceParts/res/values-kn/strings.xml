@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">ಸಿನಿಮಾ</string>
     <string name="dolby_profile_music">ಸಂಗೀತ</string>
     <string name="dolby_mode_off">ಆಫ್</string>
+    <string name="dolby_volume_leveler_title">ವಾಲ್ಯೂಮ್ ಲೆವೆಲರ್</string>
+    <string name="dolby_volume_leveler_summary">ಸ್ಪೀಕರ್‌ನ ಧ್ವನಿ ಪ್ರಮಾಣವನ್ನು ಸಮನಾಗಿಸುತ್ತದೆ. ವಿಷಯ ಬದಲಾದಂತೆ ಧ್ವನಿ ಪ್ರಮಾಣ ಏರಿಳಿಯಬಹುದು.</string>
     <string name="category_dolby_music_title">ಸಂಗೀತ ಮೋಡ್</string>
     <string name="dolby_ieq_preset_title">ಧ್ವನಿ ಪರಿಣಾಮ</string>
     <string name="dolby_ieq_preset_none">ಯಾವುದೂ ಇಲ್ಲ</string>

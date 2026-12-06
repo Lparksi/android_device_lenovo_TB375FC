@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">মুভি</string>
     <string name="dolby_profile_music">মিউজিক</string>
     <string name="dolby_mode_off">বন্ধ</string>
+    <string name="dolby_volume_leveler_title">ভলিউম লেভেলার</string>
+    <string name="dolby_volume_leveler_summary">স্পিকারের শব্দের জোর বরাবর রাখে। বিষয়বস্তু বদলালে ভলিউম বেড়ে ও কমতে পারে।</string>
     <string name="category_dolby_music_title">মিউজিক মোড</string>
     <string name="dolby_ieq_preset_title">সাউন্ড এফেক্ট</string>
     <string name="dolby_ieq_preset_none">কোনওটি নয়</string>

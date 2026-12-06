@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">סרט</string>
     <string name="dolby_profile_music">מוזיקה</string>
     <string name="dolby_mode_off">כבוי</string>
+    <string name="dolby_volume_leveler_title">מייצב עוצמה</string>
+    <string name="dolby_volume_leveler_summary">מייצב את עוצמת השמע ברמקול. עשוי לגרום לעוצמה לעלות ולרדת לפי שינוי התוכן.</string>
     <string name="category_dolby_music_title">מצב מוזיקה</string>
     <string name="dolby_ieq_preset_title">אפקט קול</string>
     <string name="dolby_ieq_preset_none">ללא</string>

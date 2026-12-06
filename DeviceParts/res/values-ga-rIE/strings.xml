@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Scannán</string>
     <string name="dolby_profile_music">Ceol</string>
     <string name="dolby_mode_off">Múchta</string>
+    <string name="dolby_volume_leveler_title">Cothaitheoir an airde</string>
+    <string name="dolby_volume_leveler_summary">Cuirfidh sé airde an fhuaim ar an bhfuaimadóir. Féadfaidh an torainn dul suas agus síos de réir mar a athraíonn an t-ábhar.</string>
     <string name="category_dolby_music_title">Mód ceoil</string>
     <string name="dolby_ieq_preset_title">Maisíocht fuaime</string>
     <string name="dolby_ieq_preset_none">Dada</string>

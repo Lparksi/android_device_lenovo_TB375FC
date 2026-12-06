@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Musica</string>
     <string name="dolby_mode_off">Disattivato</string>
+    <string name="dolby_volume_leveler_title">Livellatore di volume</string>
+    <string name="dolby_volume_leveler_summary">Bilancia il volume dell’altoparlante. Può far salire e scendere il volume man mano che il contenuto cambia.</string>
     <string name="category_dolby_music_title">Modalità Musica</string>
     <string name="dolby_ieq_preset_title">Effetto audio</string>
     <string name="dolby_ieq_preset_none">Nessuno</string>

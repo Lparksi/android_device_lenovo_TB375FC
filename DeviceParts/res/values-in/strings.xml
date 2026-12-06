@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Musik</string>
     <string name="dolby_mode_off">Nonaktif</string>
+    <string name="dolby_volume_leveler_title">Pemerata volume</string>
+    <string name="dolby_volume_leveler_summary">Meratakan kekuatan suara pada speaker. Dapat membuat volume naik dan turun saat konten berubah.</string>
     <string name="category_dolby_music_title">Modus musik</string>
     <string name="dolby_ieq_preset_title">Efek suara</string>
     <string name="dolby_ieq_preset_none">Tidak ada</string>

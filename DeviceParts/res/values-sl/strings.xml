@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Glasba</string>
     <string name="dolby_mode_off">Izklopljeno</string>
+    <string name="dolby_volume_leveler_title">Izravnavanje glasnosti</string>
+    <string name="dolby_volume_leveler_summary">Izravnava glasnost zvočnika. Glasnost se lahko povečuje in manjša, medtem ko se vsebina spreminja.</string>
     <string name="category_dolby_music_title">Glasbeni način</string>
     <string name="dolby_ieq_preset_title">Zvočni učinek</string>
     <string name="dolby_ieq_preset_none">Brez</string>

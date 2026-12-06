@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Kvikmynd</string>
     <string name="dolby_profile_music">Tónlist</string>
     <string name="dolby_mode_off">Slökkt</string>
+    <string name="dolby_volume_leveler_title">Jöfnun hljóðstyrks</string>
+    <string name="dolby_volume_leveler_summary">Jafnar hljóðstyrk hátalarans. Hljóðstyrkurinn gæti hækkað og lækkað eftir því sem efni breytist.</string>
     <string name="category_dolby_music_title">Tónlistarstilling</string>
     <string name="dolby_ieq_preset_title">Hljóðbrellur</string>
     <string name="dolby_ieq_preset_none">Engin</string>

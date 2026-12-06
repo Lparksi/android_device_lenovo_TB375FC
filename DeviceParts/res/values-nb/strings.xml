@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Musikk</string>
     <string name="dolby_mode_off">Av</string>
+    <string name="dolby_volume_leveler_title">Lydstyrkejevner</string>
+    <string name="dolby_volume_leveler_summary">Jevner ut lydstyrken på høyttaleren. Kan gjøre at lydstyrken stiger og synker etter hvert som innholdet endres.</string>
     <string name="category_dolby_music_title">Musikkmodus</string>
     <string name="dolby_ieq_preset_title">Lydeffekt</string>
     <string name="dolby_ieq_preset_none">Ingen</string>

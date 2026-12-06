@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Кино</string>
     <string name="dolby_profile_music">Музыка</string>
     <string name="dolby_mode_off">Өчүк</string>
+    <string name="dolby_volume_leveler_title">Дабыш деңгейин теңдештирүүчү</string>
+    <string name="dolby_volume_leveler_summary">Динамиктеги дабыштын күчүн теңдейт. Мазмун өзгөргөндө дабыш күчөп, алсырайт.</string>
     <string name="category_dolby_music_title">Музыка режими</string>
     <string name="dolby_ieq_preset_title">Үн эффекти</string>
     <string name="dolby_ieq_preset_none">Жок</string>

@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Ταινία</string>
     <string name="dolby_profile_music">Μουσική</string>
     <string name="dolby_mode_off">Ανενεργό</string>
+    <string name="dolby_volume_leveler_title">Εξισορρόπηση έντασης</string>
+    <string name="dolby_volume_leveler_summary">Εξισορροπεί την ένταση του ηχείου. Μπορεί να κάνει την ένταση να αυξάνεται και να μειώνεται καθώς αλλάζει το περιεχόμενο.</string>
     <string name="category_dolby_music_title">Λειτουργία μουσικής</string>
     <string name="dolby_ieq_preset_title">Ηχητικό εφέ</string>
     <string name="dolby_ieq_preset_none">Κανένα</string>

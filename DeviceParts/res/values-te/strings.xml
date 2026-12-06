@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">సినిమా</string>
     <string name="dolby_profile_music">సంగీతం</string>
     <string name="dolby_mode_off">ఆఫ్</string>
+    <string name="dolby_volume_leveler_title">వాల్యూమ్ లెవెలర్</string>
+    <string name="dolby_volume_leveler_summary">స్పీకర్‌లోని శబ్దాన్ని సమానంగా ఉంచుతుంది. కంటెంట్ మారినప్పుడు వాల్యూమ్ పెరిగి తగ్గవచ్చు.</string>
     <string name="category_dolby_music_title">సంగీత మోడ్</string>
     <string name="dolby_ieq_preset_title">సౌండ్ ఎఫెక్ట్</string>
     <string name="dolby_ieq_preset_none">ఏదీ లేదు</string>

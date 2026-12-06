@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Musik</string>
     <string name="dolby_mode_off">Av</string>
+    <string name="dolby_volume_leveler_title">Volymjämnare</string>
+    <string name="dolby_volume_leveler_summary">Jämnar ut volymen på högtalaren. Volymen kan öka och minska när innehållet ändras.</string>
     <string name="category_dolby_music_title">Musikläge</string>
     <string name="dolby_ieq_preset_title">Ljudeffekt</string>
     <string name="dolby_ieq_preset_none">Ingen</string>

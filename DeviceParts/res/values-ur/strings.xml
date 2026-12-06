@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">مووی</string>
     <string name="dolby_profile_music">موسیقی</string>
     <string name="dolby_mode_off">آف</string>
+    <string name="dolby_volume_leveler_title">والیوم لیولر</string>
+    <string name="dolby_volume_leveler_summary">سپیکر پر آواز کی شدت یکساں رکھتا ہے۔ مواد بدلنے پر آواز بلی اور نیچی ہو سکتی ہے۔</string>
     <string name="category_dolby_music_title">موسیقی موڈ</string>
     <string name="dolby_ieq_preset_title">ساؤنڈ ایفیکٹ</string>
     <string name="dolby_ieq_preset_none">کوئی نہیں</string>

@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">ମୁଭି</string>
     <string name="dolby_profile_music">ମ୍ୟୁଜିକ</string>
     <string name="dolby_mode_off">ବନ୍ଦ</string>
+    <string name="dolby_volume_leveler_title">ଭଲ୍ୟୁମ ଲେଭେଲର</string>
+    <string name="dolby_volume_leveler_summary">ସ୍ପିକରର ଶବ୍ଦ ମାତ୍ରାକୁ ସମାନ କରେ। ବିଷୟବସ୍ତୁ ବଦଳିବା ସହିତ ଶବ୍ଦ ମାତ୍ରା ବଢ଼ି କମିପାରେ।</string>
     <string name="category_dolby_music_title">ମ୍ୟୁଜିକ ମୋଡ</string>
     <string name="dolby_ieq_preset_title">ସାଉଣ୍ଡ ଇଫେକ୍ଟ</string>
     <string name="dolby_ieq_preset_none">କିଛି ନୁହେଁ</string>

@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Кино</string>
     <string name="dolby_profile_music">Музыка</string>
     <string name="dolby_mode_off">Отключено</string>
+    <string name="dolby_volume_leveler_title">Выравнивание громкости</string>
+    <string name="dolby_volume_leveler_summary">Выравнивает громкость динамика. Громкость может увеличиваться и уменьшаться по мере изменения контента.</string>
     <string name="category_dolby_music_title">Режим «Музыка»</string>
     <string name="dolby_ieq_preset_title">Звуковой эффект</string>
     <string name="dolby_ieq_preset_none">Нет</string>

@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Фильм</string>
     <string name="dolby_profile_music">Музыка</string>
     <string name="dolby_mode_off">Өшірулі</string>
+    <string name="dolby_volume_leveler_title">Дыбыс деңгейін теңестіргіш</string>
+    <string name="dolby_volume_leveler_summary">Динамиктегі дыбыстық күшті теңестіреді. Мазмұн өзгергенде дыбыс күшейіп, әлсіреп отыруы мүмкін.</string>
     <string name="category_dolby_music_title">Музыка режимі</string>
     <string name="dolby_ieq_preset_title">Дыбыс әсері</string>
     <string name="dolby_ieq_preset_none">Жоқ</string>

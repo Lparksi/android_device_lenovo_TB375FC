@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">ຮູບເງົາ</string>
     <string name="dolby_profile_music">ເພງ</string>
     <string name="dolby_mode_off">ປິດ</string>
+    <string name="dolby_volume_leveler_title">ລະດັບສຽງສະເໝີ</string>
+    <string name="dolby_volume_leveler_summary">ເຮັດໃຫ້ສຽງຢູ່ລຳໂພງສະເໝີກັນ. ສາມາດເຮັດໃຫ້ສຽງຂຶ້ນ ແລະ ລົງຕາມການປ່ຽນແປງຂອງເນື້ອຫາ.</string>
     <string name="category_dolby_music_title">ໂໝດເພງ</string>
     <string name="dolby_ieq_preset_title">ເອັບເຟັກສຽງ</string>
     <string name="dolby_ieq_preset_none">ບໍ່ມີ</string>

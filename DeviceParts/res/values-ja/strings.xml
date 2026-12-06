@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">映画</string>
     <string name="dolby_profile_music">音楽</string>
     <string name="dolby_mode_off">オフ</string>
+    <string name="dolby_volume_leveler_title">ボリュームレベル러</string>
+    <string name="dolby_volume_leveler_summary">スピーカーの音量を均一にします。コンテンツの変化に伴い、音量が上がったり下がったりする場合があります。</string>
     <string name="category_dolby_music_title">音楽モード</string>
     <string name="dolby_ieq_preset_title">サウンド効果</string>
     <string name="dolby_ieq_preset_none">なし</string>

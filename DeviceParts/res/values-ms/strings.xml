@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Filem</string>
     <string name="dolby_profile_music">Muzik</string>
     <string name="dolby_mode_off">Mati</string>
+    <string name="dolby_volume_leveler_title">Pemerataan volum</string>
+    <string name="dolby_volume_leveler_summary">Memadatkan kuat suara pada pembesar suara. Boleh menyebabkan volum naik dan turun semasa kandungan berubah.</string>
     <string name="category_dolby_music_title">Mod muzik</string>
     <string name="dolby_ieq_preset_title">Kesan bunyi</string>
     <string name="dolby_ieq_preset_none">Tiada</string>

@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Filma</string>
     <string name="dolby_profile_music">Musika</string>
     <string name="dolby_mode_off">Desaktibatuta</string>
+    <string name="dolby_volume_leveler_title">Soinu-maila berdintzailea</string>
+    <string name="dolby_volume_leveler_summary">Bozkalariaren soinu-maila berdintzen du. Bolumena igo eta jaits daiteke edukia aldatzen doan heinean.</string>
     <string name="category_dolby_music_title">Musika-modua</string>
     <string name="dolby_ieq_preset_title">Soinu-efektua</string>
     <string name="dolby_ieq_preset_none">Bat ere ez</string>

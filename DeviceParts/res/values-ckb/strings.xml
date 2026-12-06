@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">فیلم</string>
     <string name="dolby_profile_music">مۆسیقا</string>
     <string name="dolby_mode_off">کوژاوە</string>
+    <string name="dolby_volume_leveler_title">ڕێکخەری ئاستی دەنگ</string>
+    <string name="dolby_volume_leveler_summary">دەنگی سپیکەر یەکسان دەکاتەوە. دەتوانێت دەنگ بەرز و دابنێت کاتێک ناوەڕۆک دەگۆڕێت.</string>
     <string name="category_dolby_music_title">دۆخی مۆسیقا</string>
     <string name="dolby_ieq_preset_title">کاریگەری دەنگ</string>
     <string name="dolby_ieq_preset_none">هیچ</string>

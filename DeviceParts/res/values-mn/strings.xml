@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Кино</string>
     <string name="dolby_profile_music">Хөгжим</string>
     <string name="dolby_mode_off">Унтраалттай</string>
+    <string name="dolby_volume_leveler_title">Дууны түвшин тэгшлэгч</string>
+    <string name="dolby_volume_leveler_summary">Спикер дээрх дууны хүчийг тэгшлэнэ. Агуулга өөрчлөгөхөд дууны хүч өсч, буурах магадлалтай.</string>
     <string name="category_dolby_music_title">Хөгжмийн горим</string>
     <string name="dolby_ieq_preset_title">Дууны эффект</string>
     <string name="dolby_ieq_preset_none">Байхгүй</string>

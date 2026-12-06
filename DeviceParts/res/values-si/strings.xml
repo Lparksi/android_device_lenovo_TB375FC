@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">චිත්‍රපට</string>
     <string name="dolby_profile_music">සංගීතය</string>
     <string name="dolby_mode_off">අක්‍රිය</string>
+    <string name="dolby_volume_leveler_title">වොල්යුම් ලෙවලර්</string>
+    <string name="dolby_volume_leveler_summary">ස්පීකරයේ ශබ්ද තීව්රතාව සමාන කරයි. අන්තර්ගතය වෙනස් වන විට ශබ්ද තීව්රතාව ඉහළ පහළ විය හැක.</string>
     <string name="category_dolby_music_title">සංගීත මාදිලිය</string>
     <string name="dolby_ieq_preset_title">ශබ්ද ප්‍රයෝගය</string>
     <string name="dolby_ieq_preset_none">කිසිවක් නැත</string>

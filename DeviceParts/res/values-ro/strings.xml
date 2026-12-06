@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Muzică</string>
     <string name="dolby_mode_off">Dezactivat</string>
+    <string name="dolby_volume_leveler_title">Egalizator de volum</string>
+    <string name="dolby_volume_leveler_summary">Egalizează intensitatea sunetului de la difuzor. Poate face ca volumul să crească și să scadă pe măsură ce conținutul se schimbă.</string>
     <string name="category_dolby_music_title">Mod Muzică</string>
     <string name="dolby_ieq_preset_title">Efect sonor</string>
     <string name="dolby_ieq_preset_none">Niciunul</string>

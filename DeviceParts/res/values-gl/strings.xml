@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Película</string>
     <string name="dolby_profile_music">Música</string>
     <string name="dolby_mode_off">Desactivado</string>
+    <string name="dolby_volume_leveler_title">Igualador de volume</string>
+    <string name="dolby_volume_leveler_summary">Iguala a intensidade do altofalante. Pode facer que o volume suba e baixa a medida que cambia o contido.</string>
     <string name="category_dolby_music_title">Modo Música</string>
     <string name="dolby_ieq_preset_title">Efecto de son</string>
     <string name="dolby_ieq_preset_none">Ningún</string>

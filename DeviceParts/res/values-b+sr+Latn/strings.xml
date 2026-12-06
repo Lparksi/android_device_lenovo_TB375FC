@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Muzika</string>
     <string name="dolby_mode_off">Isključeno</string>
+    <string name="dolby_volume_leveler_title">Izjednačavanje jačine zvuka</string>
+    <string name="dolby_volume_leveler_summary">Izjednačava jačinu zvuka na zvučniku. Jačina može da raste i opada kako se sadržaj menja.</string>
     <string name="category_dolby_music_title">Režim „Muzika“</string>
     <string name="dolby_ieq_preset_title">Zvučni efekat</string>
     <string name="dolby_ieq_preset_none">Ništa</string>

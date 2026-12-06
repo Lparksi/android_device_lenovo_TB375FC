@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">मुभी</string>
     <string name="dolby_profile_music">म्युजिक</string>
     <string name="dolby_mode_off">बन्द</string>
+    <string name="dolby_volume_leveler_title">भोल्युम लेभलर</string>
+    <string name="dolby_volume_leveler_summary">स्पिकरको आवाज बराबर राख्छ। सामग्री परिवर्तन हुँदा आवाज माथि-तल हुन सक्छ।</string>
     <string name="category_dolby_music_title">म्युजिक मोड</string>
     <string name="dolby_ieq_preset_title">साउन्ड इफेक्ट</string>
     <string name="dolby_ieq_preset_none">कुनै पनि होइन</string>

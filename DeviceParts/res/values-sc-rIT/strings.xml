@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Mùsica</string>
     <string name="dolby_mode_off">Disativadu</string>
+    <string name="dolby_volume_leveler_title">Igoryadore de su volumi</string>
+    <string name="dolby_volume_leveler_summary">Igoryat su fortza de su coltor vocale. Su volumi pò auncurrare e scenghere cando cambiat su cuntenidu.</string>
     <string name="category_dolby_music_title">Modalidade mùsica</string>
     <string name="dolby_ieq_preset_title">Efeito sonoru</string>
     <string name="dolby_ieq_preset_none">Perunu</string>

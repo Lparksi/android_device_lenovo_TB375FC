@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">സിനിമ</string>
     <string name="dolby_profile_music">സംഗീതം</string>
     <string name="dolby_mode_off">ഓഫ്</string>
+    <string name="dolby_volume_leveler_title">വാള്യൂം ലെവലർ</string>
+    <string name="dolby_volume_leveler_summary">സ്പീക്കറിലെ ശബ്ദത്തിന്റെ തീവ്രത നിരപ്പാക്കുന്നു. ഉള്ളടക്കം മാറുമ്പോൾ ശബ്ദം കൂടാനും കുറയാനും ഇടയുണ്ടാകും.</string>
     <string name="category_dolby_music_title">സംഗീത മോഡ്</string>
     <string name="dolby_ieq_preset_title">ശബ്‌ദ ഇഫക്റ്റ്</string>
     <string name="dolby_ieq_preset_none">ഒന്നുമില്ല</string>

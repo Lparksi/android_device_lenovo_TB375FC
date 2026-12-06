@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">فیلم</string>
     <string name="dolby_profile_music">موسیقی</string>
     <string name="dolby_mode_off">خاموش</string>
+    <string name="dolby_volume_leveler_title">هم‌سطح‌کنندهٔ صدا</string>
+    <string name="dolby_volume_leveler_summary">صدای بلندگو را یکنواخت می‌کند. ممکن است با تغییر محتوا، صدا بالا و پایین شود.</string>
     <string name="category_dolby_music_title">حالت موسیقی</string>
     <string name="dolby_ieq_preset_title">جلوه صوتی</string>
     <string name="dolby_ieq_preset_none">هیچ‌کدام</string>

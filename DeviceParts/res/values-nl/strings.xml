@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Film</string>
     <string name="dolby_profile_music">Muziek</string>
     <string name="dolby_mode_off">Uit</string>
+    <string name="dolby_volume_leveler_title">Volume-nivellering</string>
+    <string name="dolby_volume_leveler_summary">Maakt het geluid op de luidspreker gelijk. Kan ertoe leiden dat het volume stijgt en daalt terwijl de inhoud verandert.</string>
     <string name="category_dolby_music_title">Muziekmodus</string>
     <string name="dolby_ieq_preset_title">Geluidseffect</string>
     <string name="dolby_ieq_preset_none">Geen</string>

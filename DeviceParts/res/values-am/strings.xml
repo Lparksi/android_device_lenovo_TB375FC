@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">ፊልም</string>
     <string name="dolby_profile_music">ሙዚቃ</string>
     <string name="dolby_mode_off">ጠፍቷል</string>
+    <string name="dolby_volume_leveler_title">ድምር መጠን አራመዳ</string>
+    <string name="dolby_volume_leveler_summary">በስፔክር ውስጥ ያለውን ድምር እኩል ያደርጋል። ይዘቱ ሲተካ ድምሩ ማድረቅና መቀነት ሊያደርግ ይችላል።</string>
     <string name="category_dolby_music_title">የሙዚቃ ሁነታ</string>
     <string name="dolby_ieq_preset_title">የድምጽ ተፅዕኖ</string>
     <string name="dolby_ieq_preset_none">ምንም</string>

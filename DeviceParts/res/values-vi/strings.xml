@@ -84,6 +84,8 @@
     <string name="dolby_profile_movie">Phim</string>
     <string name="dolby_profile_music">Nhạc</string>
     <string name="dolby_mode_off">Tắt</string>
+    <string name="dolby_volume_leveler_title">Cân bằng âm lượng</string>
+    <string name="dolby_volume_leveler_summary">Cân bằng độ lớn âm thanh trên loa. Âm lượng có thể tăng và giảm khi nội dung thay đổi.</string>
     <string name="category_dolby_music_title">Chế độ nhạc</string>
     <string name="dolby_ieq_preset_title">Hiệu ứng âm thanh</string>
     <string name="dolby_ieq_preset_none">Không</string>
