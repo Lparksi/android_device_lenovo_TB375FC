@@ -81,6 +81,8 @@ hardware test.
   <project name="etnperlong/android_device_lenovo_TB375FC" path="device/lenovo/TB375FC" remote="tb375fc" revision="derpfest-17" />
   <project name="etnperlong/android_vendor_lenovo_TB375FC" path="vendor/lenovo/TB375FC" remote="tb375fc" revision="derpfest-17" />
   <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="github" revision="lineage-24.0" />
+  <remove-project name="android_frameworks_base" />
+  <project name="etnperlong/android_frameworks_base" path="frameworks/base" remote="tb375fc" revision="17-TB375FC" />
 </manifest>
 ```
 
@@ -89,6 +91,16 @@ device; `lineage.dependencies` pins its branch for roomservice as well.
 The optional reference kernel checkout can use `derpfest-17` from
 `etnperlong/android_device_lenovo_TB375FC-kernel` after that branch is published.
 It is not required by the manifest above.
+
+`frameworks/base` is replaced by `etnperlong/android_frameworks_base`
+`17-TB375FC`: DerpFest's branch `17` with DerpFest's `d8dab4182d` ("base: Raise
+Face Unlock strength level") reverted, so Sense registers as a WEAK biometric
+as in AOSPA, crDroid and PixelOS. Sense matches camera frames outside the TEE
+and cannot mint Keystore auth tokens; declared STRONG, apps that bind a
+Keystore key to biometrics (Bitwarden) offered it and then failed. The revert
+is also exported to `patches/frameworks_base/`. The fork's `17` mirrors
+DerpFest's `17`; rebase `17-TB375FC` onto it when DerpFest updates
+`frameworks/base`.
 
 DerpFest 17 manifest: <https://github.com/DerpFest-AOSP/android_manifest/tree/17>.
 DerpFest's common configuration sets `WITH_GMS:=true`; the device identifies
