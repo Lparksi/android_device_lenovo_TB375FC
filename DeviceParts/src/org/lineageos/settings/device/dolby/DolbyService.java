@@ -35,9 +35,10 @@ import java.util.Map;
  * equalizer gains are applied to Dynamic, Movie and Music, matching stock's three enabled GEQs;
  * the intelligent equalizer remains Music-only and the dialogue enhancer Movie-only. Dynamic
  * retains stock's media-steered IEQ and dialogue enhancer at amount 4; this service leaves both
- * parameters untouched. Settings are re-applied at boot and after audioserver restarts because
- * daxService restores only part of them (not the dialogue enhancer switch). On first start
- * Secure keys are filled from the effect so the screens show the tuning defaults.
+ * parameters untouched. The speaker volume leveler of the three modes follows our switch.
+ * Settings are re-applied at boot and after audioserver restarts because daxService restores
+ * only part of them (not the dialogue enhancer switch). On first start Secure keys are filled
+ * from the effect so the screens show the tuning defaults.
  */
 public class DolbyService extends Service {
     private static final String TAG = "DolbyService";
@@ -97,7 +98,7 @@ public class DolbyService extends Service {
             for (String key : new String[] {DolbySettings.KEY_PROFILE,
                     DolbySettings.KEY_APP_PROFILES_ENABLED, DolbySettings.KEY_APP_PROFILES,
                     DolbySettings.KEY_IEQ_PRESET, DolbySettings.KEY_GEQ_GAINS,
-                    DolbySettings.KEY_DIALOGUE_LEVEL}) {
+                    DolbySettings.KEY_DIALOGUE_LEVEL, DolbySettings.KEY_VOLUME_LEVELER}) {
                 mResolver.registerContentObserver(
                         Settings.Secure.getUriFor(key), false, mObserver);
             }
@@ -145,6 +146,8 @@ public class DolbyService extends Service {
                 applyGeqGains(effect);
             } else if (DolbySettings.KEY_DIALOGUE_LEVEL.equals(key)) {
                 applyDialogueLevel(effect);
+            } else if (DolbySettings.KEY_VOLUME_LEVELER.equals(key)) {
+                applyVolumeLeveler(effect);
             }
         } finally {
             effect.release();
@@ -159,6 +162,7 @@ public class DolbyService extends Service {
                 applyIeqPreset(effect);
                 applyGeqGains(effect);
                 applyDialogueLevel(effect);
+                applyVolumeLeveler(effect);
             } finally {
                 effect.release();
             }
@@ -290,6 +294,23 @@ public class DolbyService extends Service {
             }
         } catch (RuntimeException e) {
             Log.w(TAG, "Failed to set the dialogue enhancer", e);
+        }
+    }
+
+    /**
+     * Stock tuning enables the leveler on the speaker of every profile; on short, loudly
+     * mastered clips it audibly pumps between speech and music, so it is opt-in here.
+     */
+    private void applyVolumeLeveler(DolbyEffect effect) {
+        final int[] enable = {DolbySettings.isVolumeLevelerOn(mResolver) ? 1 : 0};
+        for (int profile = DolbySettings.PROFILE_DYNAMIC;
+                profile <= DolbySettings.PROFILE_MUSIC; profile++) {
+            try {
+                effect.setForPort(profile, DolbyEffect.PORT_INTERNAL_SPEAKER,
+                        DolbyEffect.PARAM_VOLUME_LEVELER_ENABLE, enable);
+            } catch (RuntimeException e) {
+                Log.w(TAG, "Failed to set the volume leveler for profile " + profile, e);
+            }
         }
     }
 }

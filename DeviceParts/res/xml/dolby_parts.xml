@@ -11,6 +11,12 @@
         android:title="@string/dolby_mode_title"
         android:persistent="false" />
 
+    <SwitchPreferenceCompat
+        android:key="dolby_volume_leveler"
+        android:title="@string/dolby_volume_leveler_title"
+        android:summary="@string/dolby_volume_leveler_summary"
+        android:persistent="false" />
+
     <PreferenceCategory
         android:key="category_dolby_geq"
         android:title="@string/dolby_geq_title">

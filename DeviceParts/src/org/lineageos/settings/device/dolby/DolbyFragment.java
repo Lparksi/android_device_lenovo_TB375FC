@@ -16,6 +16,7 @@ import androidx.preference.ListPreference;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.SeekBarPreference;
+import androidx.preference.SwitchPreferenceCompat;
 
 import com.android.settingslib.widget.SettingsBasePreferenceFragment;
 
@@ -36,12 +37,14 @@ public class DolbyFragment extends SettingsBasePreferenceFragment
     private static final String KEY_MODE = "dolby_mode";
     private static final String KEY_IEQ_PRESET = "dolby_ieq_preset";
     private static final String KEY_DIALOGUE_LEVEL = "dolby_dialogue_level";
+    private static final String KEY_VOLUME_LEVELER = "dolby_volume_leveler";
     /** Card value for Dolby off; the DAX profiles are 0 and up. */
     private static final int MODE_OFF = -1;
 
     private ContentResolver mResolver;
     private OptionCardsPreference mMode;
     private ListPreference mIeqPreset;
+    private SwitchPreferenceCompat mVolumeLeveler;
     private PreferenceCategory mGeqCategory;
     private SeekBarPreference mDialogueLevel;
     private PreferenceCategory mMusicCategory;
@@ -64,6 +67,7 @@ public class DolbyFragment extends SettingsBasePreferenceFragment
 
         mMode = findPreference(KEY_MODE);
         mIeqPreset = findPreference(KEY_IEQ_PRESET);
+        mVolumeLeveler = findPreference(KEY_VOLUME_LEVELER);
         mGeqCategory = findPreference("category_dolby_geq");
         mDialogueLevel = findPreference(KEY_DIALOGUE_LEVEL);
         mMusicCategory = findPreference("category_dolby_music");
@@ -87,6 +91,7 @@ public class DolbyFragment extends SettingsBasePreferenceFragment
 
         mMode.setOnPreferenceChangeListener(this);
         mIeqPreset.setOnPreferenceChangeListener(this);
+        mVolumeLeveler.setOnPreferenceChangeListener(this);
         mDialogueLevel.setOnPreferenceChangeListener(this);
         DisclaimerFooter.setUp(this, "dolby_footer", R.string.disclaimer_dolby_message);
     }
@@ -98,6 +103,7 @@ public class DolbyFragment extends SettingsBasePreferenceFragment
                 Settings.Global.getUriFor(DolbySettings.GLOBAL_DAP_STATE), false, mStateObserver);
         mIeqPreset.setValue(String.valueOf(DolbySettings.getIeqPreset(mResolver)));
         mDialogueLevel.setValue(DolbySettings.getDialogueLevel(mResolver));
+        mVolumeLeveler.setChecked(DolbySettings.isVolumeLevelerOn(mResolver));
         updateState();
     }
 
@@ -116,6 +122,7 @@ public class DolbyFragment extends SettingsBasePreferenceFragment
         mMusicCategory.setEnabled(on);
         mMovieCategory.setEnabled(on);
         mGeqCategory.setVisible(on);
+        mVolumeLeveler.setVisible(on);
         mAppsCategory.setEnabled(on);
     }
 
@@ -136,6 +143,8 @@ public class DolbyFragment extends SettingsBasePreferenceFragment
                         Integer.parseInt((String) newValue));
             case KEY_DIALOGUE_LEVEL:
                 return DolbySettings.putDialogueLevel(mResolver, (Integer) newValue);
+            case KEY_VOLUME_LEVELER:
+                return DolbySettings.putVolumeLevelerOn(mResolver, (Boolean) newValue);
             default:
                 return false;
         }

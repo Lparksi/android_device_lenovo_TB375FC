@@ -102,6 +102,8 @@
     <string name="dolby_profile_movie">Movie</string>
     <string name="dolby_profile_music">Music</string>
     <string name="dolby_mode_off">Off</string>
+    <string name="dolby_volume_leveler_title">Volume leveler</string>
+    <string name="dolby_volume_leveler_summary">Evens out loudness on the speaker. May make the volume rise and fall as content changes.</string>
     <string name="category_dolby_music_title">Music mode</string>
     <string name="dolby_ieq_preset_title">Sound effect</string>
     <string name="dolby_ieq_preset_none">None</string>

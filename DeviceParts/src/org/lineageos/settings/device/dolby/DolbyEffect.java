@@ -37,6 +37,7 @@ final class DolbyEffect {
     private static final int CMD_PROFILE_PORT = 0x02000000;
 
     // com.dolby.dax.DsParams ids.
+    static final int PARAM_VOLUME_LEVELER_ENABLE = 103;
     static final int PARAM_IEQ_PRESET = 104;
     static final int PARAM_DIALOG_ENHANCER_ENABLE = 105;
     static final int PARAM_DIALOG_ENHANCER_AMOUNT = 108;

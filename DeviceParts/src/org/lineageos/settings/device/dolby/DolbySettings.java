@@ -25,7 +25,8 @@ import java.util.TreeMap;
  * parameters are stored in Secure keys that DolbyService applies: the intelligent equalizer
  * preset is Music-only, graphic equalizer gains are shared by Dynamic, Movie and Music, and the
  * dialogue enhancer is Movie-only. The mode is the default; apps may have their own mode, as
- * stock ZuiAudioWhitelist does while they play audio.
+ * stock ZuiAudioWhitelist does while they play audio. The speaker volume leveler, on in every
+ * stock profile, is off by default: it makes the level rise and fall as content changes.
  */
 public final class DolbySettings {
     /** Owned by daxService: 1 = Dolby on. */
@@ -41,6 +42,8 @@ public final class DolbySettings {
     public static final String KEY_GEQ_GAINS = "tb375fc_dolby_geq_gains";
     /** Movie dialogue enhancer level: 0 off, 1..DIALOGUE_MAX amount. */
     public static final String KEY_DIALOGUE_LEVEL = "tb375fc_dolby_dialogue_level";
+    /** 1 = speaker volume leveler on in Dynamic, Movie and Music; stock tuning has it on. */
+    public static final String KEY_VOLUME_LEVELER = "tb375fc_dolby_volume_leveler";
     /** 1 = use the app modes. */
     public static final String KEY_APP_PROFILES_ENABLED = "tb375fc_dolby_app_profiles_enabled";
     /** App modes set by the user, "package=mode,...", overriding the recommended ones. */
@@ -102,6 +105,14 @@ public final class DolbySettings {
 
     public static boolean putDialogueLevel(ContentResolver cr, int level) {
         return Settings.Secure.putInt(cr, KEY_DIALOGUE_LEVEL, clamp(level, 0, DIALOGUE_MAX));
+    }
+
+    public static boolean isVolumeLevelerOn(ContentResolver cr) {
+        return Settings.Secure.getInt(cr, KEY_VOLUME_LEVELER, 0) != 0;
+    }
+
+    public static boolean putVolumeLevelerOn(ContentResolver cr, boolean on) {
+        return Settings.Secure.putInt(cr, KEY_VOLUME_LEVELER, on ? 1 : 0);
     }
 
     public static int[] getGeqGains(ContentResolver cr) {
