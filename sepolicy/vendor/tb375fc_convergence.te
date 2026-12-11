@@ -21,6 +21,8 @@ allow init_insmod_sh init_insmod_sh:key { write };
 allow init_insmod_sh kernel:process { setsched };
 allow init_insmod_sh proc_cmdline:file { getattr open read };
 allow mtk_hal_audio sysfs_devinfo:file { open read };
+# The MediaTek MP3 decoder reads atag,devinfo during initialization.
+allow mtk_hal_c2 sysfs_devinfo:file { getattr open read };
 allow mtk_hal_camera sysfs_devinfo:file { open read };
 allow mtk_hal_power graphics_device:chr_file { ioctl open read write };
 allow mtk_hal_pq hal_graphics_composer_default:binder { call };
