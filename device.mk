@@ -423,10 +423,6 @@ PRODUCT_PACKAGES += \
     SystemUIDeviceOverlay \
     WifiResDeviceOverlay
 
-# Locale-to-timezone first-boot mapping (Setup Wizard picks region -> we set TZ).
-PRODUCT_COPY_FILES += \
-    device/lenovo/TB375FC/rootdir/etc/init/locale-to-timezone.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/locale-to-timezone.rc
-
 # AIDL backward-compat NDK libs for vendor-frozen-at-API-34 binaries. Stock HALs
 # link against older AIDL versions that AOSP A16 only builds the current version
 # of by default. Soong's aidl_interface generates one .so per frozen version;
