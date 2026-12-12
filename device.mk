@@ -255,6 +255,13 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/audio/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml
 
+# 20 media steps instead of 15. Stock's gain table jumps up to 8 dB per step;
+# 20 steps sample the same curves (4 new steps per 3 stock steps), at about
+# 3 dB per step. The safe-volume warning index moves from 10 to 13 to match
+# (overlay/FrameworkResDeviceOverlay).
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.config.media_vol_steps=20
+
 # Lenovo Tab Pen Plus identity props. The Lenovo touchscreen-service AIDL HAL
 # reads these to recognise pen capabilities and wire up the pen event device.
 # VID 0x17EF = Lenovo, PID 0x617F = Tab Pen Plus (BT companion).

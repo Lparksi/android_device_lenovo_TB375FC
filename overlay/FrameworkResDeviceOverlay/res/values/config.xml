@@ -154,4 +154,11 @@
     -->
     <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
     <bool name="config_enableWifiDisplay">true</bool>
+
+    <!--
+        Hearing-safety warning on wired headphones. AudioService uses this index
+        as is, without scaling it to ro.config.media_vol_steps. Stock: 10 of 15
+        steps (-16 dB on the headset curve); 13 of our 20 steps is -16.7 dB.
+    -->
+    <integer name="config_safe_media_volume_index">13</integer>
 </resources>
