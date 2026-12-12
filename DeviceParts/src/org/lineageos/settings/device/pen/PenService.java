@@ -28,7 +28,7 @@ import android.util.ArraySet;
 import android.util.Log;
 
 import org.lineageos.settings.device.R;
-import org.lineageos.settings.device.display.PenConnectionState;
+import org.lineageos.settings.device.display.PenPairingState;
 
 import java.io.FileOutputStream;
 import java.io.IOException;
@@ -54,8 +54,9 @@ import java.util.Set;
  * reconnecting the pen when the controller reports its address (UEVENT_TO=PEN_FRAMEWORK). The mode
  * is turned off (0) once no Lenovo pen is paired.
  *
- * The connection state also goes to DisplayPolicyService ({@link PenConnectionState}), which
- * holds the 120 Hz cap while a pen is connected because the pen does not work at 144 Hz.
+ * Whether a Lenovo pen is paired (pen mode on) also goes to DisplayPolicyService
+ * ({@link PenPairingState}), which holds the 120 Hz cap meanwhile because the pen does not work
+ * at 144 Hz; it follows the pen mode, not the Bluetooth link, since the pen draws without it.
  *
  * When a Lenovo pen connects, its type, picture and settings provider are published as Bluetooth
  * metadata, its firmware version is read ({@link PenFirmwareReader}), and its battery level is
@@ -204,8 +205,8 @@ public class PenService extends Service {
         }
         mHidHost = null;
         mHandler.removeCallbacksAndMessages(null);
-        // Connections are no longer tracked; do not leave the refresh-rate cap held.
-        PenConnectionState.set(false);
+        // Pairing is no longer tracked; do not leave the refresh-rate cap held.
+        PenPairingState.set(false);
     }
 
     private void onHidHostConnected(BluetoothProfile proxy) {
@@ -272,9 +273,9 @@ public class PenService extends Service {
     }
 
     private void applyPenMode() {
-        PenConnectionState.set(!mConnectedPens.isEmpty());
         final String[] mode = !mConnectedPens.isEmpty() ? MODE_CONNECTED
                 : !mPairedPens.isEmpty() ? MODE_PAIRED : MODE_OFF;
+        PenPairingState.set(mode != MODE_OFF);
         if (mode == mAppliedMode) {
             return;
         }

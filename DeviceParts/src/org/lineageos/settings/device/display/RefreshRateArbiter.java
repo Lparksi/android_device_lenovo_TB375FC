@@ -22,7 +22,7 @@ final class RefreshRateArbiter {
 
     private boolean mScreenOn = true;
     private boolean mStylusActive;
-    private boolean mPenConnected;
+    private boolean mPenPaired;
     private boolean mReadingMode;
     private boolean mReadingLowRefresh;
     private float mUserMinHz;
@@ -46,9 +46,9 @@ final class RefreshRateArbiter {
         mStylusActive = active && mScreenOn;
     }
 
-    /** A Lenovo pen is connected over Bluetooth; unlike stylus activity it survives sleep. */
-    void setPenConnected(boolean connected) {
-        mPenConnected = connected;
+    /** A Lenovo pen is paired (pen mode on); unlike stylus activity it survives sleep. */
+    void setPenPaired(boolean paired) {
+        mPenPaired = paired;
     }
 
     void setReadingMode(boolean readingMode, boolean lowRefreshEnabled) {
@@ -76,7 +76,7 @@ final class RefreshRateArbiter {
             return NO_LIMIT;
         }
         float cap = Float.POSITIVE_INFINITY;
-        if (mStylusActive || mPenConnected) {
+        if (mStylusActive || mPenPaired) {
             cap = Math.min(cap, mStylusCapHz);
         }
         if (mReadingMode && mReadingLowRefresh) {
