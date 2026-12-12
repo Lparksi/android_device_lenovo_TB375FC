@@ -245,6 +245,16 @@ PRODUCT_SYSTEM_PROPERTIES += \
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/power/powerscntbl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerscntbl.xml
 
+# Media volume curves. Stock ZUI's MediaTek audio policy takes media volume
+# from the vendor gain table (audio_param/PlaybackVolDigi_AudioParam.xml);
+# AOSP uses the XML curves, whose default media curve leaves the lowest step
+# at about -53 dB, too loud on earphones. configs/audio/audio_policy_volumes.xml
+# is stock's file with the gain table's headset, USB and speaker steps as
+# curves (lowest step -62 / -60 / -54 dB), top step kept at 0 dB.
+# proprietary-files.txt only extracts the stock copy (EXTRACT_ONLY).
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/audio/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml
+
 # Lenovo Tab Pen Plus identity props. The Lenovo touchscreen-service AIDL HAL
 # reads these to recognise pen capabilities and wire up the pen event device.
 # VID 0x17EF = Lenovo, PID 0x617F = Tab Pen Plus (BT companion).

@@ -57,6 +57,11 @@
 # configs/power/powerscntbl.xml, the stock table plus the INTERACTION and
 # GAME_LOADING scenarios. Diff the two after an update.
 #
+# vendor/etc/audio_policy_volumes.xml is EXTRACT_ONLY: device.mk installs
+# configs/audio/audio_policy_volumes.xml, the stock file with media curves for
+# headsets, USB audio and the speaker taken from stock's MediaTek gain table.
+# Diff the two after an update.
+#
 # Do not list the stock vibrator HAL (vendor/bin/hw/android.hardware.vibrator-
 # service.mediatek, vibrator-mtk-default.rc, vibrator-mtk-default.xml) or
 # android.hardware.vibrator-V2-ndk.so, which only it links. TB375FC/TB373FU
@@ -497,7 +502,7 @@ vendor/etc/audio_policy_configuration_a2dp_offload_disabled.xml
 vendor/etc/audio_policy_configuration_a2dp_offload_disabled_cg_enabled.xml
 vendor/etc/audio_policy_configuration_a2dp_offload_enable_cg_enable.xml
 vendor/etc/audio_policy_configuration_bluetooth_legacy_hal.xml
-vendor/etc/audio_policy_volumes.xml
+vendor/etc/audio_policy_volumes.xml;EXTRACT_ONLY
 vendor/etc/aurisys_config.xml
 vendor/etc/aurisys_config_hifi3.xml
 vendor/etc/aurisys_config_rv.xml
