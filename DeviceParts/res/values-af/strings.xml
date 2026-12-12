@@ -50,7 +50,7 @@
     <string name="category_cover_title">Omslag</string>
     <string name="category_misc_title">Ander</string>
     <string name="pen_refresh_cap_title">Beperk tot 120 Hz wanneer die stilus gebruik word</string>
-    <string name="pen_refresh_cap_summary">Die aktiewe stilus werk slegs tot 120 Hz. Die beperking geld terwyl die amptelike Lenovo-stilus via Bluetooth gekoppel is en vir 10 sekondes ná die laaste stilusinvoer.</string>
+    <string name="pen_refresh_cap_summary">Die aktiewe stilus werk slegs tot 120 Hz. Die beperking geld terwyl \'n amptelike Lenovo-stilus gepaar is, selfs wanneer dit nie gekoppel is nie, en vir 10 sekondes ná die laaste stilusinvoer. Wanneer die beperking af is, werk die stilus nie op 144 Hz nie.</string>
     <string name="reading_low_refresh_title">30 Hz in leesmodus</string>
     <string name="reading_low_refresh_summary">Verlaag die verversingstempo wanneer leesmodus aan is</string>
     <string name="reading_low_refresh_unavailable">Leesmodus is nie beskikbaar nie</string>

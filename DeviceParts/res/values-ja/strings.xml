@@ -50,7 +50,7 @@
     <string name="category_cover_title">カバー</string>
     <string name="category_misc_title">その他</string>
     <string name="pen_refresh_cap_title">ペンの使用中は 120 Hz に制限</string>
-    <string name="pen_refresh_cap_summary">アクティブペンは最大 120 Hz まで対応しています。Lenovo 公式ペンが Bluetooth で接続されている間、および最後のペン入力から 10 秒間はこの制限が適用されます。</string>
+    <string name="pen_refresh_cap_summary">アクティブペンは最大 120 Hz まで対応しています。Lenovo 公式ペンがペアリングされている間、未接続の場合でも、および最後のペン入力から 10 秒間はこの制限が適用されます。この制限をオフにすると、ペンは 144 Hz では動作しません。</string>
     <string name="reading_low_refresh_title">読書モード時に 30 Hz を使用</string>
     <string name="reading_low_refresh_summary">読書モードがオンのときにリフレッシュレートを下げます</string>
     <string name="reading_low_refresh_unavailable">読書モードは利用できません</string>

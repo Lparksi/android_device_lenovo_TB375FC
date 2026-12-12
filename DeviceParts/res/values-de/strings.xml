@@ -50,7 +50,7 @@
     <string name="category_cover_title">Cover</string>
     <string name="category_misc_title">Sonstiges</string>
     <string name="pen_refresh_cap_title">Bei Verwendung des Eingabestifts auf 120 Hz begrenzen</string>
-    <string name="pen_refresh_cap_summary">Aktive Eingabestifte unterstützen bis zu 120 Hz. Diese Begrenzung gilt, solange ein offizieller Lenovo-Eingabestift über Bluetooth verbunden ist, sowie 10 Sekunden nach der letzten Stifteingabe.</string>
+    <string name="pen_refresh_cap_summary">Aktive Eingabestifte unterstützen bis zu 120 Hz. Diese Begrenzung gilt, solange ein offizieller Lenovo-Eingabestift gepaart ist, auch wenn er nicht verbunden ist, sowie 10 Sekunden nach der letzten Stifteingabe. Ist die Begrenzung deaktiviert, funktioniert der Stift bei 144 Hz nicht.</string>
     <string name="reading_low_refresh_title">30 Hz im Lesemodus</string>
     <string name="reading_low_refresh_summary">Bildwiederholrate bei aktiviertem Lesemodus senken</string>
     <string name="reading_low_refresh_unavailable">Lesemodus nicht verfügbar</string>

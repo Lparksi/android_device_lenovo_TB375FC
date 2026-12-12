@@ -50,7 +50,7 @@
     <string name="category_cover_title">መያዣ</string>
     <string name="category_misc_title">ሌሎች</string>
     <string name="pen_refresh_cap_title">ስታይለስ ሲጠቀሙ ወደ 120 ኸርዝ ገድብ</string>
-    <string name="pen_refresh_cap_summary">ንቁው ስታይለስ እስከ 120 ኸርዝ ብቻ ይሠራል። ይፋዊ የLenovo ስታይለስ በBluetooth ተገናኝቶ ሲሆን እና ከመጨረሻው የስታይለስ ግቤት በኋላ ለ10 ሰከንድ ገደቡ ይተገበራል።</string>
+    <string name="pen_refresh_cap_summary">ንቁው ስታይለስ እስከ 120 ኸርዝ ብቻ ይሠራል። ይፋዊ የLenovo ስታይለስ ተጠቅመው ሲሆን፣ ከመነሻው ጋር ቢቀጥለውም፣ እና ከመጨረሻው የስታይለስ ግቤት በኋላ ለ10 ሰከንድ ገደቡ ይተገበራል። ገደቡ ሲያቋርጥ፣ ስታይለስ በ144 ኸርዝ አይሠራም።</string>
     <string name="reading_low_refresh_title">በንባብ ሁነታ 30 ኸርዝ</string>
     <string name="reading_low_refresh_summary">የንባብ ሁነታ ሲበራ የማደስ ፍጥነቱን ዝቅ አድርግ</string>
     <string name="reading_low_refresh_unavailable">የንባብ ሁነታ አይገኝም</string>

@@ -50,7 +50,7 @@
     <string name="category_cover_title">Capa</string>
     <string name="category_misc_title">Outro</string>
     <string name="pen_refresh_cap_title">Limitar a 120 Hz ao usar a caneta</string>
-    <string name="pen_refresh_cap_summary">A caneta ativa funciona somente até 120 Hz. O limite se aplica enquanto uma caneta oficial da Lenovo estiver conectada via Bluetooth e por 10 segundos após o último toque da caneta.</string>
+    <string name="pen_refresh_cap_summary">A caneta ativa funciona somente até 120 Hz. O limite se aplica enquanto uma caneta oficial da Lenovo estiver pareada, mesmo quando não estiver conectada, e por 10 segundos após o último toque da caneta. Com o limite desativado, a caneta não funciona a 144 Hz.</string>
     <string name="reading_low_refresh_title">30 Hz no modo de leitura</string>
     <string name="reading_low_refresh_summary">Reduzir a taxa de atualização enquanto o modo de leitura estiver ativado</string>
     <string name="reading_low_refresh_unavailable">O modo de leitura não está disponível</string>

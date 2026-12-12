@@ -50,7 +50,7 @@
     <string name="category_cover_title">Funda</string>
     <string name="category_misc_title">Otros</string>
     <string name="pen_refresh_cap_title">Limitar a 120 Hz al usar el lápiz óptico</string>
-    <string name="pen_refresh_cap_summary">El lápiz óptico activo solo funciona hasta 120 Hz. El límite se aplica mientras un lápiz óptico oficial de Lenovo está conectado por Bluetooth y durante 10 segundos después de la última entrada.</string>
+    <string name="pen_refresh_cap_summary">El lápiz óptico activo solo funciona hasta 120 Hz. El límite se aplica mientras un lápiz óptico oficial de Lenovo esté emparejado, incluso si no está conectado, y durante 10 segundos después de la última entrada. Con el límite desactivado, el lápiz no funciona a 144 Hz.</string>
     <string name="reading_low_refresh_title">30 Hz en modo de lectura</string>
     <string name="reading_low_refresh_summary">Reducir la frecuencia de actualización mientras el modo de lectura está activado</string>
     <string name="reading_low_refresh_unavailable">El modo de lectura no está disponible</string>
