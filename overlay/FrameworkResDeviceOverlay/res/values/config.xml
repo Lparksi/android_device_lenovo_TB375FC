@@ -93,6 +93,17 @@
     <dimen name="rounded_corner_radius">0dp</dimen>
 
     <!--
+        Status bar height: the dual-shade header is exactly this tall, and its
+        clock/date and status-icon chips (content + 4dp vertical padding) fill
+        LineageOS's 28dp, so they touch the top edge, more so with CJK text,
+        whose line height is larger. 32dp leaves them a margin. Stock ZUI's
+        framework-res uses 39dp.
+    -->
+    <dimen name="status_bar_height_default">32dp</dimen>
+    <dimen name="status_bar_height_portrait">32dp</dimen>
+    <dimen name="status_bar_height_landscape">32dp</dimen>
+
+    <!--
         Light sensor type. "defaultlightsensor" matches AOSP behaviour of
         picking the first TYPE_LIGHT sensor from the HAL. Explicit to mirror
         stock.
