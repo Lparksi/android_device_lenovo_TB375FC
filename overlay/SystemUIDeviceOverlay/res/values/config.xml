@@ -18,4 +18,13 @@
         Settings.Secure.SYSUI_QS_TILES already populated keep their order.
     -->
     <string name="quick_settings_tiles_default_split" translatable="false">wifi,bt,cell,cast,dnd,wallet,airplane,rotation,flashlight,battery,alarm,controls,screenrecord,custom(org.lineageos.settings.device/.dolby.DolbyTile)</string>
+
+    <!--
+        Status bar start padding. The panel has square corners
+        (rounded_corner_radius=0), so nothing else insets the start side, and
+        the AOSP 4dp put the clock almost on the left edge while the status
+        icons end about 28dp from the right edge.
+        16dp puts the clock where the pulled-down shade header draws it.
+    -->
+    <dimen name="status_bar_padding_start">16dp</dimen>
 </resources>
