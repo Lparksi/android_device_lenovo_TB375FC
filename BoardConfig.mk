@@ -149,11 +149,11 @@ VENDOR_SECURITY_PATCH := 2026-08-05
 # from the boot AVB descriptor and hands it to the TEE as the KeyMint boot patch
 # level (stock boot.img carries it). Without it AOSP adds no such prop and key
 # attestation reports bootPatchLevel 0. The boot image only holds the prebuilt
-# GKI kernel (android14-6.1-2026-09_r6), so use that release's patch level and
+# GKI kernel (android14-6.1-2026-12_r1), so use that release's patch level and
 # bump it together with the kernel. init_boot inherits it (core/Makefile).
 # KeyMint upgrades keys when it rises, so it must never go back down on an
 # installed device.
-BOOT_SECURITY_PATCH := 2026-09-05
+BOOT_SECURITY_PATCH := 2026-12-05
 
 # A/B partition
 AB_OTA_UPDATER          := true

@@ -32,13 +32,13 @@ lunch lineage_TB375FC-cp2a-user
 mka bacon
 ```
 
-Kernel prebuilts in `prebuilts/` target Android 14 GKI `6.1.176-android14-11`
-(Google build `g8bc4db3e2da0-ab16799669`, tag
-[`android14-6.1-2026-09_r6`](https://android.googlesource.com/kernel/common/+/refs/tags/android14-6.1-2026-09_r6/)).
+Kernel prebuilts in `prebuilts/` target Android 14 GKI `6.1.182-android14-11`
+(Google build `gdf978b19f956-ab17087230`, tag
+[`android14-6.1-2026-12_r1`](https://android.googlesource.com/kernel/common/+/refs/tags/android14-6.1-2026-12_r1/)).
 The kernel image comes from Google's
-[certified GKI archive](https://dl.google.com/android/gki/gki-certified-boot-android14-6.1-2026-09_r6-gz.zip);
+[certified GKI archive](https://dl.google.com/android/gki/gki-certified-boot-android14-6.1-2026-12_r1-gz.zip);
 the GKI modules come from
-[CI build 16799669](https://ci.android.com/builds/submitted/16799669/kernel_aarch64/latest).
+[CI build 17087230](https://ci.android.com/builds/submitted/17087230/kernel_aarch64/latest).
 The separate `android_device_lenovo_TB375FC-kernel` checkout contains reference
 prebuilts; the build does not consume it.
 
@@ -50,11 +50,11 @@ The GKI copies in `vendor_dlkm` are `bluetooth.ko`, `mii.ko`, `rfkill.ko`, and
 `usbnet.ko`; all 60 `system_dlkm` modules come from the same Google build.
 Preserve module load lists and refresh generated module metadata with the GKI
 update. The current `prebuilts/Image.gz` SHA-256 is
-`4faf6d44bcd8cf22cf9d838ebe498924c1c70be053b4f929107db27f3b3ca79f`;
+`48b69d17e8cdb72dfb4629c7a958cb65189992b1bf4aa98e871ddf9c08bda9d0`;
 the source certified ZIP SHA-256 is
-`996445d77ca06e64ea615cb5597787d99071e31c64df43277df57f20b7399c1e`;
+`b7aaaedf4c839f63cb1441d8da1a8e10627100c5d7f38e38104a4525de0539e9`;
 the source modules archive SHA-256 is
-`a97f2072423dc6e78219fc79d9a66a3541902ef1336ee50b1f14b5dc9e6d6b8a`.
+`40c13040a51de2f7c26caac3eaf1015a453484da1aa9b30ef467a7ee3fc2b2b8`.
 
 A temporary boot-v4 image was packed and unpacked with byte-exact kernel recovery.
 Module imports, CRCs, protected exports and GKI signatures were checked;
