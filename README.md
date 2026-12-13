@@ -256,6 +256,9 @@ carry LE Audio's isochronous channels still needs device validation.
 ### Speaker channels
 The four speakers are driven by Awinic amplifiers whose channel layout follows the screen rotation. The MediaTek audio HAL takes the rotation as the `gsensor_rotation` parameter (it ignores AOSP's `rotation`), which stock ZUI's AudioService sends on every rotation. `DeviceParts` does the same (display rotation 0/90/180/270 → 270/0/90/180, as on stock), also after an audioserver restart, so left and right stay on the correct side in every orientation.
 
+### Analog headsets over USB-C
+Passive USB-C to 3.5 mm adapters (no DAC) use Type-C audio accessory mode: the Type-C controller detects the adapter, the FSA4480 switch routes the codec's headphone and microphone lines to the connector, and `mt6368-accdet` detects the headset. That driver reports the jack only as an input device (`SW_HEADPHONE_INSERT`, `SW_MICROPHONE_INSERT`); GKI has no `h2w` switch, so `config_useDevInputEventForAudioJack` makes `WiredAccessoryManager` read those switch events. Without it, Android never learns that a headset is plugged in. Whether the FSA4480 is fitted on every board still needs device validation; adapters with a DAC are USB audio devices and do not depend on this.
+
 ### Media volume
 Stock ZUI does not take media volume from the AOSP volume curves: MediaTek's audio policy reads it from the vendor gain table (`audio_param/PlaybackVolDigi_AudioParam.xml`, scene Default), which keeps the lowest of the 15 media steps at −62 dB on headphones, −60 dB on USB audio and −54 dB on the speaker. With AOSP's default media curve the lowest step is about −53 dB everywhere, too loud on earphones. `configs/audio/audio_policy_volumes.xml` is stock's file with those gain tables as the media curves for the headset (wired, USB headset), external media (USB device) and speaker categories, so the curves match stock, except that the top step stays at 0 dB (stock: −1 or −2 dB).
 

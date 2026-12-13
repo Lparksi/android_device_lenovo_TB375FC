@@ -161,4 +161,12 @@
         steps (-16 dB on the headset curve); 13 of our 20 steps is -16.7 dB.
     -->
     <integer name="config_safe_media_volume_index">13</integer>
+
+    <!--
+        Analog headsets on passive USB-C adapters: mt6368-accdet reports the
+        jack only as an ALSA jack input device (SW_HEADPHONE_INSERT and
+        friends); there is no h2w switch on GKI, so WiredAccessoryManager must
+        read input switch events to see the headset.
+    -->
+    <bool name="config_useDevInputEventForAudioJack">true</bool>
 </resources>
