@@ -95,7 +95,7 @@
     <!--
         Status bar height: the dual-shade header is exactly this tall, and its
         clock/date and status-icon chips (content + 4dp vertical padding) fill
-        LineageOS's 28dp, so they touch the top edge, more so with CJK text,
+        DerpFest's 28dp, so they touch the top edge, more so with CJK text,
         whose line height is larger. 32dp leaves them a margin. Stock ZUI's
         framework-res uses 39dp.
     -->

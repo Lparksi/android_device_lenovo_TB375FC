@@ -22,8 +22,8 @@
     <!--
         Status bar start padding. The panel has square corners
         (rounded_corner_radius=0), so nothing else insets the start side, and
-        the AOSP 4dp put the clock almost on the left edge while the status
-        icons end about 28dp from the right edge.
+        the AOSP 4dp put the clock, and DerpFest's clock chip, almost on the
+        left edge while the status icons end about 28dp from the right edge.
         16dp puts the clock where the pulled-down shade header draws it.
     -->
     <dimen name="status_bar_padding_start">16dp</dimen>

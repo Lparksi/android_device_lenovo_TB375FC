@@ -232,7 +232,7 @@ needs `Looper::repoll`, which the v34 `libutils` lacks.
 
 ### DerpFest tablet features
 The existing device-specific settings remain available: 144 Hz can be selected
-(the active-pen safety cap limits refresh to 120 Hz while the pen is in use),
+(the active-pen safety cap limits refresh to 120 Hz while a Lenovo pen is paired),
 Dolby Atmos controls, charge limits enforced by the charger driver, and per-app
 performance profiles. DerpFest's ROM-native GameSpace,
 freeform windows and sidebar are bundled by the ROM; this device tree does not
@@ -242,9 +242,9 @@ force extra flags to claim or enable unverified behavior.
 On this large screen Android ignores fixed-orientation requests: an app that only supports portrait and targets SDK 35 or lower is letterboxed in landscape to a portrait box with the display's 1.6 aspect ratio, which is under 600dp wide. Apps that choose their tablet layout from the window width then show their phone layout, even if they support tablets. Settings → Apps → app → Aspect ratio lets the user pick a ratio or "Full screen" for such an app; full screen gives it the whole display and its tablet layout. Stock ZUI instead fixes a built-in list of apps in its own window manager, which AOSP does not have.
 
 ### Status bar
-The status bar is 32dp instead of the 28dp set by `vendor/lineage`. The header of the pulled-down shade is as tall as the status bar, and its clock/date and status-icon chips filled the 28dp, touching the top edge of the screen (more so with Chinese text, whose line height is larger). Stock ZUI's `framework-res` uses 39dp.
+The status bar is 32dp instead of DerpFest's 28dp. The header of the pulled-down shade is as tall as the status bar, and its clock/date and status-icon chips filled the 28dp, touching the top edge of the screen (more so with Chinese text, whose line height is larger); so did DerpFest's clock background chip (status bar settings), which is the clock's text plus 4dp above and below. Stock ZUI's `framework-res` uses 39dp.
 
-Its start padding is 16dp instead of AOSP's 4dp. The panel has square corners, so nothing else insets the start side: the clock sat almost on the left edge, while the status icons end about 28dp from the right edge. At 16dp the clock lines up with the clock of the pulled-down shade header.
+Its start padding is 16dp instead of AOSP's 4dp. The panel has square corners, so nothing else insets the start side: the clock and its chip sat almost on the left edge, while the status icons end about 28dp from the right edge. At 16dp the clock lines up with the clock of the pulled-down shade header.
 
 ### Active pen
 The pen writes through the Novatek touch controller; Bluetooth only carries its buttons and battery level. The controller looks for the pen only while its pen mode is on: `nt36532.ko` takes the mode from `/proc/support_pen`, starts with it off, turns it off again after the boot firmware update, and re-sends the last value every time the screen turns on. Stock ZUI's `services.jar` (`BluetoothPenConnectPolicy`) switches it through the Lenovo touchscreen HAL when a Lenovo pen connects over Bluetooth HID; LineageOS has no such code, so without it the pen pairs but draws nothing.
