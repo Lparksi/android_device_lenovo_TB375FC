@@ -169,4 +169,17 @@
         read input switch events to see the headset.
     -->
     <bool name="config_useDevInputEventForAudioJack">true</bool>
+
+    <!--
+        Per-app aspect ratio in Settings, with the full-screen option. On this
+        large screen Android ignores fixed-orientation requests, so a
+        portrait-only app (targetSdk below 36) is letterboxed in landscape to a
+        portrait box with the display's 1.6 ratio, under 600dp wide. Apps that
+        pick their tablet layout from that width show their phone layout.
+        Full screen gives such an app the whole
+        display. Stock ZUI fixes listed apps in its own window manager instead
+        (config_shouldIgnoreOrientationRequestPackages), which AOSP lacks.
+    -->
+    <bool name="config_appCompatUserAppAspectRatioSettingsIsEnabled">true</bool>
+    <bool name="config_appCompatUserAppAspectRatioFullscreenIsEnabled">true</bool>
 </resources>
