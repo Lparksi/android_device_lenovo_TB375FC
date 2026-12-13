@@ -123,6 +123,9 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/rootdir/etc/init.recovery.mt8792.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt8792.rc \
     $(DEVICE_PATH)/rootdir/etc/init.recovery.mt8792.rc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/init.recovery.mt8792.rc
 
+# mssi.mk compares BOARD_SHIPPING_API_LEVEL while the product config is read,
+# before BoardConfig.mk, so it is set here.
+BOARD_SHIPPING_API_LEVEL := 34
 PRODUCT_SHIPPING_API_LEVEL := 34
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 

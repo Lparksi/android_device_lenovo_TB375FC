@@ -321,12 +321,11 @@ BOARD_VNDK_VERSION             := current
 # composer3-V2/memtrack/dolby/codec2/etc.
 #
 # Property emission (sysprop_config.mk):
-#   BOARD_SHIPPING_API_LEVEL    -> ro.board.first_api_level=34
+#   BOARD_SHIPPING_API_LEVEL    -> ro.board.first_api_level=34 (set in device.mk)
 #   BOARD_API_LEVEL_PROP_OVERRIDE -> ro.board.api_level=34
 #                                   (overrides RELEASE_BOARD_API_LEVEL, 202604 on A17)
 # ro.vndk.version=34 is forced separately in device.mk because AOSP A16
 # clears BOARD_VNDK_VERSION at config.mk:1336.
-BOARD_SHIPPING_API_LEVEL       := 34
 BOARD_API_LEVEL_PROP_OVERRIDE  := 34
 
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/manifest.xml
