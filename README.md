@@ -93,14 +93,20 @@ The optional reference kernel checkout can use `derpfest-17` from
 It is not required by the manifest above.
 
 `frameworks/base` is replaced by `etnperlong/android_frameworks_base`
-`17-TB375FC`: DerpFest's branch `17` with DerpFest's `d8dab4182d` ("base: Raise
-Face Unlock strength level") reverted, so Sense registers as a WEAK biometric
-as in AOSPA, crDroid and PixelOS. Sense matches camera frames outside the TEE
-and cannot mint Keystore auth tokens; declared STRONG, apps that bind a
-Keystore key to biometrics (Bitwarden) offered it and then failed. The revert
-is also exported to `patches/frameworks_base/`. The fork's `17` mirrors
-DerpFest's `17`; rebase `17-TB375FC` onto it when DerpFest updates
-`frameworks/base`.
+`17-TB375FC`, DerpFest's branch `17` plus two commits, both exported to
+`patches/frameworks_base/`:
+
+- `0001`: DerpFest's `d8dab4182d` ("base: Raise Face Unlock strength level")
+  is reverted, so Sense registers as a WEAK biometric as in AOSPA, crDroid and
+  PixelOS. Sense matches camera frames outside the TEE and cannot mint
+  Keystore auth tokens; declared STRONG, apps that bind a Keystore key to
+  biometrics (Bitwarden) offered it and then failed.
+- `0002`: the shade header aligns its clock and date by baseline instead of
+  centering them. With a Chinese locale the date falls back to a font with a
+  taller line box, which put its baseline about 2 px below the clock's.
+
+The fork's `17` mirrors DerpFest's `17`; rebase `17-TB375FC` onto it when
+DerpFest updates `frameworks/base`, then re-export the patches.
 
 DerpFest 17 manifest: <https://github.com/DerpFest-AOSP/android_manifest/tree/17>.
 DerpFest's common configuration sets `WITH_GMS:=true`; the device identifies

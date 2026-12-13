@@ -1,0 +1,150 @@
+From 92f04cce6ee6dccd63a068f7cdb6fb0a5c74b402 Mon Sep 17 00:00:00 2001
+From: Evans Mike <etnperlong@gmail.com>
+Date: Sun, 13 Dec 2026 16:56:43 +0000
+Subject: [PATCH] fix(systemui): align the shade header clock and date by
+ baseline
+
+- The header row centered the clock and the date vertically. With a
+  CJK locale the date falls back to a font with a taller line box, so
+  centering pushed its baseline about 2 px below the clock's.
+- Align both by baseline in the collapsed header row and in the dual
+  shade notifications chip. Wrap the collapsed row's height so the
+  baseline-aligned pair stays centered in the header.
+- ClockLegacy wraps the legacy TextView, which exposes no alignment
+  lines to Compose; export its baseline from the measured view.
+---
+ .../shade/ui/composable/ShadeHeader.kt        | 17 +++++++++--
+ .../clock/ui/composable/ClockLegacy.kt        | 28 ++++++++++++++++++-
+ 2 files changed, 41 insertions(+), 4 deletions(-)
+
+diff --git a/packages/SystemUI/compose/features/src/com/android/systemui/shade/ui/composable/ShadeHeader.kt b/packages/SystemUI/compose/features/src/com/android/systemui/shade/ui/composable/ShadeHeader.kt
+index a42a92c9..45a01195 100644
+--- a/packages/SystemUI/compose/features/src/com/android/systemui/shade/ui/composable/ShadeHeader.kt
++++ b/packages/SystemUI/compose/features/src/com/android/systemui/shade/ui/composable/ShadeHeader.kt
+@@ -43,6 +43,7 @@ import androidx.compose.foundation.layout.offset
+ import androidx.compose.foundation.layout.padding
+ import androidx.compose.foundation.layout.width
+ import androidx.compose.foundation.layout.widthIn
++import androidx.compose.foundation.layout.wrapContentHeight
+ import androidx.compose.foundation.layout.wrapContentSize
+ import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+ import androidx.compose.material3.MaterialTheme
+@@ -320,14 +321,20 @@ fun ContentScope.CollapsedShadeHeader(
+                     Arrangement.spacedBy(ShadeHeader.Dimensions.StatusIconsEndSpacing),
+                 modifier =
+                     Modifier.padding(horizontal = horizontalPadding)
+-                        .layoutId(ShadeHeader.LayoutId.StartContent),
++                        .layoutId(ShadeHeader.LayoutId.StartContent)
++                        // Baseline-aligned children stack from the top of the row; keep the
++                        // pair centered in the header like before.
++                        .wrapContentHeight(),
+             ) {
++                // Align by baseline, not by center: a CJK date falls back to a font with a
++                // taller line box than the clock, which pushes its baseline down when centered.
+                 Clock(
+                     viewModel = viewModel,
+                     onClick = viewModel::onClockClicked,
+                     textColor = textColor,
+                     modifier =
+-                        Modifier.sysuiResTag("expanded_header_clock")
++                        Modifier.alignByBaseline()
++                            .sysuiResTag("expanded_header_clock")
+                             .defaultMinSize(minHeight = 48.dp)
+                             .wrapContentSize(Alignment.CenterStart),
+                 )
+@@ -336,7 +343,8 @@ fun ContentScope.CollapsedShadeHeader(
+                     shorterDateText = viewModel.shorterDateText,
+                     textColor = textColor,
+                     modifier =
+-                        Modifier.element(ShadeHeader.Elements.CollapsedContentStart)
++                        Modifier.alignByBaseline()
++                            .element(ShadeHeader.Elements.CollapsedContentStart)
+                             .then(holdIdleWindowX()),
+                 )
+             }
+@@ -587,16 +595,19 @@ fun ContentScope.OverlayShadeHeader(
+                             },
+                         ),
+                 ) {
++                    // Baseline, not center: see CollapsedShadeHeader.
+                     if (showClock) {
+                         Clock(
+                             viewModel = viewModel,
+                             textColor = notificationsForeground,
++                            modifier = Modifier.alignByBaseline(),
+                         )
+                     }
+                     VariableDayDate(
+                         longerDateText = viewModel.longerDateText,
+                         shorterDateText = viewModel.shorterDateText,
+                         textColor = notificationsForeground,
++                        modifier = Modifier.alignByBaseline(),
+                     )
+                 }
+             }
+diff --git a/packages/SystemUI/src/com/android/systemui/clock/ui/composable/ClockLegacy.kt b/packages/SystemUI/src/com/android/systemui/clock/ui/composable/ClockLegacy.kt
+index defdace4..43ee7942 100644
+--- a/packages/SystemUI/src/com/android/systemui/clock/ui/composable/ClockLegacy.kt
++++ b/packages/SystemUI/src/com/android/systemui/clock/ui/composable/ClockLegacy.kt
+@@ -21,10 +21,16 @@ import android.util.TypedValue
+ import android.view.ContextThemeWrapper
+ import androidx.compose.foundation.clickable
+ import androidx.compose.runtime.Composable
++import androidx.compose.runtime.getValue
++import androidx.compose.runtime.mutableStateOf
+ import androidx.compose.runtime.remember
++import androidx.compose.runtime.setValue
+ import androidx.compose.ui.Modifier
+ import androidx.compose.ui.graphics.Color
+ import androidx.compose.ui.graphics.toArgb
++import androidx.compose.ui.layout.FirstBaseline
++import androidx.compose.ui.layout.LastBaseline
++import androidx.compose.ui.layout.layout
+ import androidx.compose.ui.platform.LocalDensity
+ import androidx.compose.ui.platform.LocalFontFamilyResolver
+ import androidx.compose.ui.text.TextStyle
+@@ -89,6 +95,10 @@ fun ClockLegacy(
+             }
+         }
+ 
++    var clockView by remember {
++        mutableStateOf<com.android.systemui.statusbar.policy.Clock?>(null)
++    }
++
+     AndroidView(
+         factory = { context ->
+             val clock =
+@@ -96,6 +106,7 @@ fun ClockLegacy(
+                     ContextThemeWrapper(context, R.style.Theme_SystemUI_DesktopStatusBar),
+                     null,
+                 )
++            clockView = clock
+             // Callers position the clock themselves. Status-bar padding would be magnified by
+             // the quick settings header scale.
+             clock.setShouldApplyPadding(false)
+@@ -117,6 +128,21 @@ fun ClockLegacy(
+             }
+             letterSpacingEm?.let { view.letterSpacing = it }
+         },
+-        modifier = modifier.thenIf(onClick != null) { Modifier.clickable { onClick?.invoke() } },
++        modifier =
++            modifier
++                .thenIf(onClick != null) { Modifier.clickable { onClick?.invoke() } }
++                // Export the TextView baseline so callers can align the clock with Compose text
++                // by baseline. The view has been measured here, so its text layout exists.
++                .layout { measurable, constraints ->
++                    val placeable = measurable.measure(constraints)
++                    val baseline = clockView?.baseline ?: -1
++                    val lines =
++                        if (baseline >= 0) {
++                            mapOf(FirstBaseline to baseline, LastBaseline to baseline)
++                        } else {
++                            emptyMap()
++                        }
++                    layout(placeable.width, placeable.height, lines) { placeable.place(0, 0) }
++                },
+     )
+ }
+-- 
+2.56.1
+
