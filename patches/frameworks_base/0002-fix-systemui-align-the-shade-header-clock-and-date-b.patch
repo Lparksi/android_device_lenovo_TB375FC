@@ -1,4 +1,4 @@
-From 92f04cce6ee6dccd63a068f7cdb6fb0a5c74b402 Mon Sep 17 00:00:00 2001
+From faa093bced13768a102e89ac41fd89d5f3505682 Mon Sep 17 00:00:00 2001
 From: Evans Mike <etnperlong@gmail.com>
 Date: Sun, 13 Dec 2026 16:56:43 +0000
 Subject: [PATCH] fix(systemui): align the shade header clock and date by
@@ -13,9 +13,9 @@ Subject: [PATCH] fix(systemui): align the shade header clock and date by
 - ClockLegacy wraps the legacy TextView, which exposes no alignment
   lines to Compose; export its baseline from the measured view.
 ---
- .../shade/ui/composable/ShadeHeader.kt        | 17 +++++++++--
- .../clock/ui/composable/ClockLegacy.kt        | 28 ++++++++++++++++++-
- 2 files changed, 41 insertions(+), 4 deletions(-)
+ .../shade/ui/composable/ShadeHeader.kt        | 17 ++++++++--
+ .../clock/ui/composable/ClockLegacy.kt        | 31 ++++++++++++++++++-
+ 2 files changed, 44 insertions(+), 4 deletions(-)
 
 diff --git a/packages/SystemUI/compose/features/src/com/android/systemui/shade/ui/composable/ShadeHeader.kt b/packages/SystemUI/compose/features/src/com/android/systemui/shade/ui/composable/ShadeHeader.kt
 index a42a92c9..45a01195 100644
@@ -83,10 +83,10 @@ index a42a92c9..45a01195 100644
                  }
              }
 diff --git a/packages/SystemUI/src/com/android/systemui/clock/ui/composable/ClockLegacy.kt b/packages/SystemUI/src/com/android/systemui/clock/ui/composable/ClockLegacy.kt
-index defdace4..43ee7942 100644
+index defdace4..339602aa 100644
 --- a/packages/SystemUI/src/com/android/systemui/clock/ui/composable/ClockLegacy.kt
 +++ b/packages/SystemUI/src/com/android/systemui/clock/ui/composable/ClockLegacy.kt
-@@ -21,10 +21,16 @@ import android.util.TypedValue
+@@ -21,10 +21,17 @@ import android.util.TypedValue
  import android.view.ContextThemeWrapper
  import androidx.compose.foundation.clickable
  import androidx.compose.runtime.Composable
@@ -97,13 +97,14 @@ index defdace4..43ee7942 100644
  import androidx.compose.ui.Modifier
  import androidx.compose.ui.graphics.Color
  import androidx.compose.ui.graphics.toArgb
++import androidx.compose.ui.layout.AlignmentLine
 +import androidx.compose.ui.layout.FirstBaseline
 +import androidx.compose.ui.layout.LastBaseline
 +import androidx.compose.ui.layout.layout
  import androidx.compose.ui.platform.LocalDensity
  import androidx.compose.ui.platform.LocalFontFamilyResolver
  import androidx.compose.ui.text.TextStyle
-@@ -89,6 +95,10 @@ fun ClockLegacy(
+@@ -89,6 +96,10 @@ fun ClockLegacy(
              }
          }
  
@@ -114,7 +115,7 @@ index defdace4..43ee7942 100644
      AndroidView(
          factory = { context ->
              val clock =
-@@ -96,6 +106,7 @@ fun ClockLegacy(
+@@ -96,6 +107,7 @@ fun ClockLegacy(
                      ContextThemeWrapper(context, R.style.Theme_SystemUI_DesktopStatusBar),
                      null,
                  )
@@ -122,7 +123,7 @@ index defdace4..43ee7942 100644
              // Callers position the clock themselves. Status-bar padding would be magnified by
              // the quick settings header scale.
              clock.setShouldApplyPadding(false)
-@@ -117,6 +128,21 @@ fun ClockLegacy(
+@@ -117,6 +129,23 @@ fun ClockLegacy(
              }
              letterSpacingEm?.let { view.letterSpacing = it }
          },
@@ -135,7 +136,9 @@ index defdace4..43ee7942 100644
 +                .layout { measurable, constraints ->
 +                    val placeable = measurable.measure(constraints)
 +                    val baseline = clockView?.baseline ?: -1
-+                    val lines =
++                    // layout() takes Map<AlignmentLine, Int>; Map keys are invariant, so an
++                    // inferred Map<HorizontalAlignmentLine, Int> does not compile.
++                    val lines: Map<AlignmentLine, Int> =
 +                        if (baseline >= 0) {
 +                            mapOf(FirstBaseline to baseline, LastBaseline to baseline)
 +                        } else {
