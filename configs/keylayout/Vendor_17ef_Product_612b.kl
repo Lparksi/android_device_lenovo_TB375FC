@@ -4,7 +4,8 @@
 # The pen firmware recognizes its button gestures itself and reports each as a
 # vendor HID Consumer usage; the kernel passes them on as KEY_UNKNOWN with the
 # usage in MSC_SCAN. Stock ZUI handles them in services.jar; map them to the
-# AOSP keys for the same actions. 0x0c0602 has not been observed.
+# AOSP keys for the same actions. 0x0c0602 has not been observed. DeviceParts
+# PenButtonPolicy matches these keys to hand the gestures to chosen apps.
 
 # Single click: screenshot
 key usage 0x0c0600 SYSRQ

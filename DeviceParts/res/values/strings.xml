@@ -76,6 +76,10 @@
     <string name="smart_cover_summary">Sleep and lock screen when the magnetic cover is closed</string>
     <string name="pen_notifications_title">Pen connection notifications</string>
     <string name="pen_notifications_summary">Show a notification when the pen connects or disconnects. Official Lenovo pens only.</string>
+    <string name="pen_button_apps_title">Pen button in apps</string>
+    <string name="pen_button_apps_summary">Let chosen note and drawing apps use the pen button instead of screenshot, back and recent apps</string>
+    <string name="pen_button_apps_intro">While a chosen app is open, a single click, double click or long press of the pen button goes to the app. Only apps that support the Lenovo pen button respond to it.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita and Drawpile are on by default. While switched off, WPS Office and 画世界Pro still receive the double click in their own way, as on the original system.</string>
     <string name="keyboard_notifications_title">Keyboard connection notifications</string>
     <string name="keyboard_notifications_summary">Show a notification when the keyboard connects or disconnects. Official Lenovo pogo-pin keyboards only.</string>
 

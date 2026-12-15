@@ -22,6 +22,8 @@ import android.view.KeyEvent;
 
 import com.android.internal.os.DeviceKeyHandler;
 
+import org.lineageos.settings.device.pen.PenButtonPolicy;
+
 /**
  * Folio keyboard fold-back policy, loaded into system_server by PhoneWindowManager through
  * lineage-sdk config_deviceKeyHandlerLibs/Classes (overlay/LineageSdkDeviceOverlay).
@@ -40,6 +42,9 @@ import com.android.internal.os.DeviceKeyHandler;
  * If the keyboard goes away while folded (detached, or powered down by tn_keyboard.ko after the
  * cover stays closed), the policy is reset: it is re-registered enabled, and the firmware may not
  * report 654 for a keyboard that was unfolded while it was gone.
+ *
+ * Pen button gestures pass through here as well, for PenButtonPolicy to send to the focused app
+ * if it is one of the apps chosen for them.
  */
 public final class KeyHandler implements DeviceKeyHandler {
     private static final String TAG = "KeyboardFold";
@@ -59,6 +64,7 @@ public final class KeyHandler implements DeviceKeyHandler {
 
     private final Context mContext;
     private final Handler mHandler;
+    private final PenButtonPolicy mPenButtonPolicy;
 
     // Handler thread only.
     private InputManager mInputManager;
@@ -93,6 +99,7 @@ public final class KeyHandler implements DeviceKeyHandler {
         final HandlerThread thread = new HandlerThread(TAG);
         thread.start();
         mHandler = new Handler(thread.getLooper());
+        mPenButtonPolicy = new PenButtonPolicy(context, mHandler);
 
         // A reboot while folded leaves the on-screen keyboard setting forced on.
         context.registerReceiverForAllUsers(new BroadcastReceiver() {
@@ -101,6 +108,7 @@ public final class KeyHandler implements DeviceKeyHandler {
                 if (!mFolded) {
                     restoreIme();
                 }
+                mPenButtonPolicy.start();
             }
         }, new IntentFilter(Intent.ACTION_LOCKED_BOOT_COMPLETED), null, mHandler);
     }
@@ -108,6 +116,9 @@ public final class KeyHandler implements DeviceKeyHandler {
     /** Runs on the input reader thread from interceptKeyBeforeQueueing(). */
     @Override
     public KeyEvent handleKeyEvent(KeyEvent event) {
+        if (mPenButtonPolicy.redirect(event)) {
+            return null;
+        }
         final int scanCode = event.getScanCode();
         if (scanCode != SCAN_CODE_FOLDED && scanCode != SCAN_CODE_UNFOLDED) {
             return event;

@@ -69,6 +69,10 @@
     <string name="smart_cover_summary">合上磁吸皮套时息屏并锁定</string>
     <string name="pen_notifications_title">手写笔连接通知</string>
     <string name="pen_notifications_summary">手写笔连接或断开时显示通知。仅适配联想官方手写笔</string>
+    <string name="pen_button_apps_title">应用内手写笔按键</string>
+    <string name="pen_button_apps_summary">让所选笔记、绘画应用使用手写笔按键，不再截图、返回或打开最近任务</string>
+    <string name="pen_button_apps_intro">所选应用打开时，手写笔按键的单击、双击和长按交给应用处理。仅支持联想手写笔按键的应用会响应。</string>
+    <string name="pen_button_apps_defaults">xnotes、Krita 和 Drawpile 默认开启。WPS Office 和画世界Pro 关闭开关时，双击仍按原厂方式交给应用处理。</string>
     <string name="keyboard_notifications_title">键盘连接通知</string>
     <string name="keyboard_notifications_summary">键盘连接或断开时显示通知。仅适配联想官方磁吸触点键盘</string>
     <string name="pen_notification_channel">手写笔连接</string>

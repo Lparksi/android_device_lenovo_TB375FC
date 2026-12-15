@@ -19,6 +19,15 @@
             android:title="@string/pen_refresh_cap_title"
             android:summary="@string/pen_refresh_cap_summary"
             android:persistent="false" />
+
+        <Preference
+            android:key="pen_button_apps"
+            android:title="@string/pen_button_apps_title"
+            android:summary="@string/pen_button_apps_summary">
+            <intent
+                android:targetPackage="org.lineageos.settings.device"
+                android:targetClass="org.lineageos.settings.device.pen.PenButtonAppsActivity" />
+        </Preference>
     </PreferenceCategory>
 
     <PreferenceCategory

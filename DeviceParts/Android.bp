@@ -18,7 +18,8 @@
 //    pen is paired (stock: ZUI BluetoothPenConnectPolicy in services.jar), notifies when the
 //    pen connects or disconnects, and gives the pen a picture, battery level, firmware version
 //    and a link to its settings on Settings' Bluetooth device details page (stock: ZUI PenService
-//    app), through SettingsLib's device settings API;
+//    app), through SettingsLib's device settings API, and gives the pen button to chosen apps as
+//    ZUI's pen key codes (stock: ZUI BluetoothPenInputPolicy), from the KeyHandler below;
 //  - cover: applies the stock folio-cover policy (light sensor check, sleep, lock) to the lid
 //    switch reported by the patched hall.ko (docs/hall-ko-lid-switch.md);
 //  - keyboard: notifies when the folio keyboard connects or disconnects, and disables it and its

@@ -195,6 +195,12 @@
         </activity>
 
         <activity
+            android:name=".pen.PenButtonAppsActivity"
+            android:exported="false"
+            android:label="@string/pen_button_apps_title"
+            android:theme="@style/Theme.SubSettingsBase" />
+
+        <activity
             android:name=".dolby.DolbyActivity"
             android:exported="true"
             android:label="@string/dolby_title"
