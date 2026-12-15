@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Slaap en sluit wanneer die magnetiese omslag toegemaak word</string>
     <string name="pen_notifications_title">Stilusverbindingskennisgewings</string>
     <string name="pen_notifications_summary">Wys ’n kennisgewing wanneer die stilus koppel of ontkoppel. Slegs amptelike Lenovo-stilusse</string>
+    <string name="pen_button_apps_title">Penknop in apps</string>
+    <string name="pen_button_apps_summary">Laat gekose notisie- en tekenapps die penknop gebruik in plaas van skermopname, terug en onlangse apps</string>
+    <string name="pen_button_apps_intro">Terwyl ’n gekose app oop is, gaan ’n enkele klik, dubbelklik of lang druk van die penknop na die app. Slegs apps wat die Lenovo-penknop ondersteun, reageer daarop.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita en Drawpile is standaard aangeskakel. Terwyl hulle afgeskakel is, ontvang WPS Office en 画世界Pro steeds die dubbelklik op hul eie manier, soos op die oorspronklike stelsel.</string>
     <string name="keyboard_notifications_title">Sleutelbordverbindingskennisgewings</string>
     <string name="keyboard_notifications_summary">Wys ’n kennisgewing wanneer die sleutelbord koppel of ontkoppel. Slegs amptelike Lenovo-sleutelborde met magnetiese kontakte</string>
     <string name="pen_notification_channel">Stilusverbinding</string>

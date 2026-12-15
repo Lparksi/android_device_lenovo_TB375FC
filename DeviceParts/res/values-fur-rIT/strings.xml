@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Met in sospension e bloche cuant che la custodie magnetiche e je sierade</string>
     <string name="pen_notifications_title">Notificâts di conession de la pene</string>
     <string name="pen_notifications_summary">Mostrâ un notifiche cuant che la pene si conet o si disconet. Dome penes uficiâls Lenovo</string>
+    <string name="pen_button_apps_title">Boton de la pene intus lis apps</string>
+    <string name="pen_button_apps_summary">Permet ai apps di notis e disegno sielzits di doprâ il boton de la pene invez di la captur di scherm, indaûr e apps recents</string>
+    <string name="pen_button_apps_intro">Cuant che une app sielzite je aperte, un clic simple, dui clics o la pression lunghe dal boton de la pene va a la app. Dome lis apps che supuartin il boton de la pene Lenovo a rispuindin.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita e Drawpile son ativâts in maniere predefinite. Cuant che son disativâts, WPS Office e 画世界Pro e jin tuç cjadint il dui clic a lor maniere, come sul sisteme originâl.</string>
     <string name="keyboard_notifications_title">Notificazions di conession de tastiere</string>
     <string name="keyboard_notifications_summary">Mostrâ un notifiche cuant che la tastiere si conet o si disconet. Dome tastieris uficiâls Lenovo cuntats magnetics</string>
     <string name="pen_notification_channel">Conession de la pene</string>

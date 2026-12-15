@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Suspender e bloquear ao fechar a capa magnética</string>
     <string name="pen_notifications_title">Notificações de ligação da caneta stylus</string>
     <string name="pen_notifications_summary">Mostrar uma notificação quando a caneta ligar ou desligar. Apenas canetas Lenovo oficiais</string>
+    <string name="pen_button_apps_title">Botão da caneta nas apps</string>
+    <string name="pen_button_apps_summary">Permitir que as apps de notas e desenho escolhidas usem o botão da caneta em vez de captura de ecrã, voltar e apps recentes</string>
+    <string name="pen_button_apps_intro">Enquanto uma app escolhida estiver aberta, um clique simples, clique duplo ou pressão prolongada do botão da caneta é enviado para a app. Apenas apps que suportem o botão da caneta Lenovo respondem.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita e Drawpile estão ativados por predefinição. Enquanto estiverem desativados, WPS Office e 画世界Pro continuam a receber o clique duplo à sua maneira, como no sistema original.</string>
     <string name="keyboard_notifications_title">Notificações de ligação do teclado</string>
     <string name="keyboard_notifications_summary">Mostrar uma notificação quando o teclado ligar ou desligar. Apenas teclados Lenovo oficiais com contactos magnéticos</string>
     <string name="pen_notification_channel">Ligação da caneta stylus</string>

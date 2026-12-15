@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">သံလိုက်အဖုံးပိတ်သောအခါ အိပ်စက်ပြီး လော့ခ်ချပါ</string>
     <string name="pen_notifications_title">စတိုင်လပ်စ်ချိတ်ဆက်မှု အသိပေးချက်များ</string>
     <string name="pen_notifications_summary">ပင်ချိတ်ဆက်သည့်အခါ သို့မဟုတ် ဖြုတ်သည့်အခါ အကြောင်းကြားချက်ပြပါ။ တရားဝင် Lenovo ပင်များသာ</string>
+    <string name="pen_button_apps_title">အက်ပ်များတွင် ပင်ခလုတ်</string>
+    <string name="pen_button_apps_summary">ရွေးချယ်ထားသော မှတ်စုနှင့် ရေးဆွဲအက်ပ်များအား မျက်နှာပြင်ဖမ်းယူမှု၊ နောက်သို့နှင့် မကြာသေးမီကအက်ပ်များအစား ပင်ခလုတ်ကို အသုံးပြုခွင့်ပြုပါ</string>
+    <string name="pen_button_apps_intro">ရွေးချယ်ထားသောအက်ပ်ဖွင့်ထားစဉ် ပင်ခလုတ်ကိုတစ်ကြိမ်နှိပ်ခြင်း၊ နှစ်ကြိမ်နှိပ်ခြင်း သို့မဟုတ်ကြာချိန်ဖိခြင်းသည်အက်ပ်ထံသို့ရောက်ရှိသည်။ Lenovo ပင်ခလုတ်ကိုပံ့ပိုးသောအက်ပ်များသာ၎င်းကိုတုံ့ပြန်သည်။</string>
+    <string name="pen_button_apps_defaults">မူလအနေဖြင့် xnotes၊ Krita နှင့် Drawpile ကို ဖွင့်ထားသည်။ ပိတ်ထားစဉ်တွင် WPS Office နှင့် 画世界Pro သည် မူလစနစ်တွင်ကဲ့သို့ ၎င်းတို့၏နည်းလမ်းဖြင့် နှစ်ကြိမ်နှိပ်ခြင်းကို ဆက်လက်ရရှိနေမည်။</string>
     <string name="keyboard_notifications_title">ကီးဘုတ်ချိတ်ဆက်မှု အသိပေးချက်များ</string>
     <string name="keyboard_notifications_summary">ကီးဘုတ်ချိတ်ဆက်သည့်အခါ သို့မဟုတ် ဖြုတ်သည့်အခါ အကြောင်းကြားချက်ပြပါ။ သံလိုက်အဆက်အသွယ်ပါ တရားဝင် Lenovo ကီးဘုတ်များသာ</string>
     <string name="pen_notification_channel">စတိုင်လပ်စ်ချိတ်ဆက်မှု</string>

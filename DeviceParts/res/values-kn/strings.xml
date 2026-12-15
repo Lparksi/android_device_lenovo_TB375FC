@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">ಮ್ಯಾಗ್ನೆಟಿಕ್ ಕವರ್ ಮುಚ್ಚಿದಾಗ ಪರದೆಯನ್ನು ಆಫ್ ಮಾಡಿ ಲಾಕ್ ಮಾಡಿ</string>
     <string name="pen_notifications_title">ಸ್ಟೈಲಸ್ ಸಂಪರ್ಕ ಅಧಿಸೂಚನೆಗಳು</string>
     <string name="pen_notifications_summary">ಸ್ಟೈಲಸ್ ಕನೆಕ್ಟ್ ಅಥವಾ ಡಿಸ್‌ಕನೆಕ್ಟ್ ಆದಾಗ ಅಧಿಸೂಚನೆ ತೋರಿಸಿ. ಅಧಿಕೃತ Lenovo ಸ್ಟೈಲಸ್‌ಗಳು ಮಾತ್ರ</string>
+    <string name="pen_button_apps_title">ಆಪ್‌ಗಳಲ್ಲಿ ಪೆನ್ ಬಟನ್</string>
+    <string name="pen_button_apps_summary">ಆಯ್ಕೆ ಮಾಡಿದ ನೋಟ್ ಮತ್ತು ಡ್ರಾಯಿಂಗ್ ಆಪ್‌ಗಳು ಸ್ಕ್ರೀನ್‌ಶಾಟ್, ಹಿಂತಿರುಗಿ ಮತ್ತು ಇತ್ತೀಚಿನ ಆಪ್‌ಗಳ ಬದಲು ಪೆನ್ ಬಟನ್ ಬಳಸಲು ಅವಕಾಶ ನೀಡಿ</string>
+    <string name="pen_button_apps_intro">ಆಯ್ಕೆ ಮಾಡಿದ ಆಪ್ ತೆರೆದಿರುವಾಗ, ಪೆನ್ ಬಟನ್‌ನ ಒಂದು ಕ್ಲಿಕ್, ಡಬಲ್ ಕ್ಲಿಕ್ ಅಥವಾ ದೀರ್ಘ ಒತ್ತುವಿಕೆ ಆಪ್‌ಗೆ ಹೋಗುತ್ತದೆ. Lenovo ಪೆನ್ ಬಟನ್ ಬೆಂಬಲಿಸುವ ಆಪ್‌ಗಳು ಮಾತ್ರ ಅದಕ್ಕೆ ಸ್ಪಂದಿಸುತ್ತವೆ.</string>
+    <string name="pen_button_apps_defaults">ಡಿಫಾಲ್ಟ್ ಆಗಿ xnotes, Krita ಮತ್ತು Drawpile ಆನ್ ಆಗಿವೆ. ಆಫ್ ಆಗಿರುವಾಗ, WPS Office ಮತ್ತು 画世界Pro ಮೂಲ ವ್ಯವಸ್ಥೆಯಂತೆ ತಮ್ಮದೇ ರೀತಿಯಲ್ಲಿ ಡಬಲ್ ಕ್ಲಿಕ್ ಅನ್ನು ಪಡೆಯುತ್ತಲೇ ಇರುತ್ತವೆ.</string>
     <string name="keyboard_notifications_title">ಕೀಬೋರ್ಡ್ ಸಂಪರ್ಕ ಅಧಿಸೂಚನೆಗಳು</string>
     <string name="keyboard_notifications_summary">ಕೀಬೋರ್ಡ್ ಕನೆಕ್ಟ್ ಅಥವಾ ಡಿಸ್‌ಕನೆಕ್ಟ್ ಆದಾಗ ಅಧಿಸೂಚನೆ ತೋರಿಸಿ. ಅಧಿಕೃತ ಮ್ಯಾಗ್ನೆಟಿಕ್ ಸಂಪರ್ಕದ Lenovo ಕೀಬೋರ್ಡ್‌ಗಳು ಮಾತ್ರ</string>
     <string name="pen_notification_channel">ಸ್ಟೈಲಸ್ ಸಂಪರ್ಕ</string>

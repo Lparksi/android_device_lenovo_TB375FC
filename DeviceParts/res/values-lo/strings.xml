@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">ປິດໜ້າຈໍ ແລະ ລັອກເມື່ອປິດເຄສແມ່ເຫຼັກ</string>
     <string name="pen_notifications_title">ການແຈ້ງເຕືອນການເຊື່ອມຕໍ່ປາກກາ</string>
     <string name="pen_notifications_summary">ສະແດງການແຈ້ງເຕືອນເມື່ອປາກກາເຊື່ອມຕໍ່ ຫຼື ຕັດການເຊື່ອມຕໍ່. ສະເພາະປາກກາ Lenovo ຢ່າງເປັນທາງການ</string>
+    <string name="pen_button_apps_title">ປຸ່ມປານໃນແອັບ</string>
+    <string name="pen_button_apps_summary">ອະນຸຍາດໃຫ້ແອັບບັນທຶກ ແລະ ວາດຮູບທີ່ເລືອກໄວ້ໃຊ້ປຸ່ມປານ ເທົ່າກັບການຈັບໜ້າຈໍ ກັບ ແລະ ແອັບມ່ານ</string>
+    <string name="pen_button_apps_intro">ເມື່ອແອັບທີ່ເລືອກໄວ້ເປີດຢູ່ ການກົ່ມໜຶ່ງຄັ້ງ ສອງຄັ້ງ ຫຼື ກົ່ມດົນໃສ່ປຸ່ມປານຈະສົ່ງໄປຫາແອັບ. ມີແອັບທີ່ສະໜັບສະໜູນປຸ່ມປານ Lenovo ເທົ່ານັ້ນທີ່ຈະຕອບກັບ.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita ແລະ Drawpile ຖືກເປີດເປັນຄ່າເລື່ອມຕົ້ນ. ຕອນປິດຢູ່, WPS Office ແລະ 画世界Pro ຍັງໄດ້ຮັບການກົ່ມສອງຄັ້ງຕາມວິທີຂອງຕົນເອງ ເຊັ່ນດຽວກັນກັບລະບົບຕົ້ນສະບັບ.</string>
     <string name="keyboard_notifications_title">ການແຈ້ງເຕືອນການເຊື່ອມຕໍ່ແປ້ນພິມ</string>
     <string name="keyboard_notifications_summary">ສະແດງການແຈ້ງເຕືອນເມື່ອແປ້ນພິມເຊື່ອມຕໍ່ ຫຼື ຕັດການເຊື່ອມຕໍ່. ສະເພາະແປ້ນພິມຈຸດສຳຜັດແມ່ເຫຼັກ Lenovo ຢ່າງເປັນທາງການ</string>
     <string name="pen_notification_channel">ການເຊື່ອມຕໍ່ປາກກາ</string>

@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">መግነጢሳዊው መያዣ ሲዘጋ ማያ ገጹን አጥፋ እና ቆልፍ</string>
     <string name="pen_notifications_title">የስታይለስ ግንኙነት ማሳወቂያዎች</string>
     <string name="pen_notifications_summary">ስታይለስ ሲገናኝ ወይም ሲለያይ ማሳወቂያ አሳይ። የLenovo ይፋዊ ስታይለሶች ብቻ</string>
+    <string name="pen_button_apps_title">በአፕሊኬሽን ውስጥ የስታይለስ ቁልፍ</string>
+    <string name="pen_button_apps_summary">የተመረጡ ማስታወሻና ሥዕል አፕሊኬሽኖች ስክሪንሾት፣ መልስና የቅርብ አፕሊኬሽኖች በመተካት የስታይለስ ቁልፍን እንዲጠቀሙ ማድረግ</string>
+    <string name="pen_button_apps_intro">የተመረጠው አፕሊኬሽን ሲከፈት፣ ስታይለስ ቁልፉን አንድ ጠቅ፣ ሁለት ጠቅ ወይም ረጅሙ ማንሻ ወደ አፕሊኬሽኑ ይሄዳል። የLenovo ስታይለስ ቁልፍን የሚደግፉ አፕሊኬሽኖች ብቻ ነው የሚመልሱት።</string>
+    <string name="pen_button_apps_defaults">xnotes፣ Krita እና Drawpile በነባሪ ሁኔታ በርተዋል። ጠፍተው ሳያሉ፣ WPS Office እና 画世界Pro ድርብ ጠቅን በራሳቸው መንገድ፣ እንደዋናው ስርዓት ይቀበላሉ።</string>
     <string name="keyboard_notifications_title">የቁልፍዳሌ ግንኙነት ማሳወቂያዎች</string>
     <string name="keyboard_notifications_summary">ቁልፍዳሌው ሲገናኝ ወይም ሲለያይ ማሳወቂያ አሳይ። የLenovo ይፋዊ መግነጢሳዊ ንክኪ ቁልፍዳሌዎች ብቻ</string>
     <string name="pen_notification_channel">የስታይለስ ግንኙነት</string>

@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Zima skrini na uifunge jalada la sumaku linapofungwa</string>
     <string name="pen_notifications_title">Arifa za muunganisho wa kalamu</string>
     <string name="pen_notifications_summary">Onyesha arifa kalamu inapounganishwa au kukatwa. Kalamu rasmi za Lenovo pekee</string>
+    <string name="pen_button_apps_title">Kitufe cha kalamu katika programu</string>
+    <string name="pen_button_apps_summary">Ruhusu programu zilizochaguliwa za notisi na kuchora kuitumia kitufe cha kalamu badala ya picha ya skrini, kurudi na programu za karibuni</string>
+    <string name="pen_button_apps_intro">Wakati programu iliyochaguliwa ikiwa wazi, bonyeza moja, mara mbili au bonyeza kwa muda mrefu cha kitufe cha kalamu huenda kwa programu. Programu zinazoungweza kitufe cha kalamu Lenovo pekee ndizo hujibu.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita na Drawpile zimewashwa kwa chaguo-msingi. Wakati zimezimwa, WPS Office na 画世界Pro bado hupata bonyeza mara mbili kwa njia yao wenyewe, kama kwenye mfumo wa asili.</string>
     <string name="keyboard_notifications_title">Arifa za muunganisho wa kibodi</string>
     <string name="keyboard_notifications_summary">Onyesha arifa kibodi inapounganishwa au kukatwa. Kibodi rasmi za Lenovo zenye viunganishi vya sumaku pekee</string>
     <string name="pen_notification_channel">Muunganisho wa kalamu</string>

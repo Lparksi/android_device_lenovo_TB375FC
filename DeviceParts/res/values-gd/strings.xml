@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Cuir na chadal is glas nuair a bhios an còmhdach magnetach dùinte</string>
     <string name="pen_notifications_title">Brathan mu cheangal a’ phinn</string>
     <string name="pen_notifications_summary">Seall brath nuair a cheanglas am peann no nuair a sgaras e. Peannan oifigeil Lenovo a-mhàin</string>
+    <string name="pen_button_apps_title">Bunnagan a’ phinn ann am appaichean</string>
+    <string name="pen_button_apps_summary">Leig d’appaichean luaidhe agus tarbh-shnìth roghnaichte a chleachdadh bunnagan a’ phinn seach glacadh sgrìn, air ais agus appaichean as ùr</string>
+    <string name="pen_button_apps_intro">Fad as a tha appaichean roghnaichte fosgailte, tha cliog aon, dèirte no brù fhada bunnagan a’ phinn a’ dol dhan appaiche. Chan fhearr appaichean a tha a’ taic le bunnag a phinn Lenovo.</string>
+    <string name="pen_button_apps_defaults">Tha xnotes, Krita agus Drawpile an comha na buntainne. Nuair a tha iad dheth, gheibh WPS Office agus 画世界Pro an cliog dèirte fhathach air an dòigh aca fhèin, mar air an siostam tùsail.</string>
     <string name="keyboard_notifications_title">Brathan mu cheangal a’ mheur-chlàir</string>
     <string name="keyboard_notifications_summary">Seall brath nuair a cheanglas am meur-chlàr no nuair a sgaras e. Meur-chlàran oifigeil Lenovo le prìnichean pogo a-mhàin</string>
     <string name="pen_notification_channel">Ceangal peann</string>

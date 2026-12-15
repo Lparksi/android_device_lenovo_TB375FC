@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">کاتێک قاپی مەگناتیسی دادەخرێت بخەوێنە و قفڵی بکە</string>
     <string name="pen_notifications_title">ئاگادارکردنەوەکانی پەیوەندی پێنووس</string>
     <string name="pen_notifications_summary">کاتێک پێنووسەکە پەیوەندی دەکات یان دەیبڕێت ئاگادارکردنەوە پیشان بدە. تەنها پێنووسی فەرمی Lenovo</string>
+    <string name="pen_button_apps_title">کلیلی قەلەم لە ئەپەکاندا</string>
+    <string name="pen_button_apps_summary">باشخەرەی تێبینی و وێشەکردنی هەڵبژێردراو دەتوانن کلیلی قەلەم بەکاربهنن لە جیاتی وەشانی شاشە، گەڕانەوە و ئەپەکانی دوایین</string>
+    <string name="pen_button_apps_intro">کاتێک ئەپێکی هەڵبژێردراو کرایەوە، کرتەیەکی تاک، کرتەی دووانە یان داگیرکردنی درێژی کلیلی قەلەم دەبێت بۆ ئەپەکە. تەنها ئەپەکانەی کلیلی قەلەمی Lenovo پشتگیری دەکەن وەڵام دەدەن.</string>
+    <string name="pen_button_apps_defaults">xnotes و Krita و Drawpile لە بنەڕەتدا چالاکن. کاتێک کوژانراوەن، WPS Office و 画世界Pro هێشتدە کرتەی دووانەی بە شێوازی خۆیان وەک لە سیستەمی ئەصلی وەردەگرن.</string>
     <string name="keyboard_notifications_title">ئاگادارکردنەوەکانی پەیوەندی تەختەکلیل</string>
     <string name="keyboard_notifications_summary">کاتێک تەختەکلیلەکە پەیوەندی دەکات یان دەیبڕێت ئاگادارکردنەوە پیشان بدە. تەنها تەختەکلیلەکانی پەیوەندی مەگناتیسی فەرمی Lenovo</string>
     <string name="pen_notification_channel">پەیوەندی پێنووس</string>

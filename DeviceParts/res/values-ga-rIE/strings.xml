@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Cuir ar suan agus glas nuair a dhúntar an clúdach maighnéadach</string>
     <string name="pen_notifications_title">Fógraí maidir le nasc an phinn</string>
     <string name="pen_notifications_summary">Taispeáin fógra nuair a nascann nó a dhínascann an peann. Pinn oifigiúla Lenovo amháin</string>
+    <string name="pen_button_apps_title">Cnaipe an phinn in aipanna</string>
+    <string name="pen_button_apps_summary">Cuir ar chumas d\'aipanna roghnaithe nótaí agus líníochta úsáid a bhaint as cnaipe an phinn in ionad glacadh scáileáin, ar ais agus aipanna le déanaí</string>
+    <string name="pen_button_apps_intro">Fad is go bhfuil aip roghnaithe oscailte, téann cliceáil aonair, dúbailte nó brú fada ar an gcnaipe go dtí an aip. Ní fhreagraíonn ach aipanna a thacaíonn le cnaipe an phinn Lenovo leis.</string>
+    <string name="pen_button_apps_defaults">Tá xnotes, Krita agus Drawpile ar siúl de réir réamhshocraithe. Cé go bhfuil siad múchta, faigheann WPS Office agus 画世界Pro an clic dúbailte fós ar a mbealach féin, mar ar an gcóras bunaidh.</string>
     <string name="keyboard_notifications_title">Fógraí maidir le nasc an mhéarchláir</string>
     <string name="keyboard_notifications_summary">Taispeáin fógra nuair a nascann nó a dhínascann an méarchlár. Méarchláir pogo pin oifigiúla Lenovo amháin</string>
     <string name="pen_notification_channel">Nasc peann</string>

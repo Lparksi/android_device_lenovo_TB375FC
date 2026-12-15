@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Stinge ecranul și blochează dispozitivul când husa magnetică este închisă</string>
     <string name="pen_notifications_title">Notificări privind conexiunea creionului</string>
     <string name="pen_notifications_summary">Afișează o notificare când creionul se conectează sau se deconectează. Doar creioane Lenovo oficiale</string>
+    <string name="pen_button_apps_title">Butonul creionului din aplicații</string>
+    <string name="pen_button_apps_summary">Permite aplicațiilor de note și desen alese să folosească butonul creionului în loc de captură de ecran, înapoi și aplicații recente</string>
+    <string name="pen_button_apps_intro">Cât timp o aplicație aleasă este deschisă, un clic simplu, dublu clic sau apăsare lungă a butonului creionului este trimis aplicației. Doar aplicațiile care acceptă butonul creionului Lenovo răspund la acesta.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita și Drawpile sunt activate implicit. Cât sunt dezactivate, WPS Office și 画世界Pro primesc în continuare clicul dublu în felul lor, ca pe sistemul original.</string>
     <string name="keyboard_notifications_title">Notificări privind conexiunea tastaturii</string>
     <string name="keyboard_notifications_summary">Afișează o notificare când tastatura se conectează sau se deconectează. Doar tastaturi Lenovo oficiale cu contacte magnetice</string>
     <string name="pen_notification_channel">Conexiunea creionului</string>

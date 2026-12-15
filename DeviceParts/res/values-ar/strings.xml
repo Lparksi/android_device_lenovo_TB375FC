@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">إطفاء الشاشة وقفلها عند إغلاق الغطاء المغناطيسي</string>
     <string name="pen_notifications_title">إشعارات اتصال القلم</string>
     <string name="pen_notifications_summary">إظهار إشعار عند اتصال القلم أو فصله. أقلام Lenovo الرسمية فقط</string>
+    <string name="pen_button_apps_title">زر القلم في التطبيقات</string>
+    <string name="pen_button_apps_summary">سماح التطبيقات المختارة للتدوين والرسم باستخدام زر القلم بدلاً من لقطة الشاشة والرجوع والتطبيقات الأخيرة</string>
+    <string name="pen_button_apps_intro">عند فتح تطبيق محدد، يتم توجيه النقرة المفردة أو المزدوجة أو الضغط الطويل لزر القلم إلى التطبيق. لا يستجيب إلا التطبيقات التي تدعم زر قلم Lenovo.</string>
+    <string name="pen_button_apps_defaults">xnotes و Krita و Drawpile مفعّلة افتراضيًا. أثناء إيقافها، تتلقى WPS Office و画世界Pro النقرة المزدوجة بالطريقة الخاصة بها، تمامًا كما على النظام الأصلي.</string>
     <string name="keyboard_notifications_title">إشعارات اتصال لوحة المفاتيح</string>
     <string name="keyboard_notifications_summary">إظهار إشعار عند اتصال لوحة المفاتيح أو فصلها. لوحات مفاتيح Lenovo الرسمية ذات نقاط التلامس فقط</string>
     <string name="pen_notification_channel">اتصال القلم</string>

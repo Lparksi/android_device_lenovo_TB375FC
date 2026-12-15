@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">ମ୍ୟାଗ୍ନେଟିକ କଭର ବନ୍ଦ ହେଲେ ସ୍ଲିପ ଏବଂ ଲକ କରନ୍ତୁ</string>
     <string name="pen_notifications_title">ଷ୍ଟାଇଲସ ସଂଯୋଗ ବିଜ୍ଞପ୍ତି</string>
     <string name="pen_notifications_summary">ଷ୍ଟାଇଲସ କନେକ୍ଟ କିମ୍ବା ଡିସକନେକ୍ଟ ହେଲେ ବିଜ୍ଞପ୍ତି ଦେଖାନ୍ତୁ। କେବଳ ଅଫିସିଆଲ Lenovo ଷ୍ଟାଇଲସ</string>
+    <string name="pen_button_apps_title">ଆପ୍‌ଗୁଡ଼ିକରେ ପେନ୍ ବଟନ୍</string>
+    <string name="pen_button_apps_summary">ବାଛିଥିବା ନୋଟ୍ ଏବଂ ଡ୍ରଇଂ ଆପ୍‌ଗୁଡ଼ିକୁ ସ୍କ୍ରିନଶଟ୍, ଫେରିଯିବା ଏବଂ ସାମ୍ପ୍ରତିକ ଆପ୍‌ ବଦଳରେ ପେନ୍ ବଟନ୍ ବ୍ୟବହାର କରିବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="pen_button_apps_intro">ବାଛିଥିବା ଆପ୍ ଖୋଲାଥିବା ବେଳେ, ପେନ୍ ବଟନ୍ର ଗୋଟିଏ କ୍ଲିକ୍, ଦ୍ୱି କ୍ଲିକ୍ କିମ୍ବା ଲମ୍ବା ଚାପ ଆପ୍‌କୁ ଯାଏ। Lenovo ପେନ୍ ବଟନ୍ ସମର୍ଥନ କରୁଥିବା ଆପ୍‌ ହିଁ ଏହାକୁ ପ୍ରତିକ୍ରିୟା ଦିଅନ୍ତି।</string>
+    <string name="pen_button_apps_defaults">ଡିଫଲ୍ଟ ଭାବରେ xnotes, Krita ଏବଂ Drawpile ଚାଲୁ ଅଛି। ବନ୍ଦ ଥିବା ସମୟରେ, WPS Office ଏବଂ 画世界Pro ଏବେ ମଧ୍ୟ ମୂଳ ସିଷ୍ଟମ ପରି ନିଜ ଉପାୟରେ ଦ୍ୱି କ୍ଲିକ୍ ପାଇବା ଜାରି ରଖନ୍ତି।</string>
     <string name="keyboard_notifications_title">କିବୋର୍ଡ ସଂଯୋଗ ବିଜ୍ଞପ୍ତି</string>
     <string name="keyboard_notifications_summary">କିବୋର୍ଡ କନେକ୍ଟ କିମ୍ବା ଡିସକନେକ୍ଟ ହେଲେ ବିଜ୍ଞପ୍ତି ଦେଖାନ୍ତୁ। କେବଳ ଅଫିସିଆଲ Lenovo ମ୍ୟାଗ୍ନେଟିକ କଣ୍ଟାକ୍ଟ କିବୋର୍ଡ</string>
     <string name="pen_notification_channel">ଷ୍ଟାଇଲସ ସଂଯୋଗ</string>

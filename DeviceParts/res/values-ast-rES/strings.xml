@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Suspender y bloquiar al zarrar la funda magnética</string>
     <string name="pen_notifications_title">Avisos de conexón del llápiz</string>
     <string name="pen_notifications_summary">Amosar un avisu cuando\'l llápiz se conecte o desconecte. Namái llápices oficiales de Lenovo</string>
+    <string name="pen_button_apps_title">Botón del llápiz nes apps</string>
+    <string name="pen_button_apps_summary">Deixar que les apps escoyíes de notes y dibuxu usen el botón del llápiz en vez de captura de pantalla, atrás y apps recientes</string>
+    <string name="pen_button_apps_intro">Mientres una app escoyía ta abierta, un clic simple, doble clic o calca llargu del botón del llápiz va a la app. Namái les apps que sofiten el botón del llápiz de Lenovo respuenden a él.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita y Drawpile tán activaos por defecto. Mentanes tán desactivaos, WPS Office y 画世界Pro siguen recibiendo el doble clic a la so manera, como nel sistema orixinal.</string>
     <string name="keyboard_notifications_title">Avisos de conexón del tecláu</string>
     <string name="keyboard_notifications_summary">Amosar un avisu cuando\'l tecláu se conecte o desconecte. Namái teclados oficiales Lenovo con contactos magnéticos</string>
     <string name="pen_notification_channel">Conexón del llápiz</string>

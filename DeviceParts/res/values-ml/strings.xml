@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">കാന്തിക കവർ അടയ്ക്കുമ്പോൾ സ്ലീപ്പിലാക്കി ലോക്ക് ചെയ്യുക</string>
     <string name="pen_notifications_title">സ്‌റ്റൈലസ് കണക്ഷൻ അറിയിപ്പുകൾ</string>
     <string name="pen_notifications_summary">പേന കണക്റ്റ് ചെയ്യുമ്പോഴും വിച്ഛേദിക്കുമ്പോഴും അറിയിപ്പ് കാണിക്കുക. ഔദ്യോഗിക Lenovo പേനകൾ മാത്രം</string>
+    <string name="pen_button_apps_title">ആപ്പുകളിൽ പേൻ ബട്ടൺ</string>
+    <string name="pen_button_apps_summary">തിരഞ്ഞെടുത്ത നോട്ട്സും ഡ്രോയിംഗ് ആപ്പുകൾക്കും സ്ക്രീൻഷോട്ട്, പിന്നോട്ട്, സമീപകാല ആപ്പുകൾക്ക് പകരം പേൻ ബട്ടൺ ഉപയോഗിക്കാൻ അനുവദിക്കുക</string>
+    <string name="pen_button_apps_intro">തിരഞ്ഞെടുത്ത ആപ്പ് തുറന്നിരിക്കുമ്പോൾ, പേൻ ബട്ടണിന്റെ ഒരു ക്ലിക്ക്, ഡബിൾ ക്ലിക്ക് അല്ലെങ്കിൽ നീണ്ട അമർത്തൽ ആപ്പിലേക്ക് പോകും. Lenovo പേൻ ബട്ടൺ പിന്തുണയ്ക്കുന്ന ആപ്പുകൾ മാത്രമേ അതിന് പ്രതികരിക്കൂ.</string>
+    <string name="pen_button_apps_defaults">ഡിഫോൾട്ടായി xnotes, Krita, Drawpile ഓണാണ്. ഓഫ് ആയിരിക്കുമ്പോൾ, WPS Office-നും 画世界Pro-നും ഇപ്പോഴും അവയുടെ സ്വന്തം വഴിയിൽ ഡബിൾ ക്ലിക്ക് ലഭിക്കും, യഥാർത്ഥ സിസ്റ്റത്തിലേതുപോലെ.</string>
     <string name="keyboard_notifications_title">കീബോർഡ് കണക്ഷൻ അറിയിപ്പുകൾ</string>
     <string name="keyboard_notifications_summary">കീബോർഡ് കണക്റ്റ് ചെയ്യുമ്പോഴും വിച്ഛേദിക്കുമ്പോഴും അറിയിപ്പ് കാണിക്കുക. ഔദ്യോഗിക Lenovo pogo pin കീബോർഡുകൾ മാത്രം</string>
     <string name="pen_notification_channel">സ്‌റ്റൈലസ് കണക്ഷൻ</string>

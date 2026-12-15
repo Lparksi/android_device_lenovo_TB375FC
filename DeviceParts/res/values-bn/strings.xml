@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">ম্যাগনেটিক কভার বন্ধ করলে স্লিপ ও লক করুন</string>
     <string name="pen_notifications_title">স্টাইলাস সংযোগের বিজ্ঞপ্তি</string>
     <string name="pen_notifications_summary">স্টাইলাস সংযুক্ত বা বিচ্ছিন্ন হলে বিজ্ঞপ্তি দেখান। শুধুমাত্র অফিসিয়াল Lenovo স্টাইলাস</string>
+    <string name="pen_button_apps_title">অ্যাপে পেন বাটন</string>
+    <string name="pen_button_apps_summary">নির্বাচিত নোট ও অঙ্কন অ্যাপগুলোকে স্ক্রিনশট, ফিরে যাওয়া ও সাম্প্রতিক অ্যাপের পরিবর্তে পেন বাটন ব্যবহারের অনুমতি দিন</string>
+    <string name="pen_button_apps_intro">নির্বাচিত অ্যাপ খোলা থাকলে পেন বাটনে এক ক্লিক, ডাবল ক্লিক বা দীর্ঘ চাপ অ্যাপে চলে যায়। শুধু যে অ্যাপগুলো Lenovo পেন বাটন সমর্থন করে সেগুলোই এর সাড়া দেয়।</string>
+    <string name="pen_button_apps_defaults">ডিফল্ট অবস্থায় xnotes, Krita এবং Drawpile চালু থাকে। বন্ধ থাকলেও WPS Office এবং 画世界Pro মূল সিস্টেমের মতো নিজস্ব উপায়ে ডাবল ক্লিক পেয়ে যায়।</string>
     <string name="keyboard_notifications_title">কীবোর্ড সংযোগের বিজ্ঞপ্তি</string>
     <string name="keyboard_notifications_summary">কীবোর্ড সংযুক্ত বা বিচ্ছিন্ন হলে বিজ্ঞপ্তি দেখান। শুধুমাত্র অফিসিয়াল Lenovo pogo pin কীবোর্ড</string>
     <string name="pen_notification_channel">স্টাইলাস সংযোগ</string>

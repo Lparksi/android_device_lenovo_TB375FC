@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Fike dhe kyçe kur mbyllet kapaku magnetik</string>
     <string name="pen_notifications_title">Njoftime për lidhjen e stilolapsit</string>
     <string name="pen_notifications_summary">Shfaq njoftim kur stilolapsi lidhet ose shkëputet. Vetëm stilolapsat zyrtarë Lenovo</string>
+    <string name="pen_button_apps_title">Butoni i stilolapsit në aplikacione</string>
+    <string name="pen_button_apps_summary">Lejo aplikacionet e zgjedhura të shënimit dhe vizatimit të përdorin butonin e stilolapsit në vend të fotos së ekranit, kthimit dhe aplikacioneve të fundit</string>
+    <string name="pen_button_apps_intro">Ndërsa një aplikacion i zgjedhur është i hapur, një klikim i thjeshtë, klikim i dyfishtë ose shtypje e gjatë e butonit të stilolapsit i dërgohet aplikacionit. Vetëm aplikacionet që mbështesin butonin e stilolapsit Lenovo i përgjigjen atij.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita dhe Drawpile janë të aktivizuara si parazgjedhje. Ndërsa janë të çaktivizuara, WPS Office dhe 画世界Pro ende marrin klikimin e dyfishtë në mënyrën e tyre, ashtu si në sistemin origjinal.</string>
     <string name="keyboard_notifications_title">Njoftime për lidhjen e tastierës</string>
     <string name="keyboard_notifications_summary">Shfaq njoftim kur tastiera lidhet ose shkëputet. Vetëm tastierat zyrtare Lenovo me kontakte magnetike</string>
     <string name="pen_notification_channel">Lidhja e stilolapsit</string>

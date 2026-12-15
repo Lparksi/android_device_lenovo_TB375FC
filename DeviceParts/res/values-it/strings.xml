@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Sospendi e blocca quando la custodia magnetica è chiusa</string>
     <string name="pen_notifications_title">Notifiche di connessione della penna</string>
     <string name="pen_notifications_summary">Mostra una notifica quando la penna si connette o disconnette. Solo penne ufficiali Lenovo</string>
+    <string name="pen_button_apps_title">Pulsante della penna nelle app</string>
+    <string name="pen_button_apps_summary">Consenti alle app note e disegno scelte di usare il pulsante della penna al posto di acquisizione schermo, Indietro e app recenti</string>
+    <string name="pen_button_apps_intro">Mentre un\'app scelta è aperta, un singolo clic, un doppio clic o una pressione prolungata del pulsante della penna vengono inviati all\'app. Solo le app che supportano il pulsante della penna Lenovo vi rispondono.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita e Drawpile sono attivate per impostazione predefinita. Quando sono disattivate, WPS Office e 画世界Pro ricevono ancora il doppio clic a modo loro, come sul sistema originale.</string>
     <string name="keyboard_notifications_title">Notifiche di connessione della tastiera</string>
     <string name="keyboard_notifications_summary">Mostra una notifica quando la tastiera si connette o disconnette. Solo tastiere ufficiali Lenovo con contatti magnetici</string>
     <string name="pen_notification_channel">Connessione della penna</string>

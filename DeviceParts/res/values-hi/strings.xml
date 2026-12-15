@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">मैग्नेटिक कवर बंद करने पर स्लीप और लॉक करें</string>
     <string name="pen_notifications_title">स्टाइलस कनेक्शन की सूचनाएं</string>
     <string name="pen_notifications_summary">स्टाइलस कनेक्ट या डिसकनेक्ट होने पर सूचना दिखाएं। सिर्फ़ आधिकारिक Lenovo स्टाइलस</string>
+    <string name="pen_button_apps_title">ऐप्स में पेन बटन</string>
+    <string name="pen_button_apps_summary">चुनी हुई नोट और ड्रॉइंग ऐप्स को स्क्रीनशॉट, वापस और हाल के ऐप्स के बजाय पेन बटन इस्तेमाल करने दें</string>
+    <string name="pen_button_apps_intro">जब कोई चुनी हुई ऐप खुली होती है, तो पेन बटन का एक क्लिक, डबल क्लिक या लंबा दबाव ऐप में चला जाता है। सिर्फ़ वही ऐप्स जो Lenovo पेन बटन को सपोर्ट करती हैं, इसका जवाब देती हैं।</string>
+    <string name="pen_button_apps_defaults">डिफ़ॉल्ट रूप से xnotes, Krita और Drawpile चालू हैं। बंद होने पर भी, WPS Office और 画世界Pro अपने तरीके से, मूल सिस्टम की तरह डबल क्लिक प्राप्त करते रहते हैं।</string>
     <string name="keyboard_notifications_title">कीबोर्ड कनेक्शन की सूचनाएं</string>
     <string name="keyboard_notifications_summary">कीबोर्ड कनेक्ट या डिसकनेक्ट होने पर सूचना दिखाएं। सिर्फ़ आधिकारिक मैग्नेटिक-कॉन्टैक्ट Lenovo कीबोर्ड</string>
     <string name="pen_notification_channel">स्टाइलस कनेक्शन</string>

@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Slå av skjermen og lås når magnetdekselet vert lukka</string>
     <string name="pen_notifications_title">Varsel om pennetilkobling</string>
     <string name="pen_notifications_summary">Vis eit varsel når peikepennen vert kopla til eller frå. Berre offisielle Lenovo-peikepennar</string>
+    <string name="pen_button_apps_title">Pennknappen i appar</string>
+    <string name="pen_button_apps_summary">Lat valde notat- og teikneappar bruke pennknappen i staden for skjermbilete, tilbake og nylege appar</string>
+    <string name="pen_button_apps_intro">Medan ei vald app er open, går eit enkeltklikk, dobbeltklikk eller langt trykk på pennknappen til appen. Berre appar som støttar Lenovo-pennknappen, reagerer på henne.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita og Drawpile er som standard på. Medan dei er slått av, mottar WPS Office og 画世界Pro framleis dobbeltklikket på si eiga måte, som på det opphavlege systemet.</string>
     <string name="keyboard_notifications_title">Varsel om tastaturtilkobling</string>
     <string name="keyboard_notifications_summary">Vis eit varsel når tastaturet vert kopla til eller frå. Berre offisielle Lenovo-tastatur med magnetkontaktar</string>
     <string name="pen_notification_channel">Pennetilkobling</string>

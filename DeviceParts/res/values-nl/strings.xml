@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">In slaapstand zetten en vergrendelen wanneer de magnetische hoes wordt gesloten</string>
     <string name="pen_notifications_title">Meldingen over stylusverbinding</string>
     <string name="pen_notifications_summary">Een melding tonen wanneer de pen verbinding maakt of verbreekt. Alleen officiële Lenovo-pennen</string>
+    <string name="pen_button_apps_title">Penknop in apps</string>
+    <string name="pen_button_apps_summary">Laat gekozen notitie- en tekenapps de penknop gebruiken in plaats van schermafbeelding, terug en recente apps</string>
+    <string name="pen_button_apps_intro">Terwijl een gekozen app geopend is, gaat een enkele klik, dubbele klik of langdurige druk op de penknop naar de app. Alleen apps die de Lenovo-penknop ondersteunen, reageren hierop.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita en Drawpile zijn standaard ingeschakeld. Terwijl ze zijn uitgeschakeld, blijven WPS Office en 画世界Pro de dubbele klik op hun eigen manier ontvangen, zoals op het originele systeem.</string>
     <string name="keyboard_notifications_title">Meldingen over toetsenbordverbinding</string>
     <string name="keyboard_notifications_summary">Een melding tonen wanneer het toetsenbord verbinding maakt of verbreekt. Alleen officiële Lenovo-toetsenborden met magnetische contactpinnen</string>
     <string name="pen_notification_channel">Stylusverbinding</string>

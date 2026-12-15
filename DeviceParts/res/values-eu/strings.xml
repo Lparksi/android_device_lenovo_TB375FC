@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Egin lo eta blokeatu estalki magnetikoa ixten denean</string>
     <string name="pen_notifications_title">Arkatzaren konexio-jakinarazpenak</string>
     <string name="pen_notifications_summary">Erakutsi jakinarazpena arkatza konektatu edo deskonektatzean. Lenovo-ren arkatz ofizialak soilik</string>
+    <string name="pen_button_apps_title">Arkatzaren botoia aplikazioetan</string>
+    <string name="pen_button_apps_summary">Aukeratutako oharrak eta marrazki aplikazioek arkatzaren botoia erabiltzea baimendu pantaila-argazkia, atzera eta azken aplikazioen ordez</string>
+    <string name="pen_button_apps_intro">Aukeratutako aplikazioa irekita dagoen bitartean, arkatzaren botoia behin, bitan edo luze sakatzea aplikaziora joaten da. Lenovo arkatzaren botoia onartzen duten aplikazioek bakarrik erantzuten diote.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita eta Drawpile lehenespenez gaituta daude. Itzalita daudenean, WPS Office eta 画世界Pro-k oraindik ere klik bikoitza jasotzen dute beren moduan, jatorrizko sisteman bezala.</string>
     <string name="keyboard_notifications_title">Teklatuaren konexio-jakinarazpenak</string>
     <string name="keyboard_notifications_summary">Erakutsi jakinarazpena teklatua konektatu edo deskonektatzean. Lenovo-ren pogo pin teklatu ofizialak soilik</string>
     <string name="pen_notification_channel">Arkatzaren konexioa</string>

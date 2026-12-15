@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">ปิดหน้าจอและล็อกอุปกรณ์เมื่อปิดเคสแม่เหล็ก</string>
     <string name="pen_notifications_title">การแจ้งเตือนการเชื่อมต่อปากกา</string>
     <string name="pen_notifications_summary">แสดงการแจ้งเตือนเมื่อปากกาเชื่อมต่อหรือยกเลิกการเชื่อมต่อ เฉพาะปากกา Lenovo อย่างเป็นทางการ</string>
+    <string name="pen_button_apps_title">ปุ่มปากกาในแอป</string>
+    <string name="pen_button_apps_summary">อนุญาตให้แอปโน้ตและวาดภาพที่เลือกใช้ปุ่มปากกาแทนการจับภาพหน้าจอ ย้อนกลับ และแอปล่าสุด</string>
+    <string name="pen_button_apps_intro">เมื่อแอปที่เลือกเปิดอยู่ การคลิกเดียว ดับเบิลคลิก หรือกดค้างปุ่มปากกาจะส่งไปยังแอป มีเพียงแอปที่รองรับปุ่มปากกา Lenovo เท่านั้นที่ตอบสนอง</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita และ Drawpile เปิดใช้งานตามค่าเริ่มต้น เมื่อปิดอยู่ WPS Office และ 画世界Pro ยังคงได้รับการดับเบิลคลิกในแบบของตัวเอง เหมือนกับบนระบบดั้งเดิม</string>
     <string name="keyboard_notifications_title">การแจ้งเตือนการเชื่อมต่อแป้นพิมพ์</string>
     <string name="keyboard_notifications_summary">แสดงการแจ้งเตือนเมื่อแป้นพิมพ์เชื่อมต่อหรือยกเลิกการเชื่อมต่อ เฉพาะแป้นพิมพ์ Lenovo แบบหน้าสัมผัสแม่เหล็กอย่างเป็นทางการ</string>
     <string name="pen_notification_channel">การเชื่อมต่อปากกา</string>

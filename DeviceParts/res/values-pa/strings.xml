@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">ਚੁੰਬਕੀ ਕਵਰ ਬੰਦ ਹੋਣ \'ਤੇ ਸਲੀਪ ਅਤੇ ਲੌਕ ਕਰੋ</string>
     <string name="pen_notifications_title">ਸਟਾਈਲਸ ਕਨੈਕਸ਼ਨ ਸੂਚਨਾਵਾਂ</string>
     <string name="pen_notifications_summary">ਪੈਨ ਦੇ ਕਨੈਕਟ ਜਾਂ ਡਿਸਕਨੈਕਟ ਹੋਣ \'ਤੇ ਸੂਚਨਾ ਦਿਖਾਓ। ਸਿਰਫ਼ ਅਧਿਕਾਰਤ Lenovo ਪੈਨ</string>
+    <string name="pen_button_apps_title">ਐਪਾਂ ਵਿੱਚ ਪੈਨ ਬਟਨ</string>
+    <string name="pen_button_apps_summary">ਚੁਣੀਆਂ ਨੋਟ ਅਤੇ ਡਰਾਇੰਗ ਐਪਾਂ ਨੂੰ ਸਕ੍ਰੀਨਸ਼ਾਟ, ਵਾਪਸ ਅਤੇ ਹਾਲ ਦੀਆਂ ਐਪਾਂ ਦੀ ਥਾਂ \'ਤੇ ਪੈਨ ਬਟਨ ਵਰਤਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="pen_button_apps_intro">ਜਦੋਂ ਚੁਣੀ ਐਪ ਖੁੱਲ੍ਹੀ ਹੁੰਦੀ ਹੈ, ਪੈਨ ਬਟਨ ਦਾ ਇੱਕ ਕਲਿਕ, ਡਬਲ ਕਲਿਕ ਜਾਂ ਲੰਬਾ ਦਬਾਅ ਐਪ ਵੱਲ ਜਾਂਦਾ ਹੈ। ਸਿਰਫ਼ ਉਹੀ ਐਪਾਂ Lenovo ਪੈਨ ਬਟਨ ਨੂੰ ਸਪੋਰਟ ਕਰਦੀਆਂ ਹਨ, ਜੋ ਇਸਦਾ ਜਵਾਬਦਿੰਦੀਆਂ ਹਨ।</string>
+    <string name="pen_button_apps_defaults">ਮੂਲ ਰੂਪ ਵਿੱਚ xnotes, Krita ਅਤੇ Drawpile ਚਾਲੂ ਹਨ। ਬੰਦ ਹੋਣ ਸਮੇਂ ਵੀ, WPS Office ਅਤੇ 画世界Pro ਆਪਣੇ ਢੰਗ ਨਾਲ, ਮੂਲ ਸਿਸਟਮ ਵਾਂਗ ਡਬਲ ਕਲਿਕ ਪ੍ਰਾਪਤ ਕਰਦੇ ਰਹਿੰਦੇ ਹਨ।</string>
     <string name="keyboard_notifications_title">ਕੀਬੋਰਡ ਕਨੈਕਸ਼ਨ ਸੂਚਨਾਵਾਂ</string>
     <string name="keyboard_notifications_summary">ਕੀਬੋਰਡ ਦੇ ਕਨੈਕਟ ਜਾਂ ਡਿਸਕਨੈਕਟ ਹੋਣ \'ਤੇ ਸੂਚਨਾ ਦਿਖਾਓ। ਸਿਰਫ਼ ਚੁੰਬਕੀ ਸੰਪਰਕ ਵਾਲੇ ਅਧਿਕਾਰਤ Lenovo ਕੀਬੋਰਡ</string>
     <string name="pen_notification_channel">ਸਟਾਈਲਸ ਕਨੈਕਸ਼ਨ</string>

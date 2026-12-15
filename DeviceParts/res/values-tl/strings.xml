@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">I-sleep at i-lock kapag isinara ang magnetic cover</string>
     <string name="pen_notifications_title">Mga notification sa koneksyon ng stylus</string>
     <string name="pen_notifications_summary">Magpakita ng notification kapag kumonekta o nadiskonekta ang stylus. Mga opisyal na Lenovo stylus lang</string>
+    <string name="pen_button_apps_title">Button ng pen sa mga app</string>
+    <string name="pen_button_apps_summary">Hayaang gumamit ang mga piniling note at drawing app ng button ng pen kaysa sa screenshot, back at mga bagong app</string>
+    <string name="pen_button_apps_intro">Habang bukas ang isang piniling app, ang single click, double click o mahabang pindot ng button ng pen ay napupunta sa app. Tumutugon lamang ang mga app na sumusuporta sa Lenovo pen button dito.</string>
+    <string name="pen_button_apps_defaults">Naka-on sa default ang xnotes, Krita at Drawpile. Habang naka-off, patuloy na tinatanggap ng WPS Office at 画世界Pro ang double click sa sarili nilang paraan, tulad sa orihinal na sistema.</string>
     <string name="keyboard_notifications_title">Mga notification sa koneksyon ng keyboard</string>
     <string name="keyboard_notifications_summary">Magpakita ng notification kapag kumonekta o nadiskonekta ang keyboard. Mga opisyal na Lenovo keyboard na may magnetic contact lang</string>
     <string name="pen_notification_channel">Koneksyon ng stylus</string>

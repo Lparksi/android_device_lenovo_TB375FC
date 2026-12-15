@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Пры закрыцці магнітнага чахла выключаць экран і блакіраваць прыладу</string>
     <string name="pen_notifications_title">Апавяшчэнні аб падключэнні стылуса</string>
     <string name="pen_notifications_summary">Паказваць апавяшчэнне пры падключэнні або адключэнні стылуса. Толькі афіцыйныя стылусы Lenovo</string>
+    <string name="pen_button_apps_title">Кнопка стылуса ў праграмах</string>
+    <string name="pen_button_apps_summary">Дазволіць абраным нататкам і праграмам малявання выкарыстоўваць кнопку стылуса замест здымка экрана, «назад» і нядаўніх праграм</string>
+    <string name="pen_button_apps_intro">Пакуль абраная праграма адкрыта, адно націсне, падвоенае націсне або доўгае націсне кнопкі стылуса перадаецца праграме. Толькі праграмы, якія падтрымліваюць кнопку стылуса Lenovo, рэагуюць на яе.</string>
+    <string name="pen_button_apps_defaults">Па змаўчанні xnotes, Krita і Drawpile уключаны. Калі яны выключаны, WPS Office і 画世界Pro усё яшчэ атрымоўваюць падвоенае націсне па сваім спосабе, як на арыгінальнай сыстэме.</string>
     <string name="keyboard_notifications_title">Апавяшчэнні аб падключэнні клавіятуры</string>
     <string name="keyboard_notifications_summary">Паказваць апавяшчэнне пры падключэнні або адключэнні клавіятуры. Толькі афіцыйныя клавіятуры Lenovo з магнітнымі кантактамі</string>
     <string name="pen_notification_channel">Падключэнне стылуса</string>

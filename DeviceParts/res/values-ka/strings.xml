@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">მაგნიტური ჩასადების დახურვისას ძილის რეჟიმში გადაყვანა და დაბლოკვა</string>
     <string name="pen_notifications_title">სტილუსის კავშირის შეტყობინებები</string>
     <string name="pen_notifications_summary">სტილუსის დაკავშირების ან გათიშვისას შეტყობინების ჩვენება. მხოლოდ ოფიციალური Lenovo-ს სტილუსები</string>
+    <string name="pen_button_apps_title">პენის ღილაკი აპლიკაციებში</string>
+    <string name="pen_button_apps_summary">საშუალება მიეცით არჩეულ შენიშვნისა და ხატვის აპლიკაციებს გამოიყენონ პენის ღილაკი ეკრანის ანაბეჭდის, „უკან“ და ბოლო აპლიკაციების ნაცვლად</string>
+    <string name="pen_button_apps_intro">სანამ არჩეული აპლიკაცია გახსნილია, პენის ღილაკზე ერთი დაწკაპუნება, ორმაგი დაწკაპუნება ან გრძელი დაჭერა აპლიკაციას გადაეცემა. მას მხოლოდ ის აპლიკაციები პასუხობს, რომლებიც Lenovo პენის ღილაკს უჭერს მხარს.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita და Drawpile ნაგულისხმევად ჩართულია. გამორთულ მდგომარეობაში, WPS Office და 画世界Pro მაინც იღებს ორმაგ დაწკაპუნებას თავისი გზით, ისევე როგორც ორიგინალურ სისტემაში.</string>
     <string name="keyboard_notifications_title">კლავიატურის კავშირის შეტყობინებები</string>
     <string name="keyboard_notifications_summary">კლავიატურის დაკავშირების ან გათიშვისას შეტყობინების ჩვენება. მხოლოდ მაგნიტური კონტაქტების მქონე ოფიციალური Lenovo-ს კლავიატურები</string>
     <string name="pen_notification_channel">სტილუსის კავშირი</string>

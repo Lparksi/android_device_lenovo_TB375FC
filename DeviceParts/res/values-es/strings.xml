@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Suspender y bloquear al cerrar la funda magnética</string>
     <string name="pen_notifications_title">Notificaciones de conexión del lápiz óptico</string>
     <string name="pen_notifications_summary">Mostrar una notificación cuando se conecte o desconecte el lápiz. Solo lápices ópticos oficiales de Lenovo</string>
+    <string name="pen_button_apps_title">Botón del lápiz en las apps</string>
+    <string name="pen_button_apps_summary">Permitir que las apps elegidas de notas y dibujo usen el botón del lápiz en lugar de captura de pantalla, atrás y apps recientes</string>
+    <string name="pen_button_apps_intro">Mientras una app elegida esté abierta, un clic simple, doble clic o pulsación larga del botón del lápiz se envía a la app. Solo las apps que admiten el botón del lápiz Lenovo responden a él.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita y Drawpile están habilitados de forma predeterminada. Mientras estén desactivados, WPS Office y 画世界Pro todavía reciben el doble clic a su manera, como en el sistema original.</string>
     <string name="keyboard_notifications_title">Notificaciones de conexión del teclado</string>
     <string name="keyboard_notifications_summary">Mostrar una notificación cuando se conecte o desconecte el teclado. Solo teclados oficiales de Lenovo con conectores magnéticos</string>
     <string name="pen_notification_channel">Conexión del lápiz óptico</string>

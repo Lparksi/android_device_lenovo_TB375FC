@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">با بستن قاب مغناطیسی، دستگاه را به حالت خواب ببرید و قفل کنید</string>
     <string name="pen_notifications_title">اعلان‌های اتصال قلم</string>
     <string name="pen_notifications_summary">هنگام اتصال یا قطع اتصال قلم اعلان نمایش داده شود. فقط قلم‌های رسمی Lenovo</string>
+    <string name="pen_button_apps_title">دکمه قلم در برنامه‌ها</string>
+    <string name="pen_button_apps_summary">به برنامه‌های یادداشت و نقاشی انتخاب‌شده اجازه دهید به‌جای عکس صفحه، بازگشت و برنامه‌های اخیر از دکمه قلم استفاده کنند</string>
+    <string name="pen_button_apps_intro">تا زمانی که یک برنامه انتخاب‌شده باز است، یک کلیک، دوکلیک یا فشار طولانی دکمه قلم به برنامه منتقل می‌شود. فقط برنامه‌هایی که از دکمه قلم Lenovo پشتیبانی می‌کنند به آن پاسخ می‌دهند.</string>
+    <string name="pen_button_apps_defaults">xnotes، Krita و Drawpile به‌صورت پیش‌فرض فعال هستند. در حالت خاموش بودن، WPS Office و 画世界Pro همچنان دوکلیک را به شیوۀ خودشان، همانند سیستم اصلی دریافت می‌کنند.</string>
     <string name="keyboard_notifications_title">اعلان‌های اتصال صفحه‌کلید</string>
     <string name="keyboard_notifications_summary">هنگام اتصال یا قطع اتصال صفحه‌کلید اعلان نمایش داده شود. فقط صفحه‌کلیدهای رسمی Lenovo با پین مغناطیسی</string>
     <string name="pen_notification_channel">اتصال قلم</string>

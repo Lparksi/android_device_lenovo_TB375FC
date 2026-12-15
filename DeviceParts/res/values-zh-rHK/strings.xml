@@ -69,6 +69,10 @@
     <string name="smart_cover_summary">合上磁吸保護套時讓裝置進入休眠並鎖定</string>
     <string name="pen_notifications_title">觸控筆連線通知</string>
     <string name="pen_notifications_summary">觸控筆連線或中斷連線時顯示通知。僅支援 Lenovo 官方觸控筆</string>
+    <string name="pen_button_apps_title">應用程式中的手寫筆按鈕</string>
+    <string name="pen_button_apps_summary">允許所選的筆記及繪圖應用程式使用手寫筆按鈕，取代螢幕截圖、返回及最近的應用程式</string>
+    <string name="pen_button_apps_intro">當所選的應用程式開啟時，手寫筆按鈕的單次點按、雙擊或長按會傳送至應用程式。只有支援 Lenovo 手寫筆按鈕的應用程式才會回應。</string>
+    <string name="pen_button_apps_defaults">xnotes、Krita 和 Drawpile 預設為開啟。關閉開關時，WPS Office 和画世界Pro 仍會以自己的方式接收雙擊，如同原廠系統一樣。</string>
     <string name="keyboard_notifications_title">鍵盤連線通知</string>
     <string name="keyboard_notifications_summary">鍵盤連線或中斷連線時顯示通知。僅支援 Lenovo 官方磁吸觸點鍵盤</string>
     <string name="pen_notification_channel">觸控筆連線</string>

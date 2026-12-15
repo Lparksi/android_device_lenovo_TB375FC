@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Maqnitli üzlük bağlandıqda ekranı söndürün və cihazı kilidləyin</string>
     <string name="pen_notifications_title">Qələm bağlantısı bildirişləri</string>
     <string name="pen_notifications_summary">Qələm qoşulduqda və ya ayrıldıqda bildiriş göstər. Yalnız rəsmi Lenovo qələmləri</string>
+    <string name="pen_button_apps_title">Tətbiqlərdə qələm düyməsi</string>
+    <string name="pen_button_apps_summary">Seçilmiş qeyd və rəsm tətbiqlərinin ekran görüntüsü, geri və son tətbiqlər əvəzinə qələm düyməsindən istifadə etməsinə icazə ver</string>
+    <string name="pen_button_apps_intro">Seçilmiş tətbiq açıq ikən qələm düyməsinin bir dəfə basılması, iki dəfə basılması və uzun basılması tətbiqə ötürülür. Yalnız Lenovo qələm düyməsini dəstəkləyən tətbiqlər buna cavab verir.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita və Drawpile standart olaraq aktivdir. Söndürüldüyündə, WPS Office və 画世界Pro hələ də iki dəfə basılmanı öz üsulları ilə, orijinal sistemdə olduğu kimi qəbul edir.</string>
     <string name="keyboard_notifications_title">Klaviatura bağlantısı bildirişləri</string>
     <string name="keyboard_notifications_summary">Klaviatura qoşulduqda və ya ayrıldıqda bildiriş göstər. Yalnız rəsmi Lenovo maqnit kontaktlı klaviaturaları</string>
     <string name="pen_notification_channel">Qələm bağlantısı</string>

@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">চুম্বকীয় ক’ভাৰ বন্ধ কৰিলে শ্লীপ আৰু লক কৰক</string>
     <string name="pen_notifications_title">ষ্টাইলাছ সংযোগৰ জাননী</string>
     <string name="pen_notifications_summary">ষ্টাইলাছ সংযোগ বা বিচ্ছিন্ন হ’লে জাননী দেখুৱাওক। কেৱল চৰকাৰী Lenovo ষ্টাইলাছ</string>
+    <string name="pen_button_apps_title">এপসমূহত ষ্টাইলাছৰ বুটাম</string>
+    <string name="pen_button_apps_summary">নিৰ্বাচিত নোট আৰু ড্ৰইং এপসমূহে স্ক্ৰীনশ্বট, উভতি যাওঁ আৰু শেহতীয়া এপৰ স্বৰূপে ষ্টাইলাছৰ বুটাম ব্যৱহাৰ কৰাৰ অনুমতি দিয়ক</string>
+    <string name="pen_button_apps_intro">নিৰ্বাচিত এপ খোলি থোৱা অৱস্থাত, ষ্টাইলাছৰ বুটামৰ এবার টিপক, দুবাৰ টিপক বা দীঘলকৈ টিপা সেই এপলৈ যায়। Lenovo ষ্টাইলাছৰ বুটাম সমৰ্থন কৰা এপসমূহেহে ইয়ালৈ সাড় দিয়ে।</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita আৰু Drawpile ডিফল্টত চালু। বন্ধ থকা অৱস্থাত, WPS Office আৰু 画世界Pro এ ডাবল ক্লিক নিজৰ পথে, মূল চিস্টেমৰ দৰেহে গ্ৰহণ কৰে.</string>
     <string name="keyboard_notifications_title">কিবৰ্ড সংযোগৰ জাননী</string>
     <string name="keyboard_notifications_summary">কিবৰ্ড সংযোগ বা বিচ্ছিন্ন হ’লে জাননী দেখুৱাওক। কেৱল চৰকাৰী Lenovo pogo pin কিবৰ্ড</string>
     <string name="pen_notification_channel">ষ্টাইলাছ সংযোগ</string>

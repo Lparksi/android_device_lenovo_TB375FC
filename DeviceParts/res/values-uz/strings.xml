@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Magnit g‘ilof yopilganda ekran oʻchadi va qurilma qulflanadi</string>
     <string name="pen_notifications_title">Stilus ulanishi haqida bildirishnomalar</string>
     <string name="pen_notifications_summary">Stilus ulanganda yoki uzilganda bildirishnoma ko‘rsatish. Faqat rasmiy Lenovo stiluslari</string>
+    <string name="pen_button_apps_title">Ilovalarda stilus tugmasi</string>
+    <string name="pen_button_apps_summary">Tanlangan eslatma va chizish ilovalari ekran tasviri, orqaga va so\'nggi ilovalar o\'rniga stilus tugmasidan foydalanishiga ruxsat bering</string>
+    <string name="pen_button_apps_intro">Tanlangan ilova ochiq bo\'lganda, stilus tugmasini bir marta bosish, ikki marta bosish yoki uzoq bosish ilovaga uzatiladi. Bunga Lenovo stilus tugmasini qo\'llab-quvvatlaydigan ilovalarigina javob beradi.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita va Drawpile standart ravishda yoqilgan. O\'chirilgan holatda, WPS Office va 画世界Pro hali ham ikki marta bosishni o\'z uslubida, asl tizimdagi kabi qabul qilishda davom etadi.</string>
     <string name="keyboard_notifications_title">Klaviatura ulanishi haqida bildirishnomalar</string>
     <string name="keyboard_notifications_summary">Klaviatura ulanganda yoki uzilganda bildirishnoma ko‘rsatish. Faqat rasmiy Lenovo magnit kontaktli klaviaturalari</string>
     <string name="pen_notification_channel">Stilus ulanishi</string>

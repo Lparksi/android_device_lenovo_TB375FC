@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Sgen akked sekker mi ara yettwamd uɣlaf amagnu</string>
     <string name="pen_notifications_title">Ilɣa n tuqqna n umaru</string>
     <string name="pen_notifications_summary">Sken-d alɣu mi ara yeqqen neɣ ad yefser umaru. Imaru unṣiben n Lenovo kan</string>
+    <string name="pen_button_apps_title">Tiɣmict n umaru di tenwerin</string>
+    <string name="pen_button_apps_summary">Sken-d tenwerin inerren n uẓmig d asuneɣ ad seqdacent tiɣmict n umaru war tugna n ugdil, rerr d tenwerin timaynutin</string>
+    <string name="pen_button_apps_intro">Mi tenwerin inerren tettwaliḍ, ad tikli tawanhid, tikli snat neɣ tuzzna mmum n tiɣmict ad d-kken i tenwerin. Tenwerin kan nti tiɣmict n umaru Lenovo ad tent-d-terrin.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita d Drawpile ad ten-ddin s wudem amezweru. Mi ten-kkuent, WPS Office d 画世界Pro ad kem-d-ten-d-qqint tikli snat s ntilis nsen, amɣur tnawast tagenzant.</string>
     <string name="keyboard_notifications_title">Ilɣa n tuqqna n unasiw</string>
     <string name="keyboard_notifications_summary">Sken-d alɣu mi ara yeqqen neɣ ad yefser unasiw. Inasiwen unṣiben n Lenovo s tnermisin timagnutin kan</string>
     <string name="pen_notification_channel">Tuqqna n umaru</string>

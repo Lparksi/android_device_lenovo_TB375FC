@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">ماگنىتلىق قاپ يېپىلغاندا ئېكراننى ئۆچۈرۈپ قۇلۇپلاش</string>
     <string name="pen_notifications_title">قەلەم ئۇلىنىش ئۇقتۇرۇشلىرى</string>
     <string name="pen_notifications_summary">قەلەم ئۇلانغان ياكى ئۈزۈلگەن ۋاقىتتا ئۇقتۇرۇش كۆرسىتىش. پەقەت رەسمىي Lenovo قەلەملىرى</string>
+    <string name="pen_button_apps_title">ئەپلەردە قەلەم كۇنۇپكىسى</string>
+    <string name="pen_button_apps_summary">تاللانغان خاتىرە ۋە رەسىم ئەپلىرى قەلەم كۇنۇپكىسىنى ئىشلىتىشىگە رۇخسەت قىلىڭ، ئېكران كەسكىسى، قايتىش ۋە يېقىنقى ئەپلەر ئورنىغا</string>
+    <string name="pen_button_apps_intro">تاللانغان ئەپ ئېچىقلىق تۇرغاندا، قەلەم كۇنۇپكىسىنىڭ بىر قېتىملىق چېكىشى، ئىككى قېتىملىق چېكىشى ياكى ئۇزۇن بېسىشى ئەپكە يەتكۈزۈلىدۇ. پەقەت Lenovo قەلەم كۇنۇپكىسىنى قوللايدىغان ئەپلەرلا بۇنىڭغا ئىنكاس بېرىدۇ.</string>
+    <string name="pen_button_apps_defaults">xnotes، Krita ۋە Drawpile ئالدىن كۆڭۈلدىكىدەك ئوچۇق. ئۆچۈرۈلگەندە، WPS Office ۋە 画世界Pro يەنىلا ئىككى قېتىملىق چېكىشنى ئۆز ئۇسۇلى بىلەن، ئەسلى سىستېمىدىكىگە ئوخشاش قوبۇل قىلىۋېرىدۇ.</string>
     <string name="keyboard_notifications_title">ھەرپتاختا ئۇلىنىش ئۇقتۇرۇشلىرى</string>
     <string name="keyboard_notifications_summary">ھەرپتاختا ئۇلانغان ياكى ئۈزۈلگەن ۋاقىتتا ئۇقتۇرۇش كۆرسىتىش. پەقەت ماگنىتلىق ئالاقىلىشىش نۇقتىسى بار رەسمىي Lenovo ھەرپتاختىلىرى</string>
     <string name="pen_notification_channel">قەلەم ئۇلىنىشى</string>

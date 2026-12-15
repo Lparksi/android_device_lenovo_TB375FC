@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Մագնիսական պատյանը փակելիս սարքը քնեցնել և կողպել</string>
     <string name="pen_notifications_title">Ստիլուսի միացման ծանուցումներ</string>
     <string name="pen_notifications_summary">Ցուցադրել ծանուցում, երբ ստիլուսը միանում կամ անջատվում է։ Միայն պաշտոնական Lenovo ստիլուսներ</string>
+    <string name="pen_button_apps_title">Ստիլուսի կոճակը հավելվածներում</string>
+    <string name="pen_button_apps_summary">Թույլ տալ ընտրված նշումների և գրաֆիկայի հավելվածներին օգտագործել ստիլուսի կոճակը էկրանի պատկերի, «Հետ» և «Վերջին հավելվածներ» գործողությունների փոխարեն</string>
+    <string name="pen_button_apps_intro">Մինչ ընտրված հավելվածը բաց է, ստիլուսի կոճակի մեկ սեղմումը, կրկնակի սեղմումը կամ երկար սեղմումը փոխանցվում է հավելվածին։ Դրան արձագանքում են միայն այն հավելվածները, որոնք աջակցում են Lenovo ստիլուսի կոճակին։</string>
+    <string name="pen_button_apps_defaults">xnotes-ը, Krita-ն և Drawpile-ը լռելյայն միացված են։ Անջատված լինելու դեպքում WPS Office-ն ու 画世界Pro-ն շարունակում են ստանալ կրկնակի սեղմումը իրենց ձևով, ինչպես բնօրինակ համակարգում։</string>
     <string name="keyboard_notifications_title">Ստեղնաշարի միացման ծանուցումներ</string>
     <string name="keyboard_notifications_summary">Ցուցադրել ծանուցում, երբ ստեղնաշարը միանում կամ անջատվում է։ Միայն մագնիսական կոնտակտներով պաշտոնական Lenovo ստեղնաշարեր</string>
     <string name="pen_notification_channel">Ստիլուսի միացում</string>

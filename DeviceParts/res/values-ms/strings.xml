@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Tidurkan dan kunci apabila penutup magnet ditutup</string>
     <string name="pen_notifications_title">Pemberitahuan sambungan stilus</string>
     <string name="pen_notifications_summary">Tunjukkan pemberitahuan apabila stilus bersambung atau terputus. Stilus Lenovo rasmi sahaja</string>
+    <string name="pen_button_apps_title">Butang pen dalam aplikasi</string>
+    <string name="pen_button_apps_summary">Benarkan aplikasi nota dan lukisan terpilih menggunakan butang pen dan bukannya tangkapan skrin, kembali dan aplikasi terkini</string>
+    <string name="pen_button_apps_intro">Semasa aplikasi terpilih dibuka, satu klik, klik dua kali atau tekan lama pada butang pen akan dihantar ke aplikasi. Hanya aplikasi yang menyokong butang pen Lenovo akan bertindak balas.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita dan Drawpile didayakan secara lalai. Semasa dimatikan, WPS Office dan 画世界Pro masih menerima klik dua kali dengan cara mereka sendiri, seperti pada sistem asal.</string>
     <string name="keyboard_notifications_title">Pemberitahuan sambungan papan kekunci</string>
     <string name="keyboard_notifications_summary">Tunjukkan pemberitahuan apabila papan kekunci bersambung atau terputus. Papan kekunci Lenovo rasmi dengan sesentuh magnet sahaja</string>
     <string name="pen_notification_channel">Sambungan stilus</string>

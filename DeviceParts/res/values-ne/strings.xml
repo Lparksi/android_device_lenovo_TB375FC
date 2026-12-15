@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">चुम्बकीय कभर बन्द हुँदा सुताउने र लक गर्ने</string>
     <string name="pen_notifications_title">स्टाइलस जडानका सूचनाहरू</string>
     <string name="pen_notifications_summary">पेन जडान वा विच्छेद हुँदा सूचना देखाउनुहोस्। आधिकारिक Lenovo पेन मात्र</string>
+    <string name="pen_button_apps_title">एपहरूमा पेन बटन</string>
+    <string name="pen_button_apps_summary">छानिएका नोट र ड्रइङ एपहरूलाई स्क्रिनसट, फर्कने र हालका एपहरूको सट्टा पेन बटन प्रयोग गर्न अनुमति दिनुहोस्</string>
+    <string name="pen_button_apps_intro">छानिएको एप खुला हुँदा, पेन बटनको एक क्लिक, डबल क्लिक वा लामो थिच्ने एपमा जान्छ। Lenovo पेन बटनलाई समर्थन गर्ने एपहरूले मात्र यसमा प्रतिक्रिया दिन्छन्।</string>
+    <string name="pen_button_apps_defaults">डिफल्ट रूपमा xnotes, Krita र Drawpile चालु छन्। बन्द हुँदा पनि, WPS Office र 画世界Pro ले आफ्नै तरिकाले, मूल प्रणालीजस्तै डबल क्लिक पाइरहन्छन्।</string>
     <string name="keyboard_notifications_title">किबोर्ड जडानका सूचनाहरू</string>
     <string name="keyboard_notifications_summary">किबोर्ड जडान वा विच्छेद हुँदा सूचना देखाउनुहोस्। आधिकारिक Lenovo pogo pin किबोर्ड मात्र</string>
     <string name="pen_notification_channel">स्टाइलस जडान</string>

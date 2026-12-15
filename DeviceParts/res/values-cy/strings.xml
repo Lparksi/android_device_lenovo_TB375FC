@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Cysgu a chloi pan fydd y gorchudd magnetig ar gau</string>
     <string name="pen_notifications_title">Hysbysiadau cysylltu ysgrifbin</string>
     <string name="pen_notifications_summary">Dangos hysbysiad pan fydd yr ysgrifbin yn cysylltu neu\'n datgysylltu. Ysgrifbinau Lenovo swyddogol yn unig</string>
+    <string name="pen_button_apps_title">Botwm y bin mewn apps</string>
+    <string name="pen_button_apps_summary">Gadael i apps nodi a dylunio dewisedig ddefnyddio botwm y bin yn lle llun sgrin, ôl ac appiau diweddar</string>
+    <string name="pen_button_apps_intro">Tra mae app dewisedig yn agored, clic unigol, dwyglic neu bwas hir ar fotwm y bin yn mynd i\'r app. Dim ond apps sy\'n cefnogi botwm y bin Lenovo sy\'n ymateb iddo.</string>
+    <string name="pen_button_apps_defaults">Mae xnotes, Krita a Drawpile wedi eu galluogi yn ddiofyn. Tra\'r switsys yn cael eu diffodd, mae WPS Office a 画世界Pro yn dal i gael y dwyglic yn eu ffordd eu hunain, fel ar y system wreiddiol.</string>
     <string name="keyboard_notifications_title">Hysbysiadau cysylltu bysellfwrdd</string>
     <string name="keyboard_notifications_summary">Dangos hysbysiad pan fydd y bysellfwrdd yn cysylltu neu\'n datgysylltu. Bysellfyrddau Lenovo swyddogol â phinnau pogo yn unig</string>
     <string name="pen_notification_channel">Cysylltiad ysgrifbin</string>

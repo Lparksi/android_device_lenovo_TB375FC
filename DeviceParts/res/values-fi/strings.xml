@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Sammuta näyttö ja lukitse laite, kun magneettinen suojakuori suljetaan</string>
     <string name="pen_notifications_title">Näyttökynän yhteysilmoitukset</string>
     <string name="pen_notifications_summary">Näytä ilmoitus, kun näyttökynä yhdistyy tai katkaisee yhteyden. Vain viralliset Lenovo-näyttökynät</string>
+    <string name="pen_button_apps_title">Kynän painike sovelluksissa</string>
+    <string name="pen_button_apps_summary">Salli valituille muistiinpano- ja piirrossovellusten käyttää kynän painiketta kuvakaappauksen, Takaisin ja viimeisimpien sovellusten sijaan</string>
+    <string name="pen_button_apps_intro">Kun valittu sovellus on auki, kynän painikkeen yksittäinen napsautus, kaksoisnapsautus tai pitkä painallus siirtyy sovellukseen. Vain sovellukset, jotka tukevat Lenovo-kynän painiketta, reagoivat siihen.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita ja Drawpile ovat oletuksena käytössä. Ne ollessaan pois päältä WPS Office ja 画世界Pro saavat edelleen kaksoisnapsautuksen omalla tavallaan, kuin alkuperäisessä järjestelmässä.</string>
     <string name="keyboard_notifications_title">Näppäimistön yhteysilmoitukset</string>
     <string name="keyboard_notifications_summary">Näytä ilmoitus, kun näppäimistö yhdistyy tai katkaisee yhteyden. Vain viralliset Lenovon magneettikoskettimilla varustetut näppäimistöt</string>
     <string name="pen_notification_channel">Näyttökynän yhteys</string>

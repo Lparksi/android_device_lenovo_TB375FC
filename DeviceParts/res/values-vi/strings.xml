@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Tắt màn hình và khóa khi đóng bao da nam châm</string>
     <string name="pen_notifications_title">Thông báo kết nối bút</string>
     <string name="pen_notifications_summary">Hiển thị thông báo khi bút kết nối hoặc ngắt kết nối. Chỉ dùng bút Lenovo chính hãng</string>
+    <string name="pen_button_apps_title">Nút bút trong ứng dụng</string>
+    <string name="pen_button_apps_summary">Cho phép ứng dụng ghi chú và vẽ đã chọn dùng nút bút thay vì ảnh chụp màn hình, quay lại và ứng dụng gần đây</string>
+    <string name="pen_button_apps_intro">Trong khi một ứng dụng đã chọn đang mở, một lần nhấp, nhấp đúp hoặc nhấn giữ nút bút sẽ được chuyển tới ứng dụng. Chỉ các ứng dụng hỗ trợ nút bút Lenovo mới phản hồi.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita và Drawpile được bật theo mặc định. Khi tắt, WPS Office và 画世界Pro vẫn nhận được nhấp đúp theo cách riêng của chúng, như trên hệ thống gốc.</string>
     <string name="keyboard_notifications_title">Thông báo kết nối bàn phím</string>
     <string name="keyboard_notifications_summary">Hiển thị thông báo khi bàn phím kết nối hoặc ngắt kết nối. Chỉ dùng bàn phím Lenovo chính hãng có tiếp điểm nam châm</string>
     <string name="pen_notification_channel">Kết nối bút</string>

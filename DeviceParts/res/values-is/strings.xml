@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Setja í hvíld og læsa þegar segulhlífinni er lokað</string>
     <string name="pen_notifications_title">Tilkynningar um tengingu penna</string>
     <string name="pen_notifications_summary">Sýna tilkynningu þegar penninn tengist eða aftengist. Aðeins opinberir Lenovo-pennar</string>
+    <string name="pen_button_apps_title">Pennaðhnappur í forritum</string>
+    <string name="pen_button_apps_summary">Láta valin minnis- og teikniforrit nota pennaðhnappinn í stað skjámyndar, til baka og nýlegra forrita</string>
+    <string name="pen_button_apps_intro">Á meðan valið forrit er opið fer einn smella, tvöfaldur smella eða langt tilslá pennaðhnappsins í forritið. Aðeins forrit sem styðja pennaðhnapp Lenovo bregðast við honum.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita og Drawpile eru virk sjálfgefin. Þegar þau eru slökkt, fá WPS Office og 画世界Pro enn sem áður tvöfaldan smell á sinn hátt, eins og í upprunalega kerfinu.</string>
     <string name="keyboard_notifications_title">Tilkynningar um tengingu lyklaborðs</string>
     <string name="keyboard_notifications_summary">Sýna tilkynningu þegar lyklaborðið tengist eða aftengist. Aðeins opinber Lenovo-lyklaborð með segulsnertum</string>
     <string name="pen_notification_channel">Tenging penna</string>

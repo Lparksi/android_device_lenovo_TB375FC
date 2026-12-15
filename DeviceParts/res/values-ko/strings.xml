@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">자석 커버를 닫으면 절전 모드로 전환하고 잠급니다</string>
     <string name="pen_notifications_title">펜 연결 알림</string>
     <string name="pen_notifications_summary">펜 연결 또는 해제 시 알림 표시. 공식 Lenovo 펜만 지원</string>
+    <string name="pen_button_apps_title">앱의 펜 버튼</string>
+    <string name="pen_button_apps_summary">선택한 메모 및 그림 앱이 스크린샷, 뒤로, 최근 앱 대신 펜 버튼을 사용하도록 허용</string>
+    <string name="pen_button_apps_intro">선택한 앱이 열려 있는 동안 펜 버튼의 한 번 클릭, 두 번 클릭 또는 길게 누르기가 앱으로 전달됩니다. Lenovo 펜 버튼을 지원하는 앱만 이에 응답합니다.</string>
+    <string name="pen_button_apps_defaults">기본적으로 xnotes, Krita, Drawpile가 켜져 있습니다. 꺼져 있는 동안에도 WPS Office와 画世界Pro는 원래 시스템과 마찬가지로 고유한 방식으로 두 번 클릭을 계속 받습니다.</string>
     <string name="keyboard_notifications_title">키보드 연결 알림</string>
     <string name="keyboard_notifications_summary">키보드 연결 또는 해제 시 알림 표시. 공식 Lenovo 포고 핀 키보드만 지원</string>
     <string name="pen_notification_channel">펜 연결</string>

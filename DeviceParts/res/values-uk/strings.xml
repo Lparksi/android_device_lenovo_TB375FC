@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Переводити в режим сну й блокувати, коли магнітний чохол закрито</string>
     <string name="pen_notifications_title">Сповіщення про підключення стилуса</string>
     <string name="pen_notifications_summary">Показувати сповіщення під час підключення або відключення пера. Лише офіційні пера Lenovo</string>
+    <string name="pen_button_apps_title">Кнопка стилуса в програмах</string>
+    <string name="pen_button_apps_summary">Дозволити вибраним нотаткам і програмам малювання використовувати кнопку стилуса замість знімка екрана, «Назад» і нещодавніх програм</string>
+    <string name="pen_button_apps_intro">Поки вибрана програма відкрита, одинарне, подвійне натискання або тривале утримання кнопки стилуса передається програмі. На неї відповідають лише програми, що підтримують кнопку стилуса Lenovo.</string>
+    <string name="pen_button_apps_defaults">За замовчуванням xnotes, Krita і Drawpile увімкнено. Коли їх вимкнено, WPS Office і 画世界Pro досі отримують подвійне натискання по-своєму, як в оригінальній системі.</string>
     <string name="keyboard_notifications_title">Сповіщення про підключення клавіатури</string>
     <string name="keyboard_notifications_summary">Показувати сповіщення під час підключення або відключення клавіатури. Лише офіційні клавіатури Lenovo з контактами pogo pin</string>
     <string name="pen_notification_channel">Підключення стилуса</string>

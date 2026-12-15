@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Posa en suspensió i bloqueja quan es tanca la funda magnètica</string>
     <string name="pen_notifications_title">Notificacions de connexió del llapis</string>
     <string name="pen_notifications_summary">Mostra una notificació quan el llapis es connecti o desconnecti. Només llapis oficials de Lenovo</string>
+    <string name="pen_button_apps_title">Botó del llapis a les apps</string>
+    <string name="pen_button_apps_summary">Permet que les apps triades de notes i dibuix utilitzin el botó del llapis en lloc de la captura de pantalla, enrere i apps recents</string>
+    <string name="pen_button_apps_intro">Mentre una app triada està oberta, un clic simple, doble clic o premuda llarga del botó del llapis es passa a l\'aplicació. Només les apps que admeten el botó del llapis Lenovo hi responen.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita i Drawpile estan activades per defecte. Mentre estan desactivades, WPS Office i 画世界Pro encara reben el doble clic a la seva manera, com al sistema original.</string>
     <string name="keyboard_notifications_title">Notificacions de connexió del teclat</string>
     <string name="keyboard_notifications_summary">Mostra una notificació quan el teclat es connecti o desconnecti. Només teclats oficials de Lenovo amb contactes magnètics</string>
     <string name="pen_notification_channel">Connexió del llapis</string>

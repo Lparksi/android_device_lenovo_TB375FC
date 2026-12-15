@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Po zavření magnetického pouzdra zařízení uspí a zamkne</string>
     <string name="pen_notifications_title">Oznámení o připojení dotykového pera</string>
     <string name="pen_notifications_summary">Zobrazit oznámení při připojení nebo odpojení pera. Pouze oficiální pera Lenovo</string>
+    <string name="pen_button_apps_title">Tlačítko pera v aplikacích</string>
+    <string name="pen_button_apps_summary">Umožnit vybraným poznámkovým a kreslicím aplikacím používat tlačítko pera místo snímku obrazovky, zpět a nedávných aplikací</string>
+    <string name="pen_button_apps_intro">Když je vybraná aplikace otevřená, jedno klepnutí, dvojité klepnutí nebo dlouhé stisknutí tlačítka pera se předá aplikaci. Reagují na něj pouze aplikace, které podporují tlačítko pera Lenovo.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita a Drawpile jsou ve výchozím nastavení zapnuté. Když jsou vypnuté, WPS Office a 画世界Pro stále přijímají dvojité klepnutí po svém, jako v původním systému.</string>
     <string name="keyboard_notifications_title">Oznámení o připojení klávesnice</string>
     <string name="keyboard_notifications_summary">Zobrazit oznámení při připojení nebo odpojení klávesnice. Pouze oficiální klávesnice Lenovo s magnetickými kontakty</string>
     <string name="pen_notification_channel">Připojení dotykového pera</string>

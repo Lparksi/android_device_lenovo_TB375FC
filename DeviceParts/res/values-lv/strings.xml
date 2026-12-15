@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Aizverot magnētisko vāciņu, iemidzināt un bloķēt ierīci</string>
     <string name="pen_notifications_title">Pildspalvas savienojuma paziņojumi</string>
     <string name="pen_notifications_summary">Rādīt paziņojumu, kad irbulis tiek pievienots vai atvienots. Tikai oficiālie Lenovo irbuļi</string>
+    <string name="pen_button_apps_title">Pildspalves poga lietotnēs</string>
+    <string name="pen_button_apps_summary">Ļaut izvēlētām piezīmju un zīmēšanas lietotnēm izmantot pildspalves pogu ekrānattēla, Atpakaļ un jaunāko lietotņu vietā</string>
+    <string name="pen_button_apps_intro">Kamēr izvēlētā lietotne ir atvērta, viens klikšķis, dubultklikšķis vai ilgs pildspalves pogas nospietums tiek nodots lietotnei. Uz to reaģē tikai tās lietotnes, kas atbalsta Lenovo pildspalves pogu.</string>
+    <string name="pen_button_apps_defaults">Pēc noklusējuma xnotes, Krita un Drawpile ir ieslēgti. Kad tie ir izslēgti, WPS Office un 画世界Pro joprojām saņem dubultklikšķi savā veidā, tāpat kā oriģinālajā sistēmā.</string>
     <string name="keyboard_notifications_title">Tastatūras savienojuma paziņojumi</string>
     <string name="keyboard_notifications_summary">Rādīt paziņojumu, kad tastatūra tiek pievienota vai atvienota. Tikai oficiālās Lenovo tastatūras ar magnētiskajiem kontaktiem</string>
     <string name="pen_notification_channel">Pildspalvas savienojums</string>

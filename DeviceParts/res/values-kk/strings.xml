@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Магнитті қаптаманы жапқанда ұйқы режиміне өткізіп, құлыптау</string>
     <string name="pen_notifications_title">Стилус қосылымы туралы хабарландырулар</string>
     <string name="pen_notifications_summary">Стилус қосылғанда немесе ажыратылғанда хабарландыру көрсету. Тек ресми Lenovo стилустары</string>
+    <string name="pen_button_apps_title">Қолданбалардағы стилус пернесі</string>
+    <string name="pen_button_apps_summary">Таңдалған ескерткіш және сурет қолданбалары скриншот, артқа және соңғы қолданбалардың орнына стилус пернесін қолдануына рұқсат беру</string>
+    <string name="pen_button_apps_intro">Таңдалған қолданба ашық тұрғанда, стилус пернесін бір рет басу, екі рет басу немесе ұзақ басу қолданбаға жіберіледі. Оғана Lenovo стилус пернесін қолдайтын қолданбалар ғана жауап береді.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita және Drawpile әдепкі бойынша қосулы. Өшірілген кезде, WPS Office және 画世界Pro әлі де екі рет басуды өз жолымен, түпнұсқа жүйедегідей қабылдайды.</string>
     <string name="keyboard_notifications_title">Пернетақта қосылымы туралы хабарландырулар</string>
     <string name="keyboard_notifications_summary">Пернетақта қосылғанда немесе ажыратылғанда хабарландыру көрсету. Тек магнитті контактілері бар ресми Lenovo пернетақталары</string>
     <string name="pen_notification_channel">Стилус қосылымы</string>

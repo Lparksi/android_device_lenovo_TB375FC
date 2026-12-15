@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Магниттик кап жабылганда уктап, кулпулоо</string>
     <string name="pen_notifications_title">Стилустун туташуусу тууралуу эскертмелер</string>
     <string name="pen_notifications_summary">Калем туташканда же ажыраганда билдирүү көрсөтүү. Расмий Lenovo калемдери гана</string>
+    <string name="pen_button_apps_title">Колдонмолордогы стилус баскычы</string>
+    <string name="pen_button_apps_summary">Тандалган эскертүү жана сүрөт колдонмолору скриншот, артка жана акыркы колдонмолордун орнуна стилус баскычын колдонсун</string>
+    <string name="pen_button_apps_intro">Тандалган колдонмо ачык турганда, стилус баскычын бир жолу басуу, эки жолу басуу же узак басуу колдонмого өтөт. Ага Lenovo стилус баскычын колдогон колдонмолор гана жооп берет.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita жана Drawpile ылайыктуу боюнча иштетилет. Өчүрүлгөндө, WPS Office жана 画世界Pro дагы эки жолу басууну өз жолу менен, түпкү системадагыдай кабыл алышат.</string>
     <string name="keyboard_notifications_title">Баскычтоптун туташуусу тууралуу эскертмелер</string>
     <string name="keyboard_notifications_summary">Клавиатура туташканда же ажыраганда билдирүү көрсөтүү. Магниттик контакттуу расмий Lenovo клавиатуралары гана</string>
     <string name="pen_notification_channel">Стилустун туташуусу</string>

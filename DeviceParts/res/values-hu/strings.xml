@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">A mágneses tok bezárásakor altassa és zárolja az eszközt</string>
     <string name="pen_notifications_title">Érintőceruza-kapcsolati értesítések</string>
     <string name="pen_notifications_summary">Értesítés megjelenítése az érintőceruza csatlakozásakor vagy leválasztásakor. Csak hivatalos Lenovo érintőceruzák</string>
+    <string name="pen_button_apps_title">Érintőceruza gomb az alkalmazásokban</string>
+    <string name="pen_button_apps_summary">A kiválasztott jegyzet- és rajzalkalmazások használhatják az érintőceruza gombot a képernyőkép, a Vissza és a Legutóbbi alkalmazások helyett</string>
+    <string name="pen_button_apps_intro">Amíg egy kiválasztott alkalmazás meg van nyitva, az érintőceruza gombjának egy kattintása, dupla kattintása vagy hosszú megnyomása az alkalmazáshoz kerül. Csak azok az alkalmazások reagálnak rá, amelyek támogatják a Lenovo érintőceruza gombját.</string>
+    <string name="pen_button_apps_defaults">Az xnotes, a Krita és a Drawpile alapértelmezés szerint be van kapcsolva. Kikapcsolt állapotban a WPS Office és a 画世界Pro továbbra is megkapja a dupla kattintást a saját módján, mint az eredeti rendszerben.</string>
     <string name="keyboard_notifications_title">Billentyűzet-kapcsolati értesítések</string>
     <string name="keyboard_notifications_summary">Értesítés megjelenítése a billentyűzet csatlakozásakor vagy leválasztásakor. Csak hivatalos Lenovo pogo pin billentyűzetek</string>
     <string name="pen_notification_channel">Érintőceruza-kapcsolat</string>

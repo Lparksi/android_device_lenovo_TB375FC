@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Försätt i viloläge och lås när det magnetiska fodralet stängs</string>
     <string name="pen_notifications_title">Aviseringar om anslutning av e-penna</string>
     <string name="pen_notifications_summary">Visa ett meddelande när pennan ansluts eller kopplas från. Endast officiella Lenovo-pennor</string>
+    <string name="pen_button_apps_title">Pennknappen i appar</string>
+    <string name="pen_button_apps_summary">Låt valda antecknings- och ritappar använda pennknappen i stället för skärmbild, tillbaka och senaste appar</string>
+    <string name="pen_button_apps_intro">Medan en vald app är öppen går ett enkeltklick, dubbelklick eller långt tryck på pennknappen till appen. Appar som stöder Lenovo-pennknappen är de enda som reagerar på den.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita och Drawpile är aktiverade som standard. Medan de är avstängda får WPS Office och 画世界Pro fortfarande dubbelklicket på sitt eget sätt, som på det ursprungliga systemet.</string>
     <string name="keyboard_notifications_title">Aviseringar om tangentbordsanslutning</string>
     <string name="keyboard_notifications_summary">Visa ett meddelande när tangentbordet ansluts eller kopplas från. Endast officiella Lenovo-tangentbord med magnetiska kontakter</string>
     <string name="pen_notification_channel">Anslutning av e-penna</string>

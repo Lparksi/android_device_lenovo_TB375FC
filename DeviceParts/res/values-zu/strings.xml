@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Lalisa futhi ukhiye uma isembozo sikazibuthe sivaliwe</string>
     <string name="pen_notifications_title">Izaziso zokuxhumeka kwe-stylus</string>
     <string name="pen_notifications_summary">Bonisa isaziso lapho ipeni lixhuma noma linqanyulwa. Amapeni eLenovo asemthethweni kuphela</string>
+    <string name="pen_button_apps_title">Ibhathoni yepeni kuma-app</string>
+    <string name="pen_button_apps_summary">Vumela ama-app akhethiwe enote nokudweba ukusebenzisa ibhathoni yepeni esikhundleni sokuthatha isithombe sekhasi, emuva nama-app amuva</string>
+    <string name="pen_button_apps_intro">Ngesikhathi i-app ekhethiwe ivuliwe, uchofoza olulodwa, uchofoza kabili noma ukucindezela isikhathi eside ibhathoni yepeni kuya ku-app. Kuphela ama-app asekelwayo ibhathoni yepeni Lenovo aphendula kuyo.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita no-Drawpile zivuliwe ngokuzenzakalele. Ngenkathi zivaliwe, WPS Office no-画世界Pro zisathola uchofoza kabili ngesindlela zazo, njengesistimu yokuqala.</string>
     <string name="keyboard_notifications_title">Izaziso zokuxhumeka kwekhibhodi</string>
     <string name="keyboard_notifications_summary">Bonisa isaziso lapho ikhibhodi ixhuma noma inqanyulwa. Amakhibhodi eLenovo asemthethweni anokuxhumana kukazibuthe kuphela</string>
     <string name="pen_notification_channel">Ukuxhumeka kwe-stylus</string>

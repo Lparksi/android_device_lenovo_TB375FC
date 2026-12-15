@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Pređi u stanje mirovanja i zaključaj kada se magnetna futrola zatvori</string>
     <string name="pen_notifications_title">Obaveštenja o povezivanju olovke</string>
     <string name="pen_notifications_summary">Prikaži obaveštenje kada se olovka poveže ili prekine vezu. Samo zvanične Lenovo olovke</string>
+    <string name="pen_button_apps_title">Dugme olovke u aplikacijama</string>
+    <string name="pen_button_apps_summary">Dozvoli izabranim beležničkim i crtačkim aplikacijama da koriste dugme olovke umesto snimka ekrana, dugmeta nazad i nedavnih aplikacija</string>
+    <string name="pen_button_apps_intro">Dok je izabrana aplikacija otvorena, jedan klik, dvoklik ili dugi pritisak dugmeta olovke ide aplikaciji. Samo aplikacije koje podržavaju dugme olovke Lenovo na to reaguju.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita i Drawpile su podrazumevano uključeni. Dok su isključeni, WPS Office i 画世界Pro i dalje dobijaju dvoklik na svoj način, kao na originalnom sistemu.</string>
     <string name="keyboard_notifications_title">Obaveštenja o povezivanju tastature</string>
     <string name="keyboard_notifications_summary">Prikaži obaveštenje kada se tastatura poveže ili prekine vezu. Samo zvanične Lenovo tastature sa magnetnim kontaktima</string>
     <string name="pen_notification_channel">Povezivanje olovke</string>

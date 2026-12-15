@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">චුම්බක කවරය වැසූ විට තිරය අක්‍රිය කර අගුළු දමන්න</string>
     <string name="pen_notifications_title">පන්හිඳ සම්බන්ධතා දැනුම්දීම්</string>
     <string name="pen_notifications_summary">පන්හිඳ සම්බන්ධ වූ විට හෝ විසන්ධි වූ විට දැනුම්දීමක් පෙන්වන්න. නිල Lenovo පන්හිඳ පමණි</string>
+    <string name="pen_button_apps_title">යෙදුම් තුළ පෑන් බොත්තම</string>
+    <string name="pen_button_apps_summary">තෝරාගත් සටහන් සහ ඇඳීමේ යෙදුම්වලට තිරපිටපත, ආපසු සහ මෑත යෙදුම් වෙනුවට පෑන් බොත්තම භාවිතා කිරීමට ඉඩ දෙන්න</string>
+    <string name="pen_button_apps_intro">තෝරාගත් යෙදුමක් විවෘතව පවතින අතර, පෑන් බොත්තමේ තනි ක්ලික්, ද්විත්ව ක්ලික් හෝ දිගු ඔබීම යෙදුමට යයි. Lenovo පෑන් බොත්තමට සහාය වන යෙදුම් පමණක් ඊට ප්‍රතිචාර දක්වයි.</string>
+    <string name="pen_button_apps_defaults">පෙරනිමියෙන් xnotes, Krita සහ Drawpile සක්‍රීයයි. නිවාදැමූවිටදී, WPS Office සහ 画世界Pro තවමත් ඔවුන්ගේම ආකාරයෙන් ද්විත්ව ක්ලික් ලබා ගන්නා අතර, මුල් පද්ධතියේදී මෙනි.</string>
     <string name="keyboard_notifications_title">යතුරුපුවරු සම්බන්ධතා දැනුම්දීම්</string>
     <string name="keyboard_notifications_summary">යතුරුපුවරුව සම්බන්ධ වූ විට හෝ විසන්ධි වූ විට දැනුම්දීමක් පෙන්වන්න. චුම්බක සම්බන්ධතා සහිත නිල Lenovo යතුරුපුවරු පමණි</string>
     <string name="pen_notification_channel">පන්හිඳ සම්බන්ධතාව</string>

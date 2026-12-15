@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Usypiaj i blokuj urządzenie po zamknięciu magnetycznego etui</string>
     <string name="pen_notifications_title">Powiadomienia o połączeniu rysika</string>
     <string name="pen_notifications_summary">Pokazuj powiadomienie po połączeniu lub rozłączeniu rysika. Tylko oficjalne rysiki Lenovo</string>
+    <string name="pen_button_apps_title">Przycisk pióra w aplikacjach</string>
+    <string name="pen_button_apps_summary">Pozwól wybranym aplikacjom do notatek i rysowania używać przycisku pióra zamiast zrzutu ekranu, cofania i ostatnich aplikacji</string>
+    <string name="pen_button_apps_intro">Gdy wybrana aplikacja jest otwarta, jedno kliknięcie, podwójne kliknięcie lub przytrzymanie przycisku pióra jest przekazywane do aplikacji. Tylko aplikacje obsługujące przycisk pióra Lenovo na niego reagują.</string>
+    <string name="pen_button_apps_defaults">Domyślnie xnotes, Krita i Drawpile są włączone. Gdy są wyłączone, WPS Office i 画世界Pro nadal otrzymują podwójne kliknięcie po swojemu, tak jak w oryginalnym systemie.</string>
     <string name="keyboard_notifications_title">Powiadomienia o połączeniu klawiatury</string>
     <string name="keyboard_notifications_summary">Pokazuj powiadomienie po połączeniu lub rozłączeniu klawiatury. Tylko oficjalne klawiatury Lenovo ze stykami magnetycznymi</string>
     <string name="pen_notification_channel">Połączenie rysika</string>

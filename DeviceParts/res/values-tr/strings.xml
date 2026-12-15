@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Manyetik kapak kapatıldığında uykuya al ve kilitle</string>
     <string name="pen_notifications_title">Ekran kalemi bağlantı bildirimleri</string>
     <string name="pen_notifications_summary">Kalem bağlandığında veya bağlantısı kesildiğinde bildirim göster. Yalnızca resmi Lenovo kalemleri</string>
+    <string name="pen_button_apps_title">Uygulamalarda kalem düğmesi</string>
+    <string name="pen_button_apps_summary">Seçilen not ve çizim uygulamalarının ekran görüntüsü, geri ve son uygulamalar yerine kalem düğmesini kullanmasına izin ver</string>
+    <string name="pen_button_apps_intro">Seçilen bir uygulama açıkken, kalem düğmesine tek tıklama, çift tıklama veya basılı tutma uygulamaya gider. Yalnızca Lenovo kalem düğmesini destekleyen uygulamalar buna yanıt verir.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita ve Drawpile varsayılan olarak açıktır. Kapalıyken, WPS Office ve 画世界Pro çift tıklamayı kendi yolundan, orijinal sistemde olduğu gibi almaya devam eder.</string>
     <string name="keyboard_notifications_title">Klavye bağlantı bildirimleri</string>
     <string name="keyboard_notifications_summary">Klavye bağlandığında veya bağlantısı kesildiğinde bildirim göster. Yalnızca manyetik temaslı resmi Lenovo klavyeleri</string>
     <string name="pen_notification_channel">Ekran kalemi bağlantısı</string>

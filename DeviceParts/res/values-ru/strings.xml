@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Выключать экран и блокировать устройство при закрытии магнитного чехла</string>
     <string name="pen_notifications_title">Уведомления о подключении стилуса</string>
     <string name="pen_notifications_summary">Показывать уведомление при подключении или отключении стилуса. Только официальные стилусы Lenovo</string>
+    <string name="pen_button_apps_title">Кнопка стилуса в приложениях</string>
+    <string name="pen_button_apps_summary">Разрешить выбранным заметкам и приложениям для рисования использовать кнопку стилуса вместо скриншота, «Назад» и недавних приложений</string>
+    <string name="pen_button_apps_intro">Пока выбранное приложение открыто, одинарное, двойное нажатие или долгое удержание кнопки стилуса передаются приложению. На неё отвечают только приложения, поддерживающие кнопку стилуса Lenovo.</string>
+    <string name="pen_button_apps_defaults">По умолчанию xnotes, Krita и Drawpile включены. Когда они выключены, WPS Office и 画世界Pro по-прежнему получают двойное нажатие по-своему, как в оригинальной системе.</string>
     <string name="keyboard_notifications_title">Уведомления о подключении клавиатуры</string>
     <string name="keyboard_notifications_summary">Показывать уведомление при подключении или отключении клавиатуры. Только официальные клавиатуры Lenovo с магнитными контактами</string>
     <string name="pen_notification_channel">Подключение стилуса</string>

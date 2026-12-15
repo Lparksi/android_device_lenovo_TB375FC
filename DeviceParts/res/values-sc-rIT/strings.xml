@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Pone in suspèndidu e bloca cando sa custòdia magnètica est serrada</string>
     <string name="pen_notifications_title">Notìficas de connessione de sa pinna</string>
     <string name="pen_notifications_summary">Mustra una notìfica cando sa penna si connètit o si discònnetit. Solas penne ufficiales Lenovo</string>
+    <string name="pen_button_apps_title">Botone de sa penna in is appis</string>
+    <string name="pen_button_apps_summary">Permiti a is appis de notis e tratzadura chentzadas a impiegare su botone de sa penna in lu lugar de sa capture de schermu, innarru e appis rezentis</string>
+    <string name="pen_button_apps_intro">Mentre un\'appis chentzada est aberta, unu clic simple, unu dòpia clic o unu bogadu mancu de su botone de sa penna fadat a s\'appis. Solas s\'appis chi suppuent su botone de sa penna Lenovo sunt cai ci rispundint.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita e Drawpile sunt ativas per predefinidu. Cando sunt disativadas, WPS Office e 画世界Pro tennent ancora su dòpia clic a sas modas loras, comente in su sisteme originale.</string>
     <string name="keyboard_notifications_title">Notìficas de connessione de su tecladu</string>
     <string name="keyboard_notifications_summary">Mustra una notìfica cando sa tastiera si connètit o si discònnetit. Solas tastieras ufficiales Lenovo cun cuntatos magnèticos</string>
     <string name="pen_notification_channel">Connessione de sa pinna</string>

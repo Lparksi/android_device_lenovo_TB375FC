@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Ob zaprtju magnetnega ovitka preklopi v spanje in zakleni</string>
     <string name="pen_notifications_title">Obvestila o povezavi pisala</string>
     <string name="pen_notifications_summary">Prikaži obvestilo ob povezavi ali prekinitvi povezave s pisalom. Samo uradna pisala Lenovo</string>
+    <string name="pen_button_apps_title">Gumb peresa v aplikacijah</string>
+    <string name="pen_button_apps_summary">Dovolite izbranim aplikacijam za opombe in risanje, da uporabijo gumb peresa namesto zaslonske slike, nazaj in nedavnih aplikacij</string>
+    <string name="pen_button_apps_intro">Medtem ko je izbrana aplikacija odprta, enojni klik, dvojni klik ali dolgi pritisk na gumb peresa gre v aplikacijo. Nanjo odzivajo samo aplikacije, ki podpirajo gumb peresa Lenovo.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita in Drawpile so privzeto vklopljeni. Ko so izklopljeni, WPS Office in 画世界Pro še vedno prejemata dvojni klik na svoj način, kot v izvirnem sistemu.</string>
     <string name="keyboard_notifications_title">Obvestila o povezavi tipkovnice</string>
     <string name="keyboard_notifications_summary">Prikaži obvestilo ob povezavi ali prekinitvi povezave s tipkovnico. Samo uradne tipkovnice Lenovo z magnetnimi kontakti</string>
     <string name="pen_notification_channel">Povezava pisala</string>

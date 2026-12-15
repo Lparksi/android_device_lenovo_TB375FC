@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">כיבוי ונעילה כשהכיסוי המגנטי נסגר</string>
     <string name="pen_notifications_title">התראות על חיבור סטיילוס</string>
     <string name="pen_notifications_summary">הצגת התראה כשהסטיילוס מתחבר או מתנתק. סטיילוסים רשמיים של Lenovo בלבד</string>
+    <string name="pen_button_apps_title">כפתור העט באפליקציות</string>
+    <string name="pen_button_apps_summary">לאפשר לאפליקציות הערות וציור שנבחרו להשתמש בכפתור העט במקום צילום מסך, חזרה ויישומים אחרונים</string>
+    <string name="pen_button_apps_intro">כאשר אפליקציה נבחרת פתוחה, לחיצה אחת, לחיצה כפולה או לחיצה ארוכה על כפתור העט עוברות לאפליקציה. רק אפליקציות שתומכות בכפתור העט של Lenovo מגיבות לו.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita ו-Drawpile מופעלות כברירת מחדל. כשהן כבויות, WPS Office ו-画世界Pro עדיין מקבלות את הלחיצה הכפולה בדרך שלהן, כמו במערכת המקורית.</string>
     <string name="keyboard_notifications_title">התראות על חיבור מקלדת</string>
     <string name="keyboard_notifications_summary">הצגת התראה כשהמקלדת מתחברת או מתנתקת. מקלדות Lenovo רשמיות עם מגעים מגנטיים בלבד</string>
     <string name="pen_notification_channel">חיבור סטיילוס</string>

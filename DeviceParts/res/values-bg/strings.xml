@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Изключване и заключване при затваряне на магнитния калъф</string>
     <string name="pen_notifications_title">Известия за свързване на стилус</string>
     <string name="pen_notifications_summary">Показване на известие при свързване или прекъсване на връзката с писалката. Само официални писалки Lenovo</string>
+    <string name="pen_button_apps_title">Бутон на писалката в приложенията</string>
+    <string name="pen_button_apps_summary">Позволява на избрани бележки и приложения за рисуване да използват бутона на писалката вместо снимка на екрана, „назад“ и последните приложения</string>
+    <string name="pen_button_apps_intro">Докато избрано приложение е отворено, едно кликване, двойно кликване или държане на бутона на писалката се предава на приложението. Само приложенията, които поддържат бутона на писалката Lenovo, реагират на него.</string>
+    <string name="pen_button_apps_defaults">По подразбиране xnotes, Krita и Drawpile са включени. Докато са изключени, WPS Office и 画世界Pro все още получават двойното кликване по свой начин, както в оригиналната система.</string>
     <string name="keyboard_notifications_title">Известия за свързване на клавиатура</string>
     <string name="keyboard_notifications_summary">Показване на известие при свързване или прекъсване на връзката с клавиатурата. Само официални клавиатури Lenovo с магнитни контакти</string>
     <string name="pen_notification_channel">Свързване на стилус</string>

@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Искључи екран и закључај уређај када се магнетна футрола затвори</string>
     <string name="pen_notifications_title">Обавештења о повезивању оловке</string>
     <string name="pen_notifications_summary">Прикажи обавештење када се оловка повеже или прекине везу. Само званичне Lenovo оловке</string>
+    <string name="pen_button_apps_title">Дугме оловке у апликацијама</string>
+    <string name="pen_button_apps_summary">Дозволи изабраним апликацијама за белешке и цртање да користе дугме оловке уместо снимка екрана, назад и недавних апликација</string>
+    <string name="pen_button_apps_intro">Док је изабрана апликација отворена, један клик, двоклик или дуги притисак дугмета оловке иде апликацији. На њега реагују само апликације које подржавају дугме оловке Lenovo.</string>
+    <string name="pen_button_apps_defaults">По подразумеваном xnotes, Krita и Drawpile су укључени. Док су искључени, WPS Office и 画世界Pro и даље примају двоклик на свој начин, као на оригиналном систему.</string>
     <string name="keyboard_notifications_title">Обавештења о повезивању тастатуре</string>
     <string name="keyboard_notifications_summary">Прикажи обавештење када се тастатура повеже или прекине везу. Само званичне Lenovo тастатуре са магнетним контактима</string>
     <string name="pen_notification_channel">Повезивање оловке</string>

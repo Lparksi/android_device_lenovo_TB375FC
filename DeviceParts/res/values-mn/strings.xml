@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Соронзон гэрийг хаахад унтуулж, түгжих</string>
     <string name="pen_notifications_title">Үзгийн холболтын мэдэгдэл</string>
     <string name="pen_notifications_summary">Үзэг холбогдох эсвэл салгагдах үед мэдэгдэл харуулах. Зөвхөн албан ёсны Lenovo үзэг</string>
+    <string name="pen_button_apps_title">Аппуудад зөөгчний товч</string>
+    <string name="pen_button_apps_summary">Сонгосон тэмдэглэл, зурах аппууд зураг авах, буцах, сүүлийн аппуудын оронд зөөгчний товчийг ашиглахыг зөвшөөрөх</string>
+    <string name="pen_button_apps_intro">Сонгосон апп нээлттэй байх үед зөөгчний товчийг нэг удаа дарах, хоёр удаа дарах эсвэл удаан дарах апп руу явна. Зөвхөн Lenovo зөөгчний товчийг дэмждэг аппууд үүнд хариу өгнө.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita, Drawpile нь анхдагчаар асаалттай байдаг. Унтарсан үедээ WPS Office, 画世界Pro хоёр хоёр удаа даралтыг өөрийн аргаараа, анхдагч системтэй ижил байдлаар хэвээр авсаар байна.</string>
     <string name="keyboard_notifications_title">Гарын холболтын мэдэгдэл</string>
     <string name="keyboard_notifications_summary">Гар холбогдох эсвэл салгагдах үед мэдэгдэл харуулах. Зөвхөн соронзон контакттай албан ёсны Lenovo гар</string>
     <string name="pen_notification_channel">Үзгийн холболт</string>

@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Uždarius magnetinį dėklą įjungti miego režimą ir užrakinti</string>
     <string name="pen_notifications_title">Rašiklio ryšio pranešimai</string>
     <string name="pen_notifications_summary">Rodyti pranešimą, kai rašiklis prisijungia arba atsijungia. Tik oficialūs Lenovo rašikliai</string>
+    <string name="pen_button_apps_title">Rašiklio mygtukas programėlėse</string>
+    <string name="pen_button_apps_summary">Leisti pasirinktoms užrašų ir piešimo programėlėms naudoti rašiklio mygtuką vietoj ekrano vaizdo, atgal ir naujausių programėlių</string>
+    <string name="pen_button_apps_intro">Kai pasirinkta programėlė atidaryta, vienas paspaudimas, dvigubas paspaudimas ar ilgas rašiklio mygtuko paspaudimas perduodamas programėlei. Į ją reaguoja tik tos programėlės, kurios palaiko Lenovo rašiklio mygtuką.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita ir Drawpile pagal numatytuosius nustatymus įjungti. Kai jie išjungti, WPS Office ir 画世界Pro vis tiek gauna dvigubą paspaudimą savo būdu, kaip pradinėje sistemoje.</string>
     <string name="keyboard_notifications_title">Klaviatūros ryšio pranešimai</string>
     <string name="keyboard_notifications_summary">Rodyti pranešimą, kai klaviatūra prisijungia arba atsijungia. Tik oficialios Lenovo klaviatūros su magnetiniais kontaktais</string>
     <string name="pen_notification_channel">Rašiklio ryšys</string>

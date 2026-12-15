@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">મેગ્નેટિક કવર બંધ થાય ત્યારે સ્લીપ અને લૉક કરો</string>
     <string name="pen_notifications_title">સ્ટાઇલસ કનેક્શન સૂચનાઓ</string>
     <string name="pen_notifications_summary">સ્ટાઇલસ કનેક્ટ કે ડિસ્કનેક્ટ થાય ત્યારે સૂચના બતાવો. માત્ર અધિકૃત Lenovo સ્ટાઇલસ</string>
+    <string name="pen_button_apps_title">એપ્સમાં પેન બટન</string>
+    <string name="pen_button_apps_summary">પસંદ કરેલી નોંધ અને દોરક એપ્સને સ્ક્રીનશૉટ, બેક અને તાજેતરની એપ્સને બદલે પેન બટન વાપરવાની મંજૂરી આપો</string>
+    <string name="pen_button_apps_intro">પસંદ કરેલી એપ ખુલ્લી હોય ત્યારે, પેન બટનનું એક ક્લિક, ડબલ ક્લિક અથવા લાંબું દબાણ એપ પર જાય છે. ફક્ત Lenovo પેન બટનને સપોર્ટ કરતી એપ્સ જ તેનો પ્રતિસાદ આપે છે.</string>
+    <string name="pen_button_apps_defaults">ડિફૉલ્ટ રૂપે xnotes, Krita અને Drawpile ચાલુ છે. બંધ હોય ત્યારે, WPS Office અને 画世界Pro હજુપણ મૂળ સિસ્ટમ જેમ પોતાની રીતે ડબલ ક્લિક મેળવે છે.</string>
     <string name="keyboard_notifications_title">કીબોર્ડ કનેક્શન સૂચનાઓ</string>
     <string name="keyboard_notifications_summary">કીબોર્ડ કનેક્ટ કે ડિસ્કનેક્ટ થાય ત્યારે સૂચના બતાવો. માત્ર અધિકૃત Lenovo મેગ્નેટિક કોન્ટેક્ટ કીબોર્ડ</string>
     <string name="pen_notification_channel">સ્ટાઇલસ કનેક્શન</string>

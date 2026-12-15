@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Tidurkan dan kunci perangkat saat penutup magnetik ditutup</string>
     <string name="pen_notifications_title">Notifikasi koneksi stilus</string>
     <string name="pen_notifications_summary">Tampilkan notifikasi saat stilus terhubung atau terputus. Hanya stilus resmi Lenovo</string>
+    <string name="pen_button_apps_title">Tombol pena di aplikasi</string>
+    <string name="pen_button_apps_summary">Biarkan aplikasi catatan dan gambar pilihan menggunakan tombol pena alih-alih tangkapan layar, kembali, dan aplikasi terbaru</string>
+    <string name="pen_button_apps_intro">Saat aplikasi pilihan terbuka, klik tunggal, klik ganda, atau tekan lama tombol pena diteruskan ke aplikasi. Hanya aplikasi yang mendukung tombol pena Lenovo yang merespons.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita dan Drawpile diaktifkan secara bawaan. Saat dimatikan, WPS Office dan 画世界Pro masih menerima klik ganda dengan caranya sendiri, seperti pada sistem asli.</string>
     <string name="keyboard_notifications_title">Notifikasi koneksi keyboard</string>
     <string name="keyboard_notifications_summary">Tampilkan notifikasi saat keyboard terhubung atau terputus. Hanya keyboard kontak magnetik resmi Lenovo</string>
     <string name="pen_notification_channel">Koneksi stilus</string>

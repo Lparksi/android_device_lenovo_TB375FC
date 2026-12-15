@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Mettre en veille et verrouiller lorsque l’étui magnétique est fermé</string>
     <string name="pen_notifications_title">Notifications de connexion du stylet</string>
     <string name="pen_notifications_summary">Afficher une notification lorsqu’un stylet se connecte ou se déconnecte. Stylets officiels Lenovo seulement</string>
+    <string name="pen_button_apps_title">Bouton du stylet dans les apps</string>
+    <string name="pen_button_apps_summary">Permettre aux apps de notes et de dessin choisies d’utiliser le bouton du stylet au lieu de la capture d’écran, Retour et applications récentes</string>
+    <string name="pen_button_apps_intro">Tant qu’une app choisie est ouverte, un clic simple, un double clic ou un appui long sur le bouton du stylet est transmis à l’app. Seules les apps qui prennent en charge le bouton du stylet Lenovo y répondent.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita et Drawpile sont activés par défaut. Tant qu’ils sont désactivés, WPS Office et 画世界Pro reçoivent toujours le double clic à leur manière, comme sur le système d’origine.</string>
     <string name="keyboard_notifications_title">Notifications de connexion du clavier</string>
     <string name="keyboard_notifications_summary">Afficher une notification lorsqu’un clavier se connecte ou se déconnecte. Claviers officiels Lenovo à contacts magnétiques seulement</string>
     <string name="pen_notification_channel">Connexion du stylet</string>

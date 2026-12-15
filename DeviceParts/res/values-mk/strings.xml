@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Исклучи го екранот и заклучи го уредот кога ќе се затвори магнетната футрола</string>
     <string name="pen_notifications_title">Известувања за поврзување на пенкало</string>
     <string name="pen_notifications_summary">Прикажи известување кога пенкалото ќе се поврзе или исклучи. Само официјални пенкала Lenovo</string>
+    <string name="pen_button_apps_title">Копче на пенкалото во апликациите</string>
+    <string name="pen_button_apps_summary">Дозволи избраните апликации за белешки и цртање да го користат копчето на пенкалото наместо снимок на екранот, назад и неодамнешните апликации</string>
+    <string name="pen_button_apps_intro">Додека избраната апликација е отворена, еден клик, двоен клик или долго притискање на копчето на пенкалото оди на апликацијата. На неа одговараат само апликациите што го поддржуваат копчето на пенкалото Lenovo.</string>
+    <string name="pen_button_apps_defaults">По основ xnotes, Krita и Drawpile се вклучени. Кога се исклучени, WPS Office и 画世界Pro сè уште го примаат двојниот клик на свој начин, како на оригиналниот систем.</string>
     <string name="keyboard_notifications_title">Известувања за поврзување на тастатура</string>
     <string name="keyboard_notifications_summary">Прикажи известување кога тастатурата ќе се поврзе или исклучи. Само официјални тастатури Lenovo со магнетни контакти</string>
     <string name="pen_notification_channel">Поврзување на пенкало</string>

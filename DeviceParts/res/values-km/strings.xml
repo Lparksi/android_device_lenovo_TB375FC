@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">បិទអេក្រង់ និងចាក់សោ នៅពេលបិទស្រោមម៉ាញេទិក</string>
     <string name="pen_notifications_title">ការជូនដំណឹងអំពីការភ្ជាប់ប៊ិក</string>
     <string name="pen_notifications_summary">បង្ហាញការជូនដំណឹងនៅពេលប៊ិកភ្ជាប់ ឬផ្ដាច់។ ប៊ិក Lenovo ផ្លូវការប៉ុណ្ណោះ</string>
+    <string name="pen_button_apps_title">ប៊ូតុងប៊ិកក្នុងកម្មវិធី</string>
+    <string name="pen_button_apps_summary">អនុញ្ញាតឲ្យកម្មវិធីចាប់យក និងគូរដែលបានជ្រើសរើសប្រើប៊ូតុងប៊ិកជំនួសឲ្យការថតអេក្រង់ ការត្រឡប់ និងកម្មវិធីថ្មីៗ</string>
+    <string name="pen_button_apps_intro">នៅពេលកម្មវិធីដែលបានជ្រើសរើសកំពុងបើក ការចុចម្តង ចុចពីរដង ឬសង្កត់យូរលើប៊ូតុងប៊ិកនឹងបញ្ជូនទៅកាន់កម្មវិធី។ មានតែកម្មវិធីដែលគាំទ្រប៊ូតុងប៊ិក Lenovo ប៉ុណ្ណោះដែលឆ្លើយតប។</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita និង Drawpile ត្រូវបានបើកជាលំនាំដើម។ ខណៈពេលបិទ WPS Office និង 画世界Pro នៅតែទទួលបានការចុចពីរដងតាមរបៀបរបស់ពួកវាដូចនៅក្នុងប្រព័ន្ធដើម។</string>
     <string name="keyboard_notifications_title">ការជូនដំណឹងអំពីការភ្ជាប់ក្តារចុច</string>
     <string name="keyboard_notifications_summary">បង្ហាញការជូនដំណឹងនៅពេលក្តារចុចភ្ជាប់ ឬផ្ដាច់។ ក្តារចុច Lenovo ផ្លូវការដែលមានចំណុចប៉ះម៉ាញេទិកប៉ុណ្ណោះ</string>
     <string name="pen_notification_channel">ការភ្ជាប់ប៊ិក</string>

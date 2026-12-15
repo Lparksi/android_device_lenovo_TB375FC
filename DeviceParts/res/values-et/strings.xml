@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">Lülita ekraan välja ja lukusta seade magnetümbrise sulgemisel</string>
     <string name="pen_notifications_title">Pliiatsi ühenduse teavitused</string>
     <string name="pen_notifications_summary">Kuva teavitus, kui pliiats ühendub või katkestab ühenduse. Ainult ametlikud Lenovo pliiatsid</string>
+    <string name="pen_button_apps_title">Pliiatsi nupp rakendustes</string>
+    <string name="pen_button_apps_summary">Lubada valitud märkme- ja joonistrakendustel kasutada pliiatsi nuppu ekraanipildi, tagasi ja hiljutiste rakenduste asemel</string>
+    <string name="pen_button_apps_intro">Kui valitud rakendus on avatud, läheb pliiatsi nupu üks klõps, topeltklõps või pika vajutus rakendusse. Sellele reageerivad ainult rakendused, mis toetavad Lenovo pliiatsi nuppu.</string>
+    <string name="pen_button_apps_defaults">xnotes, Krita ja Drawpile on vaikimisi sisse lülitatud. Kui need on välja lülitatud, saavad WPS Office ja 画世界Pro topeltklõpsu enda viisil, nagu algse süsteemi puhul.</string>
     <string name="keyboard_notifications_title">Klaviatuuri ühenduse teavitused</string>
     <string name="keyboard_notifications_summary">Kuva teavitus, kui klaviatuur ühendub või katkestab ühenduse. Ainult ametlikud magnetkontaktidega Lenovo klaviatuurid</string>
     <string name="pen_notification_channel">Pliiatsi ühendus</string>

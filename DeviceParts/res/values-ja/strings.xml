@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">マグネットカバーを閉じたときにスリープしてロック</string>
     <string name="pen_notifications_title">ペンの接続通知</string>
     <string name="pen_notifications_summary">ペンの接続または切断時に通知を表示します（Lenovo 公式ペンのみ）</string>
+    <string name="pen_button_apps_title">アプリ内のペンボタン</string>
+    <string name="pen_button_apps_summary">選択したメモ・描画アプリに、スクリーンショット、戻る、最近のアプリの代わりにペンボタンを使わせる</string>
+    <string name="pen_button_apps_intro">選択したアプリを開いている間は、ペンボタンのシングルクリック、ダブルクリック、長押しはアプリに送られます。Lenovo のペンボタンに対応したアプリのみがこれに応答します。</string>
+    <string name="pen_button_apps_defaults">xnotes、Krita、Drawpile はデフォルトでオンです。オフの間も、WPS Office と画世界Pro はオリジナルシステムと同じように、独自の方法でダブルクリックを受け取り続けます。</string>
     <string name="keyboard_notifications_title">キーボードの接続通知</string>
     <string name="keyboard_notifications_summary">キーボードの接続または切断時に通知を表示します（Lenovo 公式ポゴピンキーボードのみ）</string>
     <string name="pen_notification_channel">ペンの接続</string>

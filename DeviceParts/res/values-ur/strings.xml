@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">مقناطیسی کور بند ہونے پر سلیپ اور لاک کریں</string>
     <string name="pen_notifications_title">اسٹائلس کنکشن کی اطلاعات</string>
     <string name="pen_notifications_summary">قلم کے منسلک یا منقطع ہونے پر اطلاع دکھائیں۔ صرف سرکاری Lenovo قلم</string>
+    <string name="pen_button_apps_title">ایپس میں قلم کا بٹن</string>
+    <string name="pen_button_apps_summary">منتخب نوٹ اور ڈرائنگ ایپس کو اسکرین شاٹ، واپس اور حالیہ ایپس کے بجائے قلم کا بٹن استعمال کرنے کی اجازت دیں</string>
+    <string name="pen_button_apps_intro">جب منتخب ایپ کھلی ہوتی ہے، قلم کے بٹن کا ایک کلک، ڈبل کلک یا لمبا دبانا ایپ کو جاتا ہے۔ صرف وہی ایپس جو Lenovo قلم کے بٹن کو سپورٹ کرتی ہیں، اس کا جواب دیتی ہیں۔</string>
+    <string name="pen_button_apps_defaults">طورے پیش سے xnotes، Krita اور Drawpile فعال ہیں۔ بند ہونے پر بھی، WPS Office اور 画世界Pro اپنے انداز میں، اصل نظام کی طرح ڈبل کلک لیتے رہتے ہیں۔</string>
     <string name="keyboard_notifications_title">کی بورڈ کنکشن کی اطلاعات</string>
     <string name="keyboard_notifications_summary">کی بورڈ کے منسلک یا منقطع ہونے پر اطلاع دکھائیں۔ صرف مقناطیسی رابطوں والے سرکاری Lenovo کی بورڈ</string>
     <string name="pen_notification_channel">اسٹائلس کنکشن</string>

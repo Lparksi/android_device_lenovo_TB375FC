@@ -66,6 +66,10 @@
     <string name="smart_cover_summary">మాగ్నెటిక్ కవర్ మూసినప్పుడు నిద్రలోకి వెళ్లి లాక్ చేయి</string>
     <string name="pen_notifications_title">స్టయిలస్ కనెక్షన్ నోటిఫికేషన్‌లు</string>
     <string name="pen_notifications_summary">పెన్ కనెక్ట్ అయినప్పుడు లేదా డిస్‌కనెక్ట్ అయినప్పుడు నోటిఫికేషన్ చూపించు. అధికారిక Lenovo పెన్‌లు మాత్రమే</string>
+    <string name="pen_button_apps_title">యాప్‌లలో పెన్ బటన్</string>
+    <string name="pen_button_apps_summary">ఎంపిక చేసిన నోట్స్ మరియు డ్రాయింగ్ యాప్‌లు స్క్రీన్‌షాట్, వెనుకకు మరియు ఇటీవలి యాప్‌లకు బదులుగా పెన్ బటన్ ఉపయోగించుకోవచ్చు</string>
+    <string name="pen_button_apps_intro">ఎంపిక చేసిన యాప్ తెరిచి ఉన్నప్పుడు, పెన్ బటన్ యొక్క సింగిల్ క్లిక్, డబుల్ క్లిక్ లేదా లాంగ్ ప్రెస్ యాప్‌కు వెళ్తుంది. Lenovo పెన్ బటన్‌కు మద్దతు ఇచ్చే యాప్‌లు మాత్రమే దానికి స్పందిస్తాయి.</string>
+    <string name="pen_button_apps_defaults">డిఫాల్ట్‌గా xnotes, Krita, Drawpile ఆన్‌లో ఉన్నాయి. ఆఫ్‌గా ఉన్నప్పుడు, WPS Office మరియు 画世界Pro ఇప్పటికీ వాటి సొంత మార్గంలో, అసలు సిస్టమ్‌లో మాదిరిగా డబుల్ క్లిక్‌ను అందుకుంటూనే ఉంటాయి.</string>
     <string name="keyboard_notifications_title">కీబోర్డ్ కనెక్షన్ నోటిఫికేషన్‌లు</string>
     <string name="keyboard_notifications_summary">కీబోర్డ్ కనెక్ట్ అయినప్పుడు లేదా డిస్‌కనెక్ట్ అయినప్పుడు నోటిఫికేషన్ చూపించు. మాగ్నెటిక్ కాంటాక్ట్‌లతో ఉన్న అధికారిక Lenovo కీబోర్డ్‌లు మాత్రమే</string>
     <string name="pen_notification_channel">స్టయిలస్ కనెక్షన్</string>
