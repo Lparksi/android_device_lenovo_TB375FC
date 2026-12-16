@@ -112,6 +112,19 @@ It is not required by the manifest above.
 The fork's `17` mirrors DerpFest's `17`; rebase `17-TB375FC` onto it when
 DerpFest updates `frameworks/base`, then re-export the patches.
 
+`packages/apps/Launcher3` (DerpFest's `android_packages_apps_DerpLauncher`)
+stays on DerpFest's `17`; the manifest does not replace it.
+`patches/packages_apps_Launcher3/` carries one commit from
+`etnperlong/android_packages_apps_DerpLauncher`
+`fix-pinned-taskbar-hidden-hint`, which is not merged upstream; apply it
+with `git am` in `packages/apps/Launcher3` to build with it:
+
+- `0001`: with gesture navigation and the navigation hint hidden, the
+  taskbar window collapsed to zero height even when the taskbar was pinned
+  ("Always show taskbar", or pinned by desktop mode), so the pinned taskbar
+  only showed while a popup made its window fullscreen. The window now
+  collapses only in phone mode or for a transient taskbar.
+
 DerpFest 17 manifest: <https://github.com/DerpFest-AOSP/android_manifest/tree/17>.
 DerpFest's common configuration sets `WITH_GMS:=true`; the device identifies
 the product as a tablet before that inheritance (`TARGET_IS_TABLET=true`), disables

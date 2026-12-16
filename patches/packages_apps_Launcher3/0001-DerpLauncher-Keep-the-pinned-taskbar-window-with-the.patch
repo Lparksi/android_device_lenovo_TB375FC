@@ -1,0 +1,36 @@
+From 3a1ec848212fc21ce6763e41b1006d8b9e611556 Mon Sep 17 00:00:00 2001
+From: Evans Mike <etnperlong@gmail.com>
+Date: Tue, 15 Dec 2026 16:20:55 +0000
+Subject: [PATCH] DerpLauncher: Keep the pinned taskbar window with the gesture
+ hint hidden
+
+With gesture navigation and the hint hidden, getDefaultTaskbarWindowSize()
+returned 0 for every taskbar. A pinned taskbar, whether pinned by the user
+or by desktop mode, then only showed while a popup made its window
+fullscreen, so "Always show taskbar" had no effect.
+
+Collapse the window only when nothing persistent is left to draw: in phone
+mode or for a transient taskbar.
+---
+ .../android/launcher3/taskbar/TaskbarActivityContext.java    | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+diff --git a/quickstep/src/com/android/launcher3/taskbar/TaskbarActivityContext.java b/quickstep/src/com/android/launcher3/taskbar/TaskbarActivityContext.java
+index fe2314a3..bb940e7f 100644
+--- a/quickstep/src/com/android/launcher3/taskbar/TaskbarActivityContext.java
++++ b/quickstep/src/com/android/launcher3/taskbar/TaskbarActivityContext.java
+@@ -1652,7 +1652,10 @@ public class TaskbarActivityContext extends BaseTaskbarContext {
+     public int getDefaultTaskbarWindowSize() {
+         Resources resources = getResources();
+ 
+-        if (isGestureNav() && !mIsNavbarHintEnabled) {
++        // Without the gesture hint a stashed handle has nothing to draw, but a pinned taskbar
++        // (pinned by the user or by desktop mode) still needs its window.
++        if (isGestureNav() && !mIsNavbarHintEnabled
++                && (isPhoneMode() || isTransientTaskbar())) {
+             return 0;
+         }
+ 
+-- 
+2.56.1
+
