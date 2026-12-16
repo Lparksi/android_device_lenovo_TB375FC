@@ -103,7 +103,11 @@ It is not required by the manifest above.
   biometrics (Bitwarden) offered it and then failed.
 - `0002`: the shade header aligns its clock and date by baseline instead of
   centering them. With a Chinese locale the date falls back to a font with a
-  taller line box, which put its baseline about 2 px below the clock's.
+  taller line box, which put its baseline about 2 px below the clock's. The
+  dual shade chip aligns the clock with the legacy clock view's own laid-out
+  baseline: its alignment line, read through the shared element and the
+  shade's LookaheadScope, put the clock about 17 px below the date on the
+  notifications overlay.
 
 The fork's `17` mirrors DerpFest's `17`; rebase `17-TB375FC` onto it when
 DerpFest updates `frameworks/base`, then re-export the patches.
