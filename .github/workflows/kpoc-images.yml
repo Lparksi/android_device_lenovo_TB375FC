@@ -43,7 +43,7 @@ jobs:
         run: |
           sha256sum -c tools/kpoc/stock.sha256
           sudo apt-get update -qq
-          sudo apt-get install -y -qq erofs-utils attr
+          sudo apt-get install -y -qq erofs-utils attr liblz4-dev libuuid1 uuid-dev libtool autoconf automake pkg-config
           for p in system_ext vendor; do
             avbroot avb unpack -i stock/$p.img --no-output-raw --output-info "$p.toml"
             dump.erofs -s stock/$p.img
@@ -54,4 +54,5 @@ jobs:
             sudo ls -l "$p"/etc/selinux
           done
           sudo getfattr -d -m - system_ext/bin/kpoc_charger
+          bash tools/kpoc/build.sh
           sudo umount vendor system_ext
