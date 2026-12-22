@@ -30,7 +30,7 @@ jobs:
           unzip -j tools.zip avbroot
           chmod +x avbroot
           echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         id: ota
         with:
           path: stock
@@ -42,6 +42,12 @@ jobs:
           curl -fLsS --max-time 900 --retry 1 "$url" -o ota.zip
           echo 'ce95b7779bc60fa029f9b5392b1ac53898c25e6da2a0807d91f6af9dd34c8cbc  ota.zip' | sha256sum -c -
           avbroot ota extract -i ota.zip -d stock -p system -p system_ext -p vendor -p vbmeta -p vbmeta_system -p vbmeta_vendor
+          sha256sum -c tools/kpoc/stock.sha256
+      - uses: actions/cache/save@v4
+        if: steps.ota.outputs.cache-hit != 'true'
+        with:
+          path: stock
+          key: tb375fc-ota-ce95b777-pen-v1
       - name: Verify stock images and inspect EROFS
         run: |
           sha256sum -c tools/kpoc/stock.sha256
@@ -54,8 +60,9 @@ jobs:
             mkdir "$p"
             sudo mount -t erofs -o loop,ro,nosuid,nodev,noexec stock/$p.img "$p"
             sudo getfattr -h -d -m - "$p"
-            sudo getfattr -h -d -m - "$p"/etc/selinux/*cil | head -40
-            sudo ls -l "$p"/etc/selinux
+            etc="$p/etc"
+            if [ "$p" = system ]; then etc=system/system/etc; fi
+            sudo ls -l "$etc/selinux"
           done
           sudo getfattr -d -m - system_ext/bin/kpoc_charger
           bash tools/kpoc/build.sh
