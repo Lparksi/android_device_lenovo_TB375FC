@@ -1,4 +1,4 @@
-name: Stage verified TB375FC RC1
+name: Stage verified TB375FC RC2
 on:
   push:
     branches: [images/kpoc-20261108]
@@ -23,8 +23,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/17521248222/zip > candidate.zip
-          echo '154134a3d66e09f5b2f53aeecc163c18f5e335033ff99c66ebaec1088eb27105  candidate.zip' | sha256sum -c -
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/17523808147/zip > candidate.zip
+          echo '91614dc39d8c67070188404532ebe1161a79303ef60a563072463fbc6ecbee03  candidate.zip' | sha256sum -c -
           unzip -q candidate.zip -d images
           (cd images; sha256sum -c SHA256SUMS)
       - uses: actions/cache/restore@v4
@@ -32,7 +32,7 @@ jobs:
           path: stock
           key: tb375fc-ota-ce95b777-v1
           fail-on-cache-miss: true
-      - name: Assemble the same four images verified by run 51000006020
+      - name: Assemble the same four images verified by run 51005229791
         run: |
           set -euo pipefail
           sha256sum -c tools/kpoc/stock.sha256
@@ -47,7 +47,7 @@ jobs:
           for dir in images rollback; do
             cp tools/kpoc/RELEASE.md "$dir/README.md"
             name=rollback
-            if [ "$dir" = images ]; then name=KPOC-rc1; fi
+            if [ "$dir" = images ]; then name=KPOC-rc2; fi
             (cd "$dir"; sha256sum -c SHA256SUMS; touch -d @1794160638 README.md SHA256SUMS *.img; zip -X -q -1 "../TB375FC-20261108-$name.zip" README.md SHA256SUMS system_ext.img vendor.img vbmeta_system.img vbmeta_vendor.img) &
             pids+=("$!")
           done
@@ -55,10 +55,10 @@ jobs:
           test "$(ls TB375FC-*.zip | wc -l)" = 2
           for file in TB375FC-*.zip; do unzip -tq "$file"; done
           sha256sum TB375FC-*.zip | tee SHA256SUMS
-      - name: Upload only to the existing RC1 draft
+      - name: Upload only to the existing RC2 draft
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh api repos/$GITHUB_REPOSITORY/releases/492417732 | jq -e '.draft and .prerelease and .tag_name == "tb375fc-20261108-kpoc-rc1"'
-          gh release upload tb375fc-20261108-kpoc-rc1 SHA256SUMS TB375FC-*.zip
+          gh api repos/$GITHUB_REPOSITORY/releases/492461931 | jq -e '.draft and .prerelease and .tag_name == "tb375fc-20261108-kpoc-rc2"'
+          gh release upload tb375fc-20261108-kpoc-rc2 SHA256SUMS TB375FC-*.zip
