@@ -32,6 +32,7 @@ def tree(desc,name):
     return d
 
 chains={x.partition_name:x for x in parse(stock/'vbmeta.img') if isinstance(x,avb.AvbChainPartitionDescriptor)}
+verify_only='--verify-only' in sys.argv
 for idx,p in [(1,'system_ext'),(1,'system'),(2,'vendor')]:
     v='vbmeta_'+p.removesuffix('_ext')
     assert chains[v].rollback_index_location==idx
@@ -40,24 +41,28 @@ for idx,p in [(1,'system_ext'),(1,'system'),(2,'vendor')]:
     orig=stock/(p+'.img')
     child=images/orig.name
     result=images/parent.name
-    if p=='system':
+    if p=='system' and not verify_only:
         parent=images/'intermediate.img'
         result.rename(parent)
         parent.write_bytes(parent.read_bytes()[:4096])
     before=parse(parent)
-    if '--verify-only' not in sys.argv:
+    if not verify_only:
         update(parent,orig,result)
         assert parent.read_bytes()==result.read_bytes()
         update(parent,child,result)
         with result.open('ab') as f:
             f.truncate(8388608)
     assert result.stat().st_size==8388608 and child.stat().st_size==orig.stat().st_size
-    if p=='system':
+    if p=='system' and not verify_only:
         parent.unlink()
     old,new=tree(before,p),tree(parse(child),p)
     assert new.root_digest!=old.root_digest
     for k in ['salt','hash_algorithm','data_block_size','hash_block_size','dm_verity_version']:
         assert getattr(new,k)==getattr(old,k)
+    if verify_only and p=='system_ext':
+        continue
+    if verify_only and p=='system':
+        before[before.index(tree(before,'system_ext'))]=tree(parse(images/'system_ext.img'),'system_ext')
     after=parse(result)
     assert [x.encode() for x in after]==[new.encode() if x is old else x.encode() for x in before]
     print(v,'verified signature, original key and sibling descriptors;',p,'FEC roots:',new.fec_num_roots)

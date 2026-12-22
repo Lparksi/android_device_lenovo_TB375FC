@@ -31,4 +31,5 @@ curl -fsSL --retry 3 "$src/test/data/testkey_rsa2048.pem" -o avb-test.pem
 echo 'aa080bb3dd613cbbcaea410a8cff62225811fc79a4af05613a63ec3acec7ab92  avb14.py' | sha256sum -c -
 echo 'f1d5765a2bdfb92fb08aee021107c7ac1a7a3f590dafd853771c85375ef0fbd7  avb-test.pem' | sha256sum -c -
 PYTHONPATH=. python3 tools/kpoc/sign.py
+PYTHONPATH=. python3 tools/kpoc/sign.py --verify-only
 (cd images; sha256sum *.img | tee SHA256SUMS)

@@ -1,0 +1,16 @@
+--- a/libs/input/KeyLayoutMap.cpp
++++ b/libs/input/KeyLayoutMap.cpp
+@@ -199,7 +199,12 @@
+         return NAME_NOT_FOUND;
+     }
+ 
+-    *outKeyCode = key->keyCode;
++    // Lenovo Tab Pen Plus: only the device layout assigns F24 to this HID usage.
++    // Keep the physical input device so Lenovo-aware apps can identify the pen.
++    constexpr int32_t kPenDoubleClickUsage = 0x0c0601;
++    constexpr int32_t kLenovoPenDoubleClick = 601;
++    *outKeyCode = (usageCode == kPenDoubleClickUsage && key->keyCode == AKEYCODE_F24)
++            ? kLenovoPenDoubleClick : key->keyCode;
+     *outFlags = key->flags;
+ 
+     ALOGD_IF(DEBUG_MAPPING,
