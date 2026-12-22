@@ -34,7 +34,7 @@ jobs:
           done
       - name: Build and round-trip source patch
         run: |
-          base=e6fb4e84eed28386ef381945a679a02b0284161e
+          base=cc58c17fc54e6081a0946a1258d0e099d3647da2
           git diff --check "$base" HEAD -- sepolicy
           git diff "$base" HEAD -- sepolicy > TB375FC-KPOC.patch
           git archive "$base" sepolicy | tar -x -C "$RUNNER_TEMP"

@@ -1,0 +1,6 @@
+<manifest>
+  <remote name="tb375fc" fetch="https://github.com" />
+  <project name="Lparksi/android_device_lenovo_TB375FC" path="device/lenovo/TB375FC" remote="tb375fc" revision="54819169b836966c01f6e1428cf9ad435ab0c608" upstream="refs/heads/fix/kpoc-20261108" />
+  <project name="Lparksi/android_vendor_lenovo_TB375FC" path="vendor/lenovo/TB375FC" remote="tb375fc" revision="38be0516164f7206adb182972ec84518c3412986" upstream="refs/heads/base/derpfest-20261108" />
+  <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="tb375fc" revision="lineage-24.0" />
+</manifest>
