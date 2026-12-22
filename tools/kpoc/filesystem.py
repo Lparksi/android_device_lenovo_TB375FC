@@ -14,6 +14,14 @@ fc = 'etc/selinux/system_ext_file_contexts'
 exe = 'bin/kpoc_charger'
 
 def patched(name, data):
+    if (part, name) == ('system_ext', exe):
+        # Input event devices are polled and read. The charger domain has no
+        # write permission, so the vendor's O_RDWR open fails before polling.
+        # AArch64 mov w1,#2 -> mov w1,#0 (O_RDONLY) at the input-only open site.
+        assert data[0xa380:0xa38c].hex() == '41008052c81640f9f30300aa'
+        result = data[:0xa380] + bytes.fromhex('01008052') + data[0xa384:]
+        assert hashlib.sha256(result).hexdigest() == '1af12085f8f65ac94a418ff49cf3fabfeedf80715c0c1df9728f819678bb6e7c'
+        return result
     if (part, name) == ('system_ext', fc):
         assert b'kpoc_charger' not in data
         line = next(x for x in Path('sepolicy/private/file_contexts').read_bytes().splitlines()
@@ -65,7 +73,7 @@ if mode == 'pack':
                                 for k,v in expected(name).items()}
             if not info.isfile():
                 tar.addfile(info)
-            elif name in (cil,fc):
+            elif name in (cil,fc,exe):
                 content = patched(name,p.read_bytes())
                 info.size = len(content)
                 tar.addfile(info,io.BytesIO(content))
@@ -87,7 +95,7 @@ else:
         if stat.S_ISLNK(s.st_mode):
             assert os.readlink(a)==os.readlink(b),name
         elif stat.S_ISREG(s.st_mode):
-            if name in (cil,fc):
+            if name in (cil,fc,exe):
                 assert patched(name,a.read_bytes())==b.read_bytes(),name
             else:
                 assert digest(a)==digest(b),name

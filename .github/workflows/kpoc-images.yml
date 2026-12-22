@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: kpoc-images
   cancel-in-progress: false
@@ -57,9 +58,26 @@ jobs:
           sudo getfattr -d -m - system_ext/bin/kpoc_charger
           bash tools/kpoc/build.sh
           sudo umount vendor system_ext
+      - name: Create a small RC1 to RC2 transfer delta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/17521248222/zip > rc1.zip
+          echo '154134a3d66e09f5b2f53aeecc163c18f5e335033ff99c66ebaec1088eb27105  rc1.zip' | sha256sum -c -
+          unzip -p rc1.zip system_ext.img > rc1.img
+          mkdir delta
+          cp images/{vbmeta_system.img,SHA256SUMS} delta/
+          zstd -4 --patch-from=rc1.img images/system_ext.img -o delta/system_ext.zst
+          zstd -d --patch-from=rc1.img delta/system_ext.zst -c | cmp - images/system_ext.img
       - uses: actions/upload-artifact@v4
         with:
-          name: TB375FC-20261108-KPOC-candidate
+          name: RC2-transfer
+          path: delta/
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TB375FC-20261108-KPOC-RC2
           path: images/
           compression-level: 0
           if-no-files-found: error
