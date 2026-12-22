@@ -32,7 +32,7 @@ def tree(desc,name):
     return d
 
 chains={x.partition_name:x for x in parse(stock/'vbmeta.img') if isinstance(x,avb.AvbChainPartitionDescriptor)}
-for idx,p in enumerate(['system_ext','vendor'],1):
+for idx,p in [(1,'system_ext'),(1,'system'),(2,'vendor')]:
     v='vbmeta_'+p.removesuffix('_ext')
     assert chains[v].rollback_index_location==idx
     assert hashlib.sha256(chains[v].public_key).hexdigest()=='22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c'
@@ -40,6 +40,10 @@ for idx,p in enumerate(['system_ext','vendor'],1):
     orig=stock/(p+'.img')
     child=images/orig.name
     result=images/parent.name
+    if p=='system':
+        parent=images/'intermediate.img'
+        result.rename(parent)
+        parent.write_bytes(parent.read_bytes()[:4096])
     before=parse(parent)
     if '--verify-only' not in sys.argv:
         update(parent,orig,result)
@@ -48,6 +52,8 @@ for idx,p in enumerate(['system_ext','vendor'],1):
         with result.open('ab') as f:
             f.truncate(8388608)
     assert result.stat().st_size==8388608 and child.stat().st_size==orig.stat().st_size
+    if p=='system':
+        parent.unlink()
     old,new=tree(before,p),tree(parse(child),p)
     assert new.root_digest!=old.root_digest
     for k in ['salt','hash_algorithm','data_block_size','hash_block_size','dm_verity_version']:

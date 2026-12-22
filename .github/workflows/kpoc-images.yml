@@ -1,8 +1,8 @@
-name: KPOC verified partition images
+name: TB375FC native pen RC3
 on:
   push:
-    branches: [images/kpoc-20261108]
-    paths: [".github/workflows/kpoc-images.yml", "tools/kpoc/*.py", "tools/kpoc/build.sh", "sepolicy/**"]
+    branches: [images/pen-rc3]
+    paths: [".github/workflows/kpoc-images.yml", "tools/kpoc/*.py", "tools/kpoc/build.sh", "sepolicy/**", "tools/kpoc/*.S", "configs/keylayout/**"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,6 +21,7 @@ jobs:
           sparse-checkout: |
             tools/kpoc
             sepolicy
+            configs/keylayout
       - name: Fetch pinned tools
         run: |
           cd "$RUNNER_TEMP"
@@ -33,20 +34,21 @@ jobs:
         id: ota
         with:
           path: stock
-          key: tb375fc-ota-ce95b777-v1
+          key: tb375fc-ota-ce95b777-pen-v1
       - name: Extract original partitions
         if: steps.ota.outputs.cache-hit != 'true'
         run: |
           url=https://downloads.sourceforge.net/project/derpfest-community-build/TB375FC/DerpFest-v17-20261108-TB375FC-Community-Stable.zip
           curl -fLsS --max-time 900 --retry 1 "$url" -o ota.zip
           echo 'ce95b7779bc60fa029f9b5392b1ac53898c25e6da2a0807d91f6af9dd34c8cbc  ota.zip' | sha256sum -c -
-          avbroot ota extract -i ota.zip -d stock -p system_ext -p vendor -p vbmeta -p vbmeta_system -p vbmeta_vendor
+          avbroot ota extract -i ota.zip -d stock -p system -p system_ext -p vendor -p vbmeta -p vbmeta_system -p vbmeta_vendor
       - name: Verify stock images and inspect EROFS
         run: |
           sha256sum -c tools/kpoc/stock.sha256
+          python3 -m pip install lz4==4.4.5
           sudo apt-get update -qq
           sudo apt-get install -y -qq erofs-utils attr liblz4-dev libuuid1 uuid-dev libtool autoconf automake pkg-config
-          for p in system_ext vendor; do
+          for p in system system_ext vendor; do
             avbroot avb unpack -i stock/$p.img --no-output-raw --output-info "$p.toml"
             dump.erofs -s stock/$p.img
             mkdir "$p"
@@ -57,27 +59,29 @@ jobs:
           done
           sudo getfattr -d -m - system_ext/bin/kpoc_charger
           bash tools/kpoc/build.sh
-          sudo umount vendor system_ext
-      - name: Create a small RC1 to RC2 transfer delta
+          sudo umount vendor system_ext system
+      - name: Create a small RC2 to RC3 transfer delta
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/17521248222/zip > rc1.zip
-          echo '154134a3d66e09f5b2f53aeecc163c18f5e335033ff99c66ebaec1088eb27105  rc1.zip' | sha256sum -c -
-          unzip -p rc1.zip system_ext.img > rc1.img
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/17523808147/zip > rc2.zip
+          echo '91614dc39d8c67070188404532ebe1161a79303ef60a563072463fbc6ecbee03  rc2.zip' | sha256sum -c -
+          unzip -p rc2.zip system_ext.img > rc2.img
           mkdir delta
           cp images/{vbmeta_system.img,SHA256SUMS} delta/
-          zstd -4 --patch-from=rc1.img images/system_ext.img -o delta/system_ext.zst
-          zstd -d --patch-from=rc1.img delta/system_ext.zst -c | cmp - images/system_ext.img
+          zstd -4 --patch-from=stock/system.img images/system.img -o delta/system.zst
+          zstd -d --patch-from=stock/system.img delta/system.zst -c | cmp - images/system.img
+          zstd -4 --patch-from=rc2.img images/system_ext.img -o delta/system_ext.zst
+          zstd -d --patch-from=rc2.img delta/system_ext.zst -c | cmp - images/system_ext.img
       - uses: actions/upload-artifact@v4
         with:
-          name: RC2-transfer
+          name: RC3-transfer
           path: delta/
           if-no-files-found: error
           retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
-          name: TB375FC-20261108-KPOC-RC2
+          name: TB375FC-20261108-PEN-RC3
           path: images/
           compression-level: 0
           if-no-files-found: error

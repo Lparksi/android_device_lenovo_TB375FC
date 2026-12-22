@@ -13,7 +13,11 @@ cil = 'etc/selinux/vendor_sepolicy.cil'
 fc = 'etc/selinux/system_ext_file_contexts'
 exe = 'bin/kpoc_charger'
 
+kl='usr/keylayout/Vendor_17ef_Product_617f.kl'
 def patched(name, data):
+    if (part,name)==('system_ext',kl):
+        assert data==b'\n'
+        return Path('configs/keylayout/Vendor_17ef_Product_617f.kl').read_bytes()
     if (part, name) == ('system_ext', exe):
         # Input event devices are polled and read. The charger domain has no
         # write permission, so the vendor's O_RDWR open fails before polling.
@@ -49,7 +53,7 @@ def digest(path):
 
 names = entries(root)
 if part == 'system_ext':
-    assert {fc,exe} <= set(names)
+    assert {fc,exe,kl} <= set(names)
     assert digest(root/exe).hex() == '9d93abfd0f5efa756678a280fc4e88e686fa58b35042f09f1167c9ca17cec25c'
 else:
     assert part == 'vendor' and cil in names
@@ -73,7 +77,7 @@ if mode == 'pack':
                                 for k,v in expected(name).items()}
             if not info.isfile():
                 tar.addfile(info)
-            elif name in (cil,fc,exe):
+            elif name in (cil,fc,exe,kl):
                 content = patched(name,p.read_bytes())
                 info.size = len(content)
                 tar.addfile(info,io.BytesIO(content))
@@ -95,7 +99,7 @@ else:
         if stat.S_ISLNK(s.st_mode):
             assert os.readlink(a)==os.readlink(b),name
         elif stat.S_ISREG(s.st_mode):
-            if name in (cil,fc,exe):
+            if name in (cil,fc,exe,kl):
                 assert patched(name,a.read_bytes())==b.read_bytes(),name
             else:
                 assert digest(a)==digest(b),name

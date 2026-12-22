@@ -5,6 +5,14 @@ echo '05eb4edebe11decce6ecb34e98d2f80c8cd283c2f2967d8ba7efd58418570514  erofs.ta
 tar xzf erofs.tar.gz
 (cd erofs-utils-1.8.10; ./autogen.sh; ./configure --disable-fuse; make -j4) > erofs-build.log
 mkdir -p check images
+clang --target=aarch64-linux-android35 -c tools/kpoc/pen.S -o pen.o
+llvm-objcopy -O binary --only-section=.text pen.o pen.bin
+head -c 750776320 stock/system.img > system.raw
+python3 tools/kpoc/pen.py
+sudo mount -t erofs -o loop,ro,nosuid,nodev,noexec system.raw check
+echo 'cd800abe53e5adbc284249f34550a17f8fd0e3d5b7633e363dc001bf0062f08f  check/system/lib64/libinput.so' | sha256sum -c -
+sudo umount check
+avbroot avb pack --input-info system.toml --input-raw system.raw -o images/system.img --output-info system.new.toml
 for p in system_ext vendor; do
   uuid=$(dump.erofs -s stock/$p.img | awk '/Filesystem UUID/ {print $NF}')
   sudo python3 tools/kpoc/filesystem.py "$p" pack |
