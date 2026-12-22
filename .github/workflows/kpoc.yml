@@ -1,0 +1,49 @@
+name: TB375FC KPOC source patch
+on:
+  push:
+    branches: [fix/kpoc-20261108]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  patch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check vendor binary and init service
+        run: |
+          vendor=https://raw.githubusercontent.com/Lparksi/android_vendor_lenovo_TB375FC/38be0516164f7206adb182972ec84518c3412986/proprietary/system_ext
+          curl -fsSL --retry 3 "$vendor/bin/kpoc_charger" -o /tmp/kpoc
+          echo '9d93abfd0f5efa756678a280fc4e88e686fa58b35042f09f1167c9ca17cec25c  /tmp/kpoc' | sha256sum -c -
+          curl -fsSL --retry 3 "$vendor/etc/init/kpoc_charger.rc" | grep -Fx 'service kpoc_charger /system_ext/bin/kpoc_charger'
+      - name: Compile file contexts and verify both system_ext layouts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq selinux-utils
+          fc=sepolicy/private/file_contexts
+          sefcontext_compile "$fc"
+          for path in /system_ext/bin/kpoc_charger /system/system_ext/bin/kpoc_charger; do
+            test "$(matchpathcon -n -f "$fc" "$path")" = u:object_r:charger_exec:s0
+          done
+          for t in sysfs_boot_info sysfs_pump_express; do
+            grep -Fx "type $t;" sepolicy/vendor_mtk_prebuilt/mtk_proprietary.te
+          done
+      - name: Build and round-trip source patch
+        run: |
+          base=e6fb4e84eed28386ef381945a679a02b0284161e
+          git diff --check "$base" HEAD -- sepolicy
+          git diff "$base" HEAD -- sepolicy > TB375FC-KPOC.patch
+          git archive "$base" sepolicy | tar -x -C "$RUNNER_TEMP"
+          (cd "$RUNNER_TEMP" && git apply "$GITHUB_WORKSPACE/TB375FC-KPOC.patch")
+          diff -r --exclude='*.bin' "$RUNNER_TEMP/sepolicy" sepolicy
+          sha256sum TB375FC-KPOC.patch > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TB375FC-KPOC-source-only
+          path: |
+            TB375FC-KPOC.patch
+            SHA256SUMS
