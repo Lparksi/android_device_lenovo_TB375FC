@@ -1,7 +1,7 @@
-name: Stage verified TB375FC RC2
+name: Stage verified TB375FC RC3
 on:
   push:
-    branches: [images/kpoc-20261108]
+    branches: [images/pen-rc3]
     paths: ['.github/workflows/kpoc-release.yml', 'tools/kpoc/RELEASE.md']
 permissions:
   contents: read
@@ -25,40 +25,43 @@ jobs:
         run: |
           gh api repos/$GITHUB_REPOSITORY/actions/artifacts/17523808147/zip > candidate.zip
           echo '91614dc39d8c67070188404532ebe1161a79303ef60a563072463fbc6ecbee03  candidate.zip' | sha256sum -c -
-          unzip -q candidate.zip -d images
-          (cd images; sha256sum -c SHA256SUMS)
+          mkdir rollback
+          unzip -q candidate.zip system_ext.img vbmeta_system.img -d rollback
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/17531851667/zip > delta.zip
+          echo '857636171f438e4a17cf47b3a7ac3808beb0a5ecee3a970a401d7d75ef2fd381  delta.zip' | sha256sum -c -
+          unzip -q delta.zip -d images
       - uses: actions/cache/restore@v4
         with:
           path: stock
-          key: tb375fc-ota-ce95b777-v1
+          key: tb375fc-ota-ce95b777-pen-v1
           fail-on-cache-miss: true
-      - name: Assemble the same four images verified by run 51005229791
+      - name: Reconstruct the exact three partitions tested on device
         run: |
           set -euo pipefail
           sha256sum -c tools/kpoc/stock.sha256
-          mkdir rollback
-          for p in system_ext vendor vbmeta_system vbmeta_vendor; do
-            mv stock/$p.img rollback/
-          done
-          truncate -s 8388608 rollback/vbmeta_{system,vendor}.img
+          mv stock/system.img rollback/
           cp tools/kpoc/rollback.sha256 rollback/SHA256SUMS
-          cmp tools/kpoc/candidate.sha256 images/SHA256SUMS
+          (cd rollback; sha256sum -c SHA256SUMS)
+          for p in system system_ext; do
+            zstd -d --patch-from=rollback/$p.img images/$p.zst -o images/$p.img
+          done
+          cp tools/kpoc/candidate.sha256 images/SHA256SUMS
           pids=()
           for dir in images rollback; do
             cp tools/kpoc/RELEASE.md "$dir/README.md"
-            name=rollback
-            if [ "$dir" = images ]; then name=KPOC-rc2; fi
-            (cd "$dir"; sha256sum -c SHA256SUMS; touch -d @1794160638 README.md SHA256SUMS *.img; zip -X -q -1 "../TB375FC-20261108-$name.zip" README.md SHA256SUMS system_ext.img vendor.img vbmeta_system.img vbmeta_vendor.img) &
+            name=rollback-rc2
+            if [ "$dir" = images ]; then name=PEN-rc3; fi
+            (cd "$dir"; sha256sum -c SHA256SUMS; touch -d @1794160638 README.md SHA256SUMS *.img; zip -X -q -1 "../TB375FC-20261108-$name.zip" README.md SHA256SUMS system.img system_ext.img vbmeta_system.img) &
             pids+=("$!")
           done
           for pid in "${pids[@]}"; do wait "$pid"; done
           test "$(ls TB375FC-*.zip | wc -l)" = 2
           for file in TB375FC-*.zip; do unzip -tq "$file"; done
           sha256sum TB375FC-*.zip | tee SHA256SUMS
-      - name: Upload only to the existing RC2 draft
+      - name: Upload only to the existing RC3 draft
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh api repos/$GITHUB_REPOSITORY/releases/492461931 | jq -e '.draft and .prerelease and .tag_name == "tb375fc-20261108-kpoc-rc2"'
-          gh release upload tb375fc-20261108-kpoc-rc2 SHA256SUMS TB375FC-*.zip
+          gh api repos/$GITHUB_REPOSITORY/releases/492557362 | jq -e '.draft and .prerelease and .tag_name == "tb375fc-20261108-pen-rc3"'
+          gh release upload tb375fc-20261108-pen-rc3 SHA256SUMS TB375FC-*.zip
