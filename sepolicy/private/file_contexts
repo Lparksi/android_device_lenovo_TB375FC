@@ -60,3 +60,6 @@
 /dev/block/platform/.*/by-name/init_boot(_[ab])?    u:object_r:init_boot_block_device:s0
 /dev/block/platform/.*/by-name/dtbo(_[ab])?         u:object_r:dtbo_block_device:s0
 /dev/block/platform/.*/by-name/odmdtbo(_[ab])?      u:object_r:dtbo_block_device:s0
+
+# MTK starts this system_ext binary from "on charger" instead of /system/bin/charger.
+/(system_ext|system/system_ext)/bin/kpoc_charger    u:object_r:charger_exec:s0

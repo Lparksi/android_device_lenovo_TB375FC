@@ -1,0 +1,2 @@
+# MTK KPOC reads the boot tag and power supply state before processing power keys.
+allow charger { sysfs_boot_info sysfs_pump_express }:file { getattr open read };
