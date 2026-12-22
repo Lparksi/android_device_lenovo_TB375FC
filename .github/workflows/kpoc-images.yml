@@ -1,0 +1,57 @@
+name: KPOC verified partition images
+on:
+  push:
+    branches: [images/kpoc-20261108]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kpoc-images
+  cancel-in-progress: false
+jobs:
+  images:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 38
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            tools/kpoc
+            sepolicy
+      - name: Fetch pinned tools
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/chenxiaolong/avbroot/releases/download/v3.41.1/avbroot-3.41.1-x86_64-unknown-linux-gnu.zip -o tools.zip
+          echo 'caff9f4e0cf35a10d5df4672b2f62b406b4328846a32ea8126bf57a71e440bc4  tools.zip' | sha256sum -c -
+          unzip -j tools.zip avbroot
+          chmod +x avbroot
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - uses: actions/cache@v4
+        id: ota
+        with:
+          path: stock
+          key: tb375fc-ota-ce95b777-v1
+      - name: Extract original partitions
+        if: steps.ota.outputs.cache-hit != 'true'
+        run: |
+          url=https://downloads.sourceforge.net/project/derpfest-community-build/TB375FC/DerpFest-v17-20261108-TB375FC-Community-Stable.zip
+          curl -fLsS --max-time 900 --retry 1 "$url" -o ota.zip
+          echo 'ce95b7779bc60fa029f9b5392b1ac53898c25e6da2a0807d91f6af9dd34c8cbc  ota.zip' | sha256sum -c -
+          avbroot ota extract -i ota.zip -d stock -p system_ext -p vendor -p vbmeta -p vbmeta_system -p vbmeta_vendor
+      - name: Verify stock images and inspect EROFS
+        run: |
+          sha256sum -c tools/kpoc/stock.sha256
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq erofs-utils attr
+          for p in system_ext vendor; do
+            avbroot avb unpack -i stock/$p.img --no-output-raw --output-info "$p.toml"
+            dump.erofs -s stock/$p.img
+            mkdir "$p"
+            sudo mount -t erofs -o loop,ro,nosuid,nodev,noexec stock/$p.img "$p"
+            sudo getfattr -h -d -m - "$p"
+            sudo getfattr -h -d -m - "$p"/etc/selinux/*cil | head -40
+            sudo ls -l "$p"/etc/selinux
+          done
+          sudo getfattr -d -m - system_ext/bin/kpoc_charger
+          sudo umount vendor system_ext
