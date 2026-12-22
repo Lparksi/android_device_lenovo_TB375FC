@@ -1,5 +1,4 @@
 """Stream the original mounted tree into mkfs.erofs and check the resulting tree."""
-import base64
 import hashlib
 import io
 import os
@@ -62,7 +61,7 @@ if mode == 'pack':
             info = tar.gettarinfo(str(p), arcname=name)
             info.uname = info.gname = ''
             info.mtime = int(info.mtime)
-            info.pax_headers = {'LIBARCHIVE.xattr.'+k:base64.b64encode(v).decode()
+            info.pax_headers = {'SCHILY.xattr.'+k:v.decode('utf-8','surrogateescape')
                                 for k,v in expected(name).items()}
             if not info.isfile():
                 tar.addfile(info)

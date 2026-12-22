@@ -17,3 +17,10 @@ for p in system_ext vendor; do
   avbroot avb unpack -i "images/$p.img" --no-output-raw --output-info "$p.check.toml"
   head -40 "$p.new.toml" | cut -c1-120
 done
+src=https://raw.githubusercontent.com/LineageOS/android_external_avb/01ecfc9c3df4fbe3e785185742f3313252e70a18
+curl -fsSL --retry 3 "$src/avbtool.py" -o avb14.py
+curl -fsSL --retry 3 "$src/test/data/testkey_rsa2048.pem" -o avb-test.pem
+echo 'aa080bb3dd613cbbcaea410a8cff62225811fc79a4af05613a63ec3acec7ab92  avb14.py' | sha256sum -c -
+echo 'f1d5765a2bdfb92fb08aee021107c7ac1a7a3f590dafd853771c85375ef0fbd7  avb-test.pem' | sha256sum -c -
+PYTHONPATH=. python3 tools/kpoc/sign.py
+(cd images; sha256sum *.img | tee SHA256SUMS)

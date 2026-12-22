@@ -56,3 +56,10 @@ jobs:
           sudo getfattr -d -m - system_ext/bin/kpoc_charger
           bash tools/kpoc/build.sh
           sudo umount vendor system_ext
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TB375FC-20261108-KPOC-candidate
+          path: images/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7
