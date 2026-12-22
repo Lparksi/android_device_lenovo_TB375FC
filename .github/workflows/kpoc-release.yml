@@ -27,36 +27,38 @@ jobs:
           echo '154134a3d66e09f5b2f53aeecc163c18f5e335033ff99c66ebaec1088eb27105  candidate.zip' | sha256sum -c -
           unzip -q candidate.zip -d images
           (cd images; sha256sum -c SHA256SUMS)
-      - name: Independently validate complete unmodified and candidate AVB chains
+      - uses: actions/cache/restore@v4
+        with:
+          path: stock
+          key: tb375fc-ota-ce95b777-v1
+          fail-on-cache-miss: true
+      - name: Assemble the same four images verified by run 51000006020
         run: |
           set -euo pipefail
-          curl -fsSL --retry 3 https://github.com/chenxiaolong/avbroot/releases/download/v3.41.1/avbroot-3.41.1-x86_64-unknown-linux-gnu.zip -o tools.zip
-          echo 'caff9f4e0cf35a10d5df4672b2f62b406b4328846a32ea8126bf57a71e440bc4  tools.zip' | sha256sum -c -
-          unzip -j tools.zip avbroot
-          chmod +x avbroot
-          curl -fLsS --max-time 900 --retry 1 https://downloads.sourceforge.net/project/derpfest-community-build/TB375FC/DerpFest-v17-20261108-TB375FC-Community-Stable.zip -o ota.zip
-          echo 'ce95b7779bc60fa029f9b5392b1ac53898c25e6da2a0807d91f6af9dd34c8cbc  ota.zip' | sha256sum -c -
-          ./avbroot ota extract -i ota.zip --all -d stock --public-key-avb key.pub
-          echo '22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c  key.pub' | sha256sum -c -
           sha256sum -c tools/kpoc/stock.sha256
-          ./avbroot avb verify -i stock/vbmeta.img -p key.pub --fail-if-missing
           mkdir rollback
           for p in system_ext vendor vbmeta_system vbmeta_vendor; do
             mv stock/$p.img rollback/
-            ln images/$p.img stock/
           done
           truncate -s 8388608 rollback/vbmeta_{system,vendor}.img
-          (cd rollback; sha256sum *.img > SHA256SUMS)
-          ./avbroot avb verify -i stock/vbmeta.img -p key.pub --fail-if-missing
+          cp tools/kpoc/rollback.sha256 rollback/SHA256SUMS
+          cmp tools/kpoc/candidate.sha256 images/SHA256SUMS
+          pids=()
           for dir in images rollback; do
             cp tools/kpoc/RELEASE.md "$dir/README.md"
             name=rollback
             if [ "$dir" = images ]; then name=KPOC-rc1; fi
-            (cd "$dir"; zip -q -1 "../TB375FC-20261108-$name.zip" README.md SHA256SUMS system_ext.img vendor.img vbmeta_system.img vbmeta_vendor.img)
+            (cd "$dir"; sha256sum -c SHA256SUMS; touch -d @1794160638 README.md SHA256SUMS *.img; zip -X -q -1 "../TB375FC-20261108-$name.zip" README.md SHA256SUMS system_ext.img vendor.img vbmeta_system.img vbmeta_vendor.img) &
+            pids+=("$!")
           done
+          for pid in "${pids[@]}"; do wait "$pid"; done
+          test "$(ls TB375FC-*.zip | wc -l)" = 2
+          for file in TB375FC-*.zip; do unzip -tq "$file"; done
           sha256sum TB375FC-*.zip | tee SHA256SUMS
-      - name: Stage draft only
+      - name: Upload only to the existing RC1 draft
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create tb375fc-20261108-kpoc-rc1 --draft --prerelease --target f97b3e691d4af7a6412f078ba972e50833f4a299 --title 'TB375FC · DerpFest 20261108 · 关机充电候选修复 RC1' --notes-file tools/kpoc/RELEASE.md TB375FC-*.zip SHA256SUMS
+          set -euo pipefail
+          gh api repos/$GITHUB_REPOSITORY/releases/492417732 | jq -e '.draft and .prerelease and .tag_name == "tb375fc-20261108-kpoc-rc1"'
+          gh release upload tb375fc-20261108-kpoc-rc1 SHA256SUMS TB375FC-*.zip

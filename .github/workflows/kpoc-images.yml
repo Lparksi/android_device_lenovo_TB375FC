@@ -2,7 +2,7 @@ name: KPOC verified partition images
 on:
   push:
     branches: [images/kpoc-20261108]
-    paths-ignore: [".github/workflows/kpoc-release.yml", "tools/kpoc/RELEASE.md"]
+    paths: [".github/workflows/kpoc-images.yml", "tools/kpoc/*.py", "tools/kpoc/build.sh", "sepolicy/**"]
   workflow_dispatch:
 permissions:
   contents: read
